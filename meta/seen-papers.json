@@ -3754,9 +3754,27 @@
       "content_day": "2026-11-27",
       "reappearances": [],
       "note": "Brief first inclusion of 2026-11-24 announcement miss: University of Oxford, TUM, Hanyang University, and Lund University; initialization-free BA with learned correspondences, metric depth, and depth-augmented OSE; abstract and reported ETH3D comparisons."
+    },
+    "2601.08665": {
+      "title": "VLingNav: Embodied Navigation with Adaptive Reasoning and Visual-Assisted Linguistic Memory",
+      "short": "VLingNav",
+      "first_seen": "2026-11-29",
+      "digest": "2026-11-29",
+      "content_day": "2026-11-28",
+      "venue": "IEEE Transactions on Robotics",
+      "reappearances": []
+    },
+    "2611.34813": {
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "short": "Solve Vision with Code",
+      "first_seen": "2026-11-29",
+      "digest": "2026-11-29",
+      "content_day": "2026-11-28",
+      "venue": "arXiv",
+      "reappearances": []
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "version": 1
 }

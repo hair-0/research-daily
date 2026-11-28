@@ -1,7 +1,15 @@
 {
   "base": "/research-daily/",
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
-  "digests": [],
+  "digests": [
+    {
+      "date": "2026-11-29",
+      "content_day": "2026-11-28",
+      "path": "digests/2026-11-29.md",
+      "title": "科研日报 · 2026-11-29",
+      "subtitle": "干扰跟随与视觉推理"
+    }
+  ],
   "owner": "rubatotree",
   "site": "科研日报"
 }
