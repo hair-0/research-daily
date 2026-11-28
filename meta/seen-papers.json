@@ -1,0 +1,3762 @@
+{
+  "dating": "Digest filename/date is publish day (HKT); content covers previous day.",
+  "entries": {
+    "2610.10847": {
+      "title": "Reservoir Light Replay Backpropagation",
+      "short": "ResLRB",
+      "first_seen": "2026-10-10",
+      "digest": "2026-10-10",
+      "content_day": "2026-10-09",
+      "reappearances": [],
+      "note": "Single weighted reservoir plus PRNG replay gives an unbiased light-path gradient estimator with path-depth-independent peak AD memory; full HTML methods, attached differentiation and experiments read; original Figure 3 reproduced."
+    },
+    "2610.11011": {
+      "title": "PCAsplat: Scene-Space PCA Regularization for Geometrically Consistent Gaussian Splatting",
+      "short": "PCAsplat",
+      "first_seen": "2026-10-10",
+      "digest": "2026-10-10",
+      "content_day": "2026-10-09",
+      "reappearances": [],
+      "note": "Differentiable KNN PCA regularizes Gaussian centers and shortest-axis normals in scene space on a PGSR base; full HTML methods, ablations and key experiments read; original Figure 2 reproduced."
+    },
+    "2610.11702": {
+      "title": "Real-time Specular Rendering with Prefiltered Neural Radiance Caching",
+      "short": "Prefiltered NRC",
+      "first_seen": "2026-10-10",
+      "digest": "2026-10-10",
+      "content_day": "2026-10-09",
+      "reappearances": [],
+      "note": "Online cache predicts prefiltered incident radiance conditioned on position, reflected view direction and roughness, then applies a split-sum BRDF LUT; full HTML methods and experiments read; original Figure 1 curve excerpt reproduced."
+    },
+    "2607.22780": {
+      "title": "Inter-Reflective Gaussian Splatting for Robust and Efficient Inverse Rendering",
+      "short": "IRGS++",
+      "first_seen": "2026-09-08",
+      "digest": "2026-09-08",
+      "content_day": "2026-09-07",
+      "reappearances": [
+        {
+          "digest": "2026-10-09",
+          "content_day": "2026-10-08",
+          "reason": "Full-method background reading for real-capture inverse rendering; initial September 8 mention was only an interest lead, not a daily new release."
+        }
+      ],
+      "note": "Full v1 methods and key experiments read. Training-light-conditioned radiance proxy distinguished from novel-light attribute tracing; original Figure 2 reproduced. No verified complete IRGS++ code release or independent reproduction."
+    },
+    "2610.06762": {
+      "title": "Real-time Rendering of Pre-integrated Neural Emitters",
+      "short": "Neural Emission Fields",
+      "first_seen": "2026-10-09",
+      "digest": "2026-10-09",
+      "content_day": "2026-10-08",
+      "reappearances": [],
+      "note": "Explicit October 5 backlog. Receiver-side direct illumination preintegration for known emitters; full methods and key experiments read. Local-frame portability, external visibility, material and motion restrictions, amortized cost distinguished. Original HTML Figure 1 / PDF Figure 2 reproduced."
+    },
+    "2610.06999": {
+      "title": "ProactiveVLA: Augmenting Embodied Memory through Proactive Environment Exploration",
+      "short": "ProactiveVLA",
+      "first_seen": "2026-10-08",
+      "digest": "2026-10-08",
+      "content_day": "2026-10-07",
+      "reappearances": [],
+      "note": "Budgeted three-level proactive exploration, visual verification, evidence-preserving memory consolidation and frozen-VLA deployment; full HTML method and key experiments read; original Figure 1 reproduced."
+    },
+    "2610.07116": {
+      "title": "AIM: Adaptive Interaction Modeling Networks for Real-to-Sim Soft-Body Simulation",
+      "short": "AIM",
+      "first_seen": "2026-10-08",
+      "digest": "2026-10-08",
+      "content_day": "2026-10-07",
+      "reappearances": [],
+      "note": "History-adaptive particle relations plus geometry-conditioned global communication for deformable Real-to-Sim prediction; full HTML method, experiments and limitations read; original Figure 2 reproduced."
+    },
+    "2610.06921": {
+      "title": "Does a Learned Corrector Beat a Simple Retreat? Evidence from a Frozen VLA",
+      "short": "Learned Corrector",
+      "first_seen": "2026-10-08",
+      "digest": "2026-10-08",
+      "content_day": "2026-10-07",
+      "reappearances": [],
+      "note": "Frozen-pi0.5 runtime recovery dissected with same-seed placebo, counterfactual admission and a matched scripted-retreat baseline; full HTML method and preregistered paired experiments read; original Figure 1 reproduced."
+    },
+    "2610.03861": {
+      "title": "GOTT: Object-centric Dexterous Manipulation with a Reusable Cross-Embodiment Primitive",
+      "short": "GOTT",
+      "first_seen": "2026-10-07",
+      "digest": "2026-10-07",
+      "content_day": "2026-10-06",
+      "reappearances": [],
+      "note": "Reusable reach-acquire-move dexterous execution from object trajectories with a cross-embodiment contact primitive; full PDF/HTML methods, ablations and key experiments read; original Figure 1 reproduced."
+    },
+    "2610.04009": {
+      "title": "SUAVE: Unified Video-Action Models via Masked Diffusion",
+      "short": "SUAVE",
+      "first_seen": "2026-10-07",
+      "digest": "2026-10-07",
+      "content_day": "2026-10-06",
+      "reappearances": [],
+      "note": "Single-vocabulary masked-diffusion model for language, video and actions with robot-video pretraining and action-free human-video co-training; full PDF/HTML method and key experiments read; original Figure 1 reproduced."
+    },
+    "2610.03615": {
+      "title": "Bridging Frontier Reasoning and Robot Execution: From Autonomous Demonstration Generation to Dense Language Supervision",
+      "short": "Frontier Reasoning ↔ Robot Execution",
+      "first_seen": "2026-10-06",
+      "digest": "2026-10-06",
+      "content_day": "2026-10-05",
+      "reappearances": [],
+      "note": "Autonomous physical demonstration generation, corrective segments, local π0.5 harness, and dense hierarchical multi-aspect language supervision; full method and key experiments read; original Figure 8 and Table 1 reproduced."
+    },
+    "2610.03453": {
+      "title": "I2CD: Direct Image-to-Convex Decomposition for Simulation-Ready Collision Geometry",
+      "short": "I2CD",
+      "first_seen": "2026-10-06",
+      "digest": "2026-10-06",
+      "content_day": "2026-10-05",
+      "reappearances": [],
+      "note": "Single-image direct convex collision geometry from a frozen Hunyuan3D-2 backbone; cross-engine and xArm7 evidence; full method and key experiments read; original Figure 2 reproduced."
+    },
+    "2607.19190": {
+      "title": "Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents",
+      "short": "Agentic Real2Sim",
+      "first_seen": "2026-10-05",
+      "digest": "2026-10-05",
+      "content_day": "2026-10-04",
+      "reappearances": [],
+      "note": "Interest-driven weekend background; v4 revised 2026-09-16. Methods and key experiments read; original Figure 1 reproduced. Separate replay, simulation evaluation, and synthetic-training evidence."
+    },
+    "2610.00618": {
+      "title": "Dirichlet Splatting: Differentiable Rendering for Wave-Based Inverse Problems",
+      "short": "Dirichlet Splatting",
+      "first_seen": "2026-10-05",
+      "digest": "2026-10-05",
+      "content_day": "2026-10-04",
+      "reappearances": [],
+      "note": "Adjacent announcement batch first inclusion; v1 submitted 2026-09-30. Methods and key experiments read; original Figures 2 and 3 reproduced."
+    },
+    "2609.08449": {
+      "title": "GSComplete: Gaussian Splat Completion with 2D Diffusion Priors",
+      "short": "GSComplete",
+      "first_seen": "2026-10-04",
+      "digest": "2026-10-04",
+      "content_day": "2026-10-03",
+      "reappearances": [],
+      "note": "Interest-driven Sunday background reading after the 2026-10-04 constrained 3DGS repair calibration; full method and key experiments read; original Figure 2 reproduced. First submitted 2026-09-08."
+    },
+    "2607.28834": {
+      "title": "FocusGS: Spatial Delta Layers for Local Repair and Deterministic Editing of Trained 3D Gaussian Assets",
+      "short": "FocusGS",
+      "first_seen": "2026-10-04",
+      "digest": "2026-10-04",
+      "content_day": "2026-10-03",
+      "reappearances": [],
+      "note": "Interest-driven Sunday background reading on versioned local 3DGS repair; full method and key experiments read; original Figure 2 reproduced. First submitted 2026-07-30."
+    },
+    "2605.15536": {
+      "title": "SkiP: When to Skip and When to Refine for Efficient Robot Manipulation",
+      "short": "SkiP",
+      "first_seen": "2026-09-28",
+      "digest": "2026-09-28",
+      "content_day": "2026-09-27",
+      "reappearances": [],
+      "note": "Interest-driven Sunday background reading after the 2026-09-27 low-cost embodied-AI weighting update; full method and key experiments read; original Figure 2 reproduced. First submitted 2026-05-15."
+    },
+    "2604.10170": {
+      "title": "Device-Conditioned Neural Architecture Search for Efficient Robotic Manipulation",
+      "short": "DC-QFA",
+      "first_seen": "2026-09-28",
+      "digest": "2026-09-28",
+      "content_day": "2026-09-27",
+      "reappearances": [],
+      "note": "Interest-driven Sunday background reading after the 2026-09-27 low-cost embodied-AI weighting update; full method and key experiments read; original Figure 1 reproduced. First submitted 2026-04-11."
+    },
+    "2609.27612": {
+      "content_day": "2026-09-24",
+      "digest": "2026-09-25",
+      "first_seen": "2026-09-25",
+      "reappearances": [],
+      "title": "RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement",
+      "note": "First submitted September 23; announced September 24. Full methods and deployment cases read; original Figure 1 reproduced."
+    },
+    "2609.28314": {
+      "content_day": "2026-09-24",
+      "digest": "2026-09-25",
+      "first_seen": "2026-09-25",
+      "reappearances": [],
+      "title": "TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model Fine-tuning",
+      "note": "First submitted September 23; announced September 24. Full methods and key real-robot experiments read; original Figure 2 reproduced."
+    },
+    "2609.27342": {
+      "content_day": "2026-09-24",
+      "digest": "2026-09-25",
+      "first_seen": "2026-09-25",
+      "reappearances": [],
+      "title": "BladeMaster: Real-Time Robotic Cutting Simulation with Online-Generated Persistent Discontinuities",
+      "note": "First submitted September 23; announced September 24. Full methods and experiments read; original Figure 1 reproduced because the paper has no single overall pipeline figure."
+    },
+    "2609.26795": {
+      "content_day": "2026-09-23",
+      "digest": "2026-09-24",
+      "first_seen": "2026-09-24",
+      "reappearances": [],
+      "title": "ϕ-RIE: From Photorealistic Reconstruction to Interactive Environments",
+      "note": "First submitted September 22; announced September 23. Full methods and key experiments read; original Figure 2 reproduced."
+    },
+    "2609.26499": {
+      "content_day": "2026-09-23",
+      "digest": "2026-09-24",
+      "first_seen": "2026-09-24",
+      "reappearances": [],
+      "title": "Generalizing Manipulation Skills with a Local Coding Agent",
+      "note": "First submitted September 22; announced September 23. Full methods and key experiments read; original Figure 2 reproduced."
+    },
+    "2609.25604": {
+      "content_day": "2026-09-23",
+      "digest": "2026-09-24",
+      "first_seen": "2026-09-24",
+      "reappearances": [],
+      "title": "Ultra-fast Neural Inference for Stochastic Gaussian Splatting Denoising",
+      "note": "First submitted September 22; announced September 23. Full methods and key experiments read; original Figure 2 reproduced."
+    },
+    "2603.21304": {
+      "content_day": "2026-09-08",
+      "digest": "2026-09-09",
+      "first_seen": "2026-09-09",
+      "reappearances": []
+    },
+    "2606.20118": {
+      "content_day": "2026-09-09",
+      "digest": "2026-09-10",
+      "first_seen": "2026-09-10",
+      "note": "New-interest background reading; first submitted 2026-06-18, not a new September release.",
+      "reappearances": [],
+      "title": "Pose6DAug: Physically Plausible Multi-view Object Swapping for Robot Data Augmentation"
+    },
+    "2608.23549": {
+      "content_day": "2026-09-08",
+      "digest": "2026-09-09",
+      "first_seen": "2026-09-09",
+      "reappearances": []
+    },
+    "2608.28718": {
+      "content_day": "2026-09-08",
+      "digest": "2026-09-09",
+      "first_seen": "2026-09-09",
+      "reappearances": []
+    },
+    "2608.29269": {
+      "content_day": "2026-09-07",
+      "digest": "2026-09-08",
+      "first_seen": "2026-09-08",
+      "reappearances": []
+    },
+    "2608.29538": {
+      "content_day": "2026-09-07",
+      "digest": "2026-09-08",
+      "first_seen": "2026-09-08",
+      "reappearances": []
+    },
+    "2608.30821": {
+      "content_day": "2026-09-08",
+      "digest": "2026-09-09",
+      "first_seen": "2026-09-09",
+      "reappearances": []
+    },
+    "2609.00625": {
+      "content_day": "2026-09-07",
+      "digest": "2026-09-08",
+      "first_seen": "2026-09-08",
+      "reappearances": []
+    },
+    "2609.00732": {
+      "content_day": "2026-09-07",
+      "digest": "2026-09-08",
+      "first_seen": "2026-09-08",
+      "reappearances": []
+    },
+    "2609.00994": {
+      "content_day": "2026-09-07",
+      "digest": "2026-09-08",
+      "first_seen": "2026-09-08",
+      "reappearances": []
+    },
+    "2609.02134": {
+      "content_day": "2026-09-07",
+      "digest": "2026-09-08",
+      "first_seen": "2026-09-08",
+      "reappearances": []
+    },
+    "2609.02184": {
+      "content_day": "2026-09-07",
+      "digest": "2026-09-08",
+      "first_seen": "2026-09-08",
+      "reappearances": []
+    },
+    "2609.02543": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.03304": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.03334": {
+      "content_day": "2026-09-07",
+      "digest": "2026-09-08",
+      "first_seen": "2026-09-08",
+      "reappearances": []
+    },
+    "2609.03341": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.03349": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.03534": {
+      "content_day": "2026-09-07",
+      "digest": "2026-09-08",
+      "first_seen": "2026-09-08",
+      "reappearances": []
+    },
+    "2609.03557": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.03563": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.03613": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.03657": {
+      "content_day": "2026-09-08",
+      "digest": "2026-09-09",
+      "first_seen": "2026-09-09",
+      "reappearances": []
+    },
+    "2609.03897": {
+      "content_day": "2026-09-07",
+      "digest": "2026-09-08",
+      "first_seen": "2026-09-08",
+      "reappearances": []
+    },
+    "2609.04277": {
+      "content_day": "2026-09-08",
+      "digest": "2026-09-09",
+      "first_seen": "2026-09-09",
+      "reappearances": []
+    },
+    "2609.04355": {
+      "content_day": "2026-09-08",
+      "digest": "2026-09-09",
+      "first_seen": "2026-09-09",
+      "reappearances": []
+    },
+    "2609.04500": {
+      "content_day": "2026-09-08",
+      "digest": "2026-09-09",
+      "first_seen": "2026-09-09",
+      "reappearances": []
+    },
+    "2609.04552": {
+      "content_day": "2026-09-08",
+      "digest": "2026-09-09",
+      "first_seen": "2026-09-09",
+      "reappearances": []
+    },
+    "2609.04602": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.04607": {
+      "content_day": "2026-09-08",
+      "digest": "2026-09-09",
+      "first_seen": "2026-09-09",
+      "reappearances": []
+    },
+    "2609.05127": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.05178": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.05255": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.05382": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.05415": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.05416": {
+      "content_day": "2026-09-06",
+      "digest": "2026-09-07",
+      "first_seen": "2026-09-07",
+      "reappearances": []
+    },
+    "2609.05738": {
+      "content_day": "2026-09-09",
+      "digest": "2026-09-10",
+      "first_seen": "2026-09-10",
+      "reappearances": [],
+      "title": "RenderFormer-V2: Neural Rendering with Heterogeneous Scene Primitives"
+    },
+    "2609.07414": {
+      "content_day": "2026-09-09",
+      "digest": "2026-09-10",
+      "first_seen": "2026-09-10",
+      "reappearances": [],
+      "title": "RelightFormer: Feed-forward Generative Transformer for Multiview Object Relighting"
+    },
+    "2609.08332": {
+      "content_day": "2026-09-09",
+      "digest": "2026-09-10",
+      "first_seen": "2026-09-10",
+      "reappearances": [],
+      "title": "EdMCGS: Event-Driven Markov Chain Gaussian Splatting for Extreme-Low-Frame-Rate Dynamic Scene Reconstruction"
+    },
+    "2609.08730": {
+      "content_day": "2026-09-09",
+      "digest": "2026-09-10",
+      "first_seen": "2026-09-10",
+      "reappearances": [],
+      "title": "CVT-GS: Learning to Simplify 3D Gaussian Splatting with Centroidal Voronoi Tessellation"
+    },
+    "2609.08848": {
+      "content_day": "2026-09-09",
+      "digest": "2026-09-10",
+      "first_seen": "2026-09-10",
+      "reappearances": [],
+      "title": "FIRE3D: Feed-forward Interactive 3D Scene Reconstruction Within A Minute"
+    },
+    "2609.09821": {
+      "content_day": "2026-09-10",
+      "digest": "2026-09-11",
+      "first_seen": "2026-09-11",
+      "reappearances": [],
+      "title": "InstantMimic: A High Performance System for Learning Physics-based Skills in Seconds"
+    },
+    "2609.09828": {
+      "content_day": "2026-09-10",
+      "digest": "2026-09-11",
+      "first_seen": "2026-09-11",
+      "reappearances": [],
+      "title": "RealSimLoop: Online Real-to-Sim Adaptation via Differentiable Reduced-Order Simulation with Vision Feedback"
+    },
+    "2609.10021": {
+      "content_day": "2026-09-10",
+      "digest": "2026-09-11",
+      "first_seen": "2026-09-11",
+      "reappearances": [],
+      "title": "RoboDrop: Curating VLA Post-Training Data via Local Gradient Compatibility"
+    },
+    "2609.10363": {
+      "content_day": "2026-09-10",
+      "digest": "2026-09-11",
+      "first_seen": "2026-09-11",
+      "reappearances": [],
+      "title": "SceneHI: High-Resolution 3D-Consistent Scene Texturing with Controllable Illumination"
+    },
+    "2609.10522": {
+      "content_day": "2026-09-10",
+      "digest": "2026-09-11",
+      "first_seen": "2026-09-11",
+      "reappearances": [],
+      "title": "Show-Harness: Just a VLM Agent Can Play Robots"
+    },
+    "2609.11445": {
+      "first_seen": "2026-09-12",
+      "digest": "2026-09-12",
+      "reappearances": [],
+      "content_day": "2026-09-11",
+      "title": "FARM: Reading Failure Signals from the Internal Predictive States of a Frozen Robotic World Model"
+    },
+    "2609.11308": {
+      "first_seen": "2026-09-12",
+      "digest": "2026-09-12",
+      "reappearances": [],
+      "content_day": "2026-09-11",
+      "title": "2AM: Grounding Agent-Side Memory as Guidance for Steerable Action Models in Long-Horizon Manipulation"
+    },
+    "2609.11430": {
+      "first_seen": "2026-09-12",
+      "digest": "2026-09-12",
+      "reappearances": [],
+      "content_day": "2026-09-11",
+      "title": "Gaussian Light Transport"
+    },
+    "2609.10982": {
+      "first_seen": "2026-09-12",
+      "digest": "2026-09-12",
+      "reappearances": [],
+      "content_day": "2026-09-11",
+      "title": "ReCHOIR: Contact-guided Human Object Interaction Retargeting to Diverse Characters"
+    },
+    "2609.08965": {
+      "content_day": "2026-09-12",
+      "digest": "2026-09-13",
+      "first_seen": "2026-09-13",
+      "note": "Weekend backlog; first submitted 2026-09-08, not a 2026-09-12 arXiv announcement.",
+      "reappearances": [],
+      "title": "PlannerForge: LLM Agents for Scenario-Based Testing of Motion Planners in Autonomous Driving"
+    },
+    "2609.08800": {
+      "content_day": "2026-09-12",
+      "digest": "2026-09-13",
+      "first_seen": "2026-09-13",
+      "note": "Weekend backlog; first submitted 2026-09-08, not a 2026-09-12 arXiv announcement.",
+      "reappearances": [],
+      "title": "Ostrich: Taking Large Strides Through Stiff Contact in Differentiable Dynamics"
+    },
+    "2609.10385": {
+      "content_day": "2026-09-12",
+      "digest": "2026-09-13",
+      "first_seen": "2026-09-13",
+      "note": "Weekend backlog; first submitted 2026-09-09, not a 2026-09-12 arXiv announcement.",
+      "reappearances": [],
+      "title": "MOONWALK: Mediating Operations with Intent-Evidence-Action Alignment Across Junior-Supervisor Review Workflows in Animation/VFX Pre-Production"
+    },
+    "2609.11737": {
+      "content_day": "2026-09-13",
+      "digest": "2026-09-14",
+      "first_seen": "2026-09-14",
+      "note": "Weekend backlog; first submitted 2026-09-10, not a 2026-09-13 arXiv announcement.",
+      "reappearances": [],
+      "title": "Organizational Principles Enable Collective Intelligence in Embodied AI"
+    },
+    "2609.11014": {
+      "content_day": "2026-09-13",
+      "digest": "2026-09-14",
+      "first_seen": "2026-09-14",
+      "note": "Weekend backlog; first submitted 2026-09-10, not a 2026-09-13 arXiv announcement.",
+      "reappearances": [],
+      "title": "Topological Necessities: Mechanism-Invariant Strategic Subgoals for Cross-Embodiment Goal-Conditioned Control"
+    },
+    "2609.11361": {
+      "content_day": "2026-09-13",
+      "digest": "2026-09-14",
+      "first_seen": "2026-09-14",
+      "note": "Weekend backlog; first submitted 2026-09-10, not a 2026-09-13 arXiv announcement.",
+      "reappearances": [],
+      "title": "GeoTrussRover: Morphological Computation with Contact-Semantic Control Primitives"
+    },
+    "2609.11894": {
+      "content_day": "2026-09-13",
+      "digest": "2026-09-14",
+      "first_seen": "2026-09-14",
+      "note": "Weekend backlog; first submitted 2026-09-10, not a 2026-09-13 arXiv announcement.",
+      "reappearances": [],
+      "title": "3D Point Splatting for mmWave Radar Novel View Synthesis"
+    },
+    "2609.13146": {
+      "content_day": "2026-09-14",
+      "digest": "2026-09-15",
+      "first_seen": "2026-09-15",
+      "note": "Backlog from 2026-09-11; not a 2026-09-14 arXiv announcement.",
+      "reappearances": [],
+      "title": "SNAP3D: Physically Grounded 3D Parts for Assembly from a Single Image"
+    },
+    "2609.12343": {
+      "content_day": "2026-09-14",
+      "digest": "2026-09-15",
+      "first_seen": "2026-09-15",
+      "note": "Backlog from 2026-09-11; not a 2026-09-14 arXiv announcement.",
+      "reappearances": [],
+      "title": "VS-Splat: Voxel-Selective feed-forward Gaussian Splatting for end-to-end 3D object reconstruction from sparse-views"
+    },
+    "2609.12682": {
+      "content_day": "2026-09-14",
+      "digest": "2026-09-15",
+      "first_seen": "2026-09-15",
+      "note": "Backlog from 2026-09-11; CVPR 2026 3D4S Workshop Best Paper per Comments.",
+      "reappearances": [],
+      "title": "NOVA-GS: Noise-Aware View-Consistent Gaussian Splatting for Low-Light Novel View Synthesis"
+    },
+    "2609.08722": {
+      "content_day": "2026-09-14",
+      "digest": "2026-09-15",
+      "first_seen": "2026-09-15",
+      "note": "Backlog; first submitted 2026-09-08, v2 updated 2026-09-10; not a 2026-09-14 announcement.",
+      "reappearances": [],
+      "title": "TBR: Transport-Based Rendering with Deposition Strokes for Inverse Graphics"
+    },
+    "2609.12306": {
+      "content_day": "2026-09-14",
+      "digest": "2026-09-15",
+      "first_seen": "2026-09-15",
+      "note": "Backlog from 2026-09-11; not a 2026-09-14 arXiv announcement.",
+      "reappearances": [],
+      "title": "Grid-Free Monte Carlo for Time-Dependent Diffusion"
+    },
+    "2609.12395": {
+      "content_day": "2026-09-14",
+      "digest": "2026-09-15",
+      "first_seen": "2026-09-15",
+      "note": "Backlog from 2026-09-11; not a 2026-09-14 arXiv announcement.",
+      "reappearances": [],
+      "title": "Is Gaussian Splatting Becoming Neural Again? A Taxonomy and Controlled Study of Learned Parameterization"
+    },
+    "2609.15659": {
+      "title": "Kaininja: Extending Native 3D Generators to the Part Level",
+      "digest": "2026-09-16",
+      "content_day": "2026-09-15",
+      "first_seen": "2026-09-16",
+      "reappearances": []
+    },
+    "2609.15746": {
+      "title": "TopoRig: Topology-Agnostic Facial Rigging via Multi-Source Supervision",
+      "digest": "2026-09-16",
+      "content_day": "2026-09-15",
+      "first_seen": "2026-09-16",
+      "reappearances": []
+    },
+    "2609.15392": {
+      "title": "ESG: Generating Physically Consistent Dynamic 3D Scenes from Text Descriptions",
+      "digest": "2026-09-16",
+      "content_day": "2026-09-15",
+      "first_seen": "2026-09-16",
+      "reappearances": []
+    },
+    "2609.15735": {
+      "title": "Transforming harmonic coefficients for 3D splat compression",
+      "digest": "2026-09-16",
+      "content_day": "2026-09-15",
+      "first_seen": "2026-09-16",
+      "reappearances": []
+    },
+    "2609.14899": {
+      "title": "What Makes a 3D Scene Editable? A Factorized Benchmark of Fidelity, Locality, Consistency, and Preservation",
+      "digest": "2026-09-16",
+      "content_day": "2026-09-15",
+      "first_seen": "2026-09-16",
+      "reappearances": []
+    },
+    "2609.14971": {
+      "title": "Opacity Is Not Just Opacity",
+      "digest": "2026-09-16",
+      "content_day": "2026-09-15",
+      "first_seen": "2026-09-16",
+      "reappearances": []
+    },
+    "2609.18473": {
+      "title": "CADSplat: Sparse-View 3D Gaussian Splatting Aided by CAD Models for Robust, Photorealistic Digital-Twin Reconstruction",
+      "digest": "2026-09-17",
+      "content_day": "2026-09-16",
+      "first_seen": "2026-09-17",
+      "reappearances": []
+    },
+    "2609.18504": {
+      "title": "InterMASH: A Unified Geometric Representation for Grasp Synthesis",
+      "digest": "2026-09-17",
+      "content_day": "2026-09-16",
+      "first_seen": "2026-09-17",
+      "reappearances": []
+    },
+    "2609.17524": {
+      "title": "Modality-Autoregressive World-Action Models",
+      "digest": "2026-09-17",
+      "content_day": "2026-09-15",
+      "first_seen": "2026-09-17",
+      "reappearances": []
+    },
+    "2609.17521": {
+      "title": "PhysStream: Streaming Physics-Grounded Video Generation with Structured Scene Memory and Fine-Grained Motion Control",
+      "digest": "2026-09-17",
+      "content_day": "2026-09-15",
+      "first_seen": "2026-09-17",
+      "reappearances": []
+    },
+    "2609.18624": {
+      "title": "MoQSplat: Adaptive Progressive Streaming of 3D Gaussian Splatting via MoQ",
+      "digest": "2026-09-17",
+      "content_day": "2026-09-16",
+      "first_seen": "2026-09-17",
+      "reappearances": []
+    },
+    "2609.19872": {
+      "title": "PART: Learning 3D Part Assembly and Retrieval with Transformers",
+      "digest": "2026-09-18",
+      "content_day": "2026-09-17",
+      "first_seen": "2026-09-18",
+      "reappearances": []
+    },
+    "2609.19907": {
+      "title": "GS-PI: An Optimization-Decoupled Appearance Decomposition Approach for Generating PBR Gaussian Assets",
+      "digest": "2026-09-18",
+      "content_day": "2026-09-17",
+      "first_seen": "2026-09-18",
+      "reappearances": []
+    },
+    "2609.19688": {
+      "title": "LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction",
+      "digest": "2026-09-18",
+      "content_day": "2026-09-17",
+      "first_seen": "2026-09-18",
+      "reappearances": []
+    },
+    "2609.18293": {
+      "title": "Function-Preserving Data Generation for Zero-Shot Real-to-Sim-to-Real Manipulation",
+      "digest": "2026-09-18",
+      "content_day": "2026-09-16",
+      "first_seen": "2026-09-18",
+      "note": "Backlog from 2026-09-16; first included on recovery publish 2026-09-18.",
+      "reappearances": []
+    },
+    "2609.20817": {
+      "title": "FAMOS: Feed-Forward 3D Articulation Modeling from Sparse Observations",
+      "content_day": "2026-09-18",
+      "digest": "2026-09-19",
+      "first_seen": "2026-09-19",
+      "reappearances": []
+    },
+    "2609.20673": {
+      "title": "FunArt: Decoding Functional Structure and Articulation from Generative 3D Latents",
+      "content_day": "2026-09-18",
+      "digest": "2026-09-19",
+      "first_seen": "2026-09-19",
+      "reappearances": []
+    },
+    "2609.19119": {
+      "title": "Track, Articulate, Act: Generating Articulation from Casual Human Videos",
+      "content_day": "2026-09-18",
+      "digest": "2026-09-19",
+      "first_seen": "2026-09-19",
+      "reappearances": [],
+      "note": "Neighbor-day backlog (arXiv 2026-09-16); first inclusion."
+    },
+    "2609.20791": {
+      "title": "StageGuard: Learning Stage Transitions for Long-Horizon Robot Tasks via Agentic Distillation",
+      "content_day": "2026-09-18",
+      "digest": "2026-09-19",
+      "first_seen": "2026-09-19",
+      "reappearances": []
+    },
+    "2609.19421": {
+      "title": "RGS: Reflection-aware Gaussian Splatting via Learning Geometry Continuity for Reflective Objects",
+      "content_day": "2026-09-18",
+      "digest": "2026-09-19",
+      "first_seen": "2026-09-19",
+      "reappearances": [],
+      "note": "Neighbor-day backlog (arXiv 2026-09-16); ICRA 2026 per author comments."
+    },
+    "2609.19142": {
+      "title": "PointZero: 3D Point Track Completion for Learning Transferable 3D Dynamics",
+      "content_day": "2026-09-19",
+      "digest": "2026-09-20",
+      "first_seen": "2026-09-20",
+      "reappearances": [],
+      "note": "Weekend neighbor backlog (arXiv 2026-09-16); first inclusion."
+    },
+    "2609.19463": {
+      "title": "ParticleSplat: Self-supervised Object-centric Latent Particle Splatting",
+      "content_day": "2026-09-19",
+      "digest": "2026-09-20",
+      "first_seen": "2026-09-20",
+      "reappearances": [],
+      "note": "Weekend neighbor backlog (arXiv 2026-09-16); first inclusion."
+    },
+    "2609.20586": {
+      "title": "CoRef-GS: Cooperative Referring Gaussian Splatting for Multi-Agent Scene Understanding",
+      "content_day": "2026-09-19",
+      "digest": "2026-09-20",
+      "first_seen": "2026-09-20",
+      "reappearances": [],
+      "note": "Weekend neighbor backlog (arXiv 2026-09-17); first inclusion."
+    },
+    "2609.20623": {
+      "title": "PhGS: Post-Hoc Pruning and Refinement of Single-View Feed-Forward 3D Gaussian Reconstructions",
+      "content_day": "2026-09-19",
+      "digest": "2026-09-20",
+      "first_seen": "2026-09-20",
+      "reappearances": [],
+      "note": "Weekend neighbor backlog (arXiv 2026-09-17); first inclusion."
+    },
+    "2609.18164": {
+      "title": "Energy-Regularized Imitation Learning for Force- and Work-Aware Robotic Manipulation",
+      "content_day": "2026-09-19",
+      "digest": "2026-09-20",
+      "first_seen": "2026-09-20",
+      "reappearances": [],
+      "note": "Weekend neighbor backlog (arXiv 2026-09-16); ECCV 2026 Workshop per Comments."
+    },
+    "2609.19661": {
+      "title": "ReShoot: Generative Visual Domain Randomization of Recorded Robot Demonstrations for Visuomotor Policy Learning",
+      "content_day": "2026-09-20",
+      "digest": "2026-09-21",
+      "first_seen": "2026-09-21",
+      "reappearances": [],
+      "note": "Weekend neighbor backlog (arXiv 2026-09-17); first inclusion."
+    },
+    "2609.18004": {
+      "title": "Missing Bridges: Composition-Aware Active Imitation Learning",
+      "content_day": "2026-09-20",
+      "digest": "2026-09-21",
+      "first_seen": "2026-09-21",
+      "reappearances": [],
+      "note": "Weekend neighbor backlog (arXiv 2026-09-16); first inclusion."
+    },
+    "2609.20524": {
+      "title": "S4R: Scaling for Rigid-Body Interpenetration Resolution",
+      "content_day": "2026-09-20",
+      "digest": "2026-09-21",
+      "first_seen": "2026-09-21",
+      "reappearances": [],
+      "note": "Weekend neighbor backlog (arXiv 2026-09-17); SIGGRAPH Asia 2026 / TOG per manuscript."
+    },
+    "2609.20348": {
+      "title": "EliGSiR: Continual RGB-D Mapping with Gaussian Splatting under Bounded Compute",
+      "content_day": "2026-09-20",
+      "digest": "2026-09-21",
+      "first_seen": "2026-09-21",
+      "reappearances": [],
+      "note": "Weekend neighbor backlog (arXiv 2026-09-17); first inclusion."
+    },
+    "2609.20477": {
+      "title": "Visual Sim-to-Real Learning for Robotic Insertion under Geometric Variations: Application to Rebar Installation",
+      "content_day": "2026-09-20",
+      "digest": "2026-09-21",
+      "first_seen": "2026-09-21",
+      "reappearances": [],
+      "note": "Weekend neighbor backlog (arXiv 2026-09-17); first inclusion."
+    },
+    "2609.21650": {
+      "title": "SynthDemo-RL: Breaking the Zero-Reward Barrier in VLA Adaptation with LLM-Guided Synthetic Demonstrations",
+      "content_day": "2026-09-21",
+      "digest": "2026-09-22",
+      "first_seen": "2026-09-22",
+      "reappearances": [],
+      "note": "First inclusion from the 2026-09-21 arXiv announcement; first submission date is separately recorded in the digest."
+    },
+    "2609.21751": {
+      "title": "ForceTwin: Physics-informed Digital Twins for Robotic Manipulation from Instrumented Human Interaction",
+      "content_day": "2026-09-21",
+      "digest": "2026-09-22",
+      "first_seen": "2026-09-22",
+      "reappearances": [],
+      "note": "First inclusion from the 2026-09-21 arXiv announcement; first submission date is separately recorded in the digest."
+    },
+    "2609.21817": {
+      "title": "A Sim-to-Real Integration Pipeline for Training and Deployment of Chunk-Based VLA Manipulation Policies",
+      "content_day": "2026-09-21",
+      "digest": "2026-09-22",
+      "first_seen": "2026-09-22",
+      "reappearances": [],
+      "note": "First inclusion from the 2026-09-21 arXiv announcement; first submission date is separately recorded in the digest."
+    },
+    "2609.21054": {
+      "title": "Physically Based Rendering in the Latent Space",
+      "content_day": "2026-09-21",
+      "digest": "2026-09-22",
+      "first_seen": "2026-09-22",
+      "reappearances": [],
+      "note": "First inclusion from the 2026-09-21 arXiv announcement; first submission date is separately recorded in the digest."
+    },
+    "2609.21112": {
+      "title": "Demonstration Synthesis from a Single Scan via Gaussian Splatting for Visuomotor Policy Learning",
+      "content_day": "2026-09-22",
+      "digest": "2026-09-23",
+      "first_seen": "2026-09-23",
+      "reappearances": [],
+      "note": "First inclusion; adjacent-announcement backlog (submitted 2026-09-17); highly relevant to MiracleAug / demo synthesis."
+    },
+    "2609.21045": {
+      "title": "DEXTERA: From a Single Image to Deployable Dexterous Manipulation via Real-to-Sim-to-Real",
+      "content_day": "2026-09-22",
+      "digest": "2026-09-23",
+      "first_seen": "2026-09-23",
+      "reappearances": [],
+      "note": "First inclusion; adjacent-announcement backlog (submitted 2026-09-17); Real2Sim2Real dexterous line."
+    },
+    "2609.24778": {
+      "title": "H2RBench: A Real-to-Sim Benchmark for Evaluating Human-to-Robot Transfer",
+      "content_day": "2026-09-22",
+      "digest": "2026-09-23",
+      "first_seen": "2026-09-23",
+      "reappearances": [],
+      "note": "First inclusion from the 2026-09-22 arXiv announcement window; CoRL 2026; first submission 2026-09-21."
+    },
+    "2609.29621": {
+      "title": "AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing",
+      "short": "AgenticCADedit",
+      "first_seen": "2026-09-26",
+      "digest": "2026-09-26",
+      "content_day": "2026-09-25",
+      "reappearances": []
+    },
+    "2609.28766": {
+      "title": "TapeSim: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulation",
+      "short": "TapeSim",
+      "first_seen": "2026-09-26",
+      "digest": "2026-09-26",
+      "content_day": "2026-09-25",
+      "reappearances": []
+    },
+    "2609.29529": {
+      "title": "ToCo-Mesh: Topology-Consistent Dynamic Mesh Reconstruction via Adaptive Tessellation and Surface-Aligned 2DGS",
+      "short": "ToCo-Mesh",
+      "first_seen": "2026-09-26",
+      "digest": "2026-09-26",
+      "content_day": "2026-09-25",
+      "reappearances": []
+    },
+    "2609.30249": {
+      "title": "RAPID: Robot Agentic Programming from Demonstrations",
+      "short": "RAPID",
+      "first_seen": "2026-09-27",
+      "digest": "2026-09-27",
+      "content_day": "2026-09-26",
+      "reappearances": [],
+      "note": "First submission 2026-09-24; 2026-09-25 arXiv announcement batch; weekend backlog. Original methods and key experiments read."
+    },
+    "2609.30092": {
+      "title": "Self-Adaptive VLA for Robust Robot Deployment",
+      "short": "Self-Adaptive VLA",
+      "first_seen": "2026-09-27",
+      "digest": "2026-09-27",
+      "content_day": "2026-09-26",
+      "reappearances": [],
+      "note": "First submission 2026-09-24; 2026-09-25 arXiv announcement batch; weekend backlog. Original methods and key experiments read."
+    },
+    "2609.29836": {
+      "title": "SplatLabel: Pseudo-Labelling through 4D Gaussian Splatting",
+      "short": "SplatLabel",
+      "first_seen": "2026-09-27",
+      "digest": "2026-09-27",
+      "content_day": "2026-09-26",
+      "reappearances": [],
+      "note": "First submission 2026-09-24; 2026-09-25 arXiv announcement batch; weekend backlog. Original methods and key experiments read."
+    },
+    "2609.31418": {
+      "title": "CognitiveReality: Robot-Agnostic Semantic Gaussian Mapping with an LLM Agent for Immersive Collaborative VR Teleoperation",
+      "short": "CognitiveReality",
+      "first_seen": "2026-09-29",
+      "digest": "2026-09-29",
+      "content_day": "2026-09-28",
+      "reappearances": [],
+      "note": "Monday 2026-09-28 arXiv announcement (submitted 2026-09-25); full HTML method+eval read; original architecture figure."
+    },
+    "2609.31337": {
+      "title": "Representation-Guided Generation and Integration of Executable Programs for Robot Manipulation",
+      "short": "RIVET",
+      "first_seen": "2026-09-29",
+      "digest": "2026-09-29",
+      "content_day": "2026-09-28",
+      "reappearances": [],
+      "note": "Monday announcement; RIVET framework; full HTML method read; original pipeline figure."
+    },
+    "2609.31339": {
+      "title": "ChronoFuseGS: Multi-Temporal Gaussian Fusion with Per-Splat Persistence and Change Visualization",
+      "short": "ChronoFuseGS",
+      "first_seen": "2026-09-29",
+      "digest": "2026-09-29",
+      "content_day": "2026-09-28",
+      "reappearances": [],
+      "note": "Pacific Graphics 2026; Monday announcement; full HTML method read; original pipeline figure."
+    },
+    "2609.31374": {
+      "title": "RECAST: From Log Replay to Closed-Loop Driving Simulation with View-Complete Actors",
+      "short": "RECAST",
+      "first_seen": "2026-09-29",
+      "digest": "2026-09-29",
+      "content_day": "2026-09-28",
+      "reappearances": [],
+      "note": "Monday announcement; closed-loop driving with view-complete actors; full HTML method+Q1 table read; original pipeline figure."
+    },
+    "2609.35575": {
+      "title": "F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement",
+      "short": "F4R",
+      "first_seen": "2026-09-30",
+      "digest": "2026-09-30",
+      "content_day": "2026-09-29",
+      "reappearances": [],
+      "note": "Failover digest; failure-driven Real2Sim2Real loop; full HTML method read; original pipeline figure."
+    },
+    "2609.34010": {
+      "title": "ZeroBot: Learning from Scratch in Minutes with Generative Real2Sim",
+      "short": "ZeroBot",
+      "first_seen": "2026-09-30",
+      "digest": "2026-09-30",
+      "content_day": "2026-09-29",
+      "reappearances": [],
+      "note": "IEEE RA-L 2026; generative Real2Sim zero-demo RL; full HTML method read; original pipeline figure."
+    },
+    "2609.33982": {
+      "title": "Test-Time Spatial Reasoning for Robot Manipulation Using Generative Real-to-Sim",
+      "short": "Simify",
+      "first_seen": "2026-09-30",
+      "digest": "2026-09-30",
+      "content_day": "2026-09-29",
+      "reappearances": [],
+      "note": "Comments mark IROS 2026; test-time parallel sim evolutionary search; full HTML method read; original teaser figure."
+    },
+    "2609.35311": {
+      "title": "RoGSW4RLD: Feed-Forward 4D Gaussian Lifting for Robot World Model Rollouts",
+      "short": "RoGSW4RLD",
+      "first_seen": "2026-09-30",
+      "digest": "2026-09-30",
+      "content_day": "2026-09-29",
+      "reappearances": [],
+      "note": "4D Gaussian lifting of world-model rollouts with robot kinematics; full HTML method read; original pipeline figure."
+    },
+    "2609.37089": {
+      "title": "Real2Gym: Building Gyms from Videos, Bringing Skills to Robots",
+      "short": "Real2Gym",
+      "first_seen": "2026-10-01",
+      "digest": "2026-10-01",
+      "content_day": "2026-09-30",
+      "reappearances": [],
+      "note": "Agentic Real2Sim2Real gym construction with native physics validation and skill library; compares to GPT-6 Astra; full HTML method read; original pipeline figure."
+    },
+    "2609.38172": {
+      "title": "Counterfactual Video Generation Enables Scalable Humanoid Loco-Manipulation",
+      "short": "PRISM",
+      "first_seen": "2026-10-01",
+      "digest": "2026-10-01",
+      "content_day": "2026-09-30",
+      "reappearances": [],
+      "note": "CoRL 2026; V2V counterfactual videos + contact-anchored real2sim for humanoid loco-manipulation; full HTML method read; original method figure."
+    },
+    "2609.36024": {
+      "title": "CoDimRecon: Agentic Reconstruction of Sim-Ready 3D Scenes with Deformable Curves, Surfaces, and Volumes",
+      "short": "CoDimRecon",
+      "first_seen": "2026-10-01",
+      "digest": "2026-10-01",
+      "content_day": "2026-09-30",
+      "reappearances": [],
+      "note": "Agentic sim-ready reconstruction for rigid/articulated/deformable assets by curve/surface/volume; HTML+PDF affiliation read; original overview figure."
+    },
+    "2609.35318": {
+      "title": "DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library",
+      "short": "DexAgent",
+      "first_seen": "2026-10-01",
+      "digest": "2026-10-01",
+      "content_day": "2026-09-30",
+      "reappearances": [],
+      "note": "Agentic Human2Sim2Robot with self-evolving tool library for dexterous tasks; HTML+PDF affiliation read; original method figure."
+    },
+    "2609.39820": {
+      "title": "Learning from Runtime Feedback through Failure-Bank Self-Evolution for Vision-Language-Action Models",
+      "short": "FailBank",
+      "first_seen": "2026-10-02",
+      "digest": "2026-10-02",
+      "content_day": "2026-10-01",
+      "reappearances": [],
+      "note": "Failure-bank self-evolution from observe-only CBF runtime feedback for VLA; full HTML method read; original pipeline figure."
+    },
+    "2609.36593": {
+      "title": "Text2Sim: Agentic Physics-Based Simulation Generation with Distilled Expertise",
+      "short": "Text2Sim",
+      "first_seen": "2026-10-02",
+      "digest": "2026-10-02",
+      "content_day": "2026-10-01",
+      "reappearances": [],
+      "note": "Agentic text-to-executable physics sims on Genesis with Debug Cards; compares GPT-6 Astra; full HTML method read; original pipeline figure."
+    },
+    "2609.38418": {
+      "title": "PneuTac: Tactile Manipulation with Soft Pneumatic Robots via Unified MPM-Gaussian Splatting Simulation",
+      "short": "PneuTac",
+      "first_seen": "2026-10-02",
+      "digest": "2026-10-02",
+      "content_day": "2026-10-01",
+      "reappearances": [],
+      "note": "Unified MPM-3DGS sim for soft pneumatic robots and vision-based tactile; demo augmentation; full HTML method read; original pipeline figure."
+    },
+    "2609.39601": {
+      "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
+      "short": "GroundingPI",
+      "first_seen": "2026-10-02",
+      "digest": "2026-10-02",
+      "content_day": "2026-10-01",
+      "reappearances": [],
+      "note": "4B grounding foundation with visual primitives; transfer to VLA/driving; full HTML method read; original architecture figure."
+    },
+    "2610.01863": {
+      "title": "LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction",
+      "short": "LiteReality-Agent",
+      "first_seen": "2026-10-03",
+      "digest": "2026-10-03",
+      "content_day": "2026-10-02",
+      "reappearances": [],
+      "note": "Agentic RGB-D indoor reconstruction into executable Room.py with articulated assets, geometry/support gates and MuJoCo export; full HTML method read; original Figure 2 reproduced."
+    },
+    "2610.01178": {
+      "title": "Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation",
+      "short": "Recova",
+      "first_seen": "2026-10-03",
+      "digest": "2026-10-03",
+      "content_day": "2026-10-02",
+      "reappearances": [],
+      "note": "Digital-twin recovery discovery plus separate task/recovery policies and four-station real-robot DAgger loop; full HTML method and key experiments read; original Figure 2 reproduced."
+    },
+    "2610.10852": {
+      "title": "Sensitivity as an Arbitrary Output Variable for Differentiable Rendering",
+      "short": "Sensitivity AOV",
+      "first_seen": "2026-10-11",
+      "digest": "2026-10-11",
+      "content_day": "2026-10-10",
+      "reappearances": [],
+      "note": "Reverse-mode sensitivity buffer over parameter hierarchy with deferred views; HTML read; Figure 2 reproduced."
+    },
+    "2610.10554": {
+      "title": "GaussianBench: Physics-Fidelity Evaluation for Gaussian Scene Representations",
+      "short": "GaussianBench",
+      "first_seen": "2026-10-11",
+      "digest": "2026-10-11",
+      "content_day": "2026-10-10",
+      "reappearances": [],
+      "note": "Physics-fidelity benchmark (PASS/FAIL/NA/INVALID) over six physics-GS systems; HTML read; Figure 1 reproduced."
+    },
+    "2610.05576": {
+      "title": "SteadySplats: Resampling of Low-Variance Gaussians for High-Fidelity Stochastic Rendering",
+      "short": "SteadySplats",
+      "first_seen": "2026-10-12",
+      "digest": "2026-10-12",
+      "content_day": "2026-10-11",
+      "reappearances": [],
+      "note": "Color-variance regularizer plus spatial/temporal SNIS resampling for stochastic OIT 3DGS; HTML method and limitations read; original Figure 1."
+    },
+    "2610.12333": {
+      "title": "RiCo: Neural Simulation of Rigid-Body Interactions via Local Contact Reasoning",
+      "short": "RiCo",
+      "first_seen": "2026-10-12",
+      "digest": "2026-10-12",
+      "content_day": "2026-10-11",
+      "reappearances": [],
+      "note": "Sparse local contact neighborhoods plus intra-object point transformer for passive rigid-body neural simulation; HTML method/experiments read; original Figure 2."
+    },
+    "2610.13498": {
+      "title": "A Hybrid and Hierarchical Ray Tracing Method for Efficient 3D Gaussian Rendering",
+      "short": "H2-Ray",
+      "first_seen": "2026-10-13",
+      "digest": "2026-10-13",
+      "content_day": "2026-10-12",
+      "reappearances": [],
+      "note": "Load-balanced spatial BVH, ray-cluster path reuse and unified Gaussian/triangle intersection engine for ray-traced 3DGS (modeled RT Core + measured CUDA); HTML method/evaluation read; original Fig. 1."
+    },
+    "2610.13757": {
+      "title": "Gaussian Splatting with Reflections Guided by What is Seen",
+      "short": "Reflections Guided by What is Seen",
+      "first_seen": "2026-10-13",
+      "digest": "2026-10-13",
+      "content_day": "2026-10-12",
+      "reappearances": [],
+      "note": "ICIP 2026. 2DGS with primary+secondary Gaussians traced in the reflection pass for near-field reflections; NearRef dataset; HTML method/ablation read; original Figure 1."
+    },
+    "2610.13541": {
+      "title": "Efficient Confidence-Aware Densification for 3DGS",
+      "short": "Confidence-Aware Densification",
+      "first_seen": "2026-10-14",
+      "digest": "2026-10-14",
+      "content_day": "2026-10-12",
+      "reappearances": [],
+      "note": "Error-driven densification inside fixed-budget 3DGS-MCMC: screen-space-gradient + low-confidence sampling and max-blend-weight relocation; HTML method/ablation read; original Fig. 1."
+    },
+    "2609.27600": {
+      "title": "ARS-Avatar: Animatable and Relightable Surfel Avatars with Learnable Ambient Occlusion",
+      "short": "ARS-Avatar",
+      "first_seen": "2026-10-14",
+      "digest": "2026-10-14",
+      "content_day": "2026-10-12",
+      "reappearances": [],
+      "note": "v1 2026-09-23, v3 2026-10-09 (10-12 replacement listing). Relightable surfel avatars with differentiable SSAO via finite-difference per-part radius; HTML method read; original Fig. 2."
+    },
+    "2610.13860": {
+      "title": "Make It Flow: Animating Water in 3D Gaussian Splatting Scenes",
+      "short": "Make It Flow",
+      "first_seen": "2026-10-15",
+      "digest": "2026-10-15",
+      "content_day": "2026-10-14",
+      "arxiv": "2610.13860"
+    },
+    "2610.15573": {
+      "title": "Walk-on-Ambient-Patch: Solver-Adapted Isometric Embeddings for Projected Walk on Spheres",
+      "short": "Walk-on-Ambient-Patch",
+      "first_seen": "2026-10-15",
+      "digest": "2026-10-15",
+      "content_day": "2026-10-14",
+      "arxiv": "2610.15573"
+    },
+    "2610.06035": {
+      "title": "Casual Flash Lighting for Gaussian Splat Inverse Rendering",
+      "short": "Casual Flash",
+      "note": "Full HTML methods, Tables I-II and limitations read. Explicit backlog from October 5. Requires flash observations and MVInverse priors; relighting evaluation uses predicted G-buffers and SSRT.",
+      "first_seen": "2026-10-15",
+      "digest": "2026-10-15",
+      "content_day": "2026-10-14",
+      "reappearances": []
+    },
+    "10.1109/OJSP.2026.3735472": {
+      "title": "Shadow-Aware Inverse Rendering in Gaussian Splatting",
+      "short": "Shadow-Aware GS",
+      "note": "Author manuscript methods and experiments read. Pixelwise directional visibility and segment-wise albedo constraints. Accepted month listed as September 2026; exact publication date unconfirmed. Relighting PSNR does not exceed IRGS.",
+      "first_seen": "2026-10-15",
+      "digest": "2026-10-15",
+      "content_day": "2026-10-14",
+      "reappearances": []
+    },
+    "2610.19847": {
+      "title": "VisibilitySplat: Ray-Traced Occlusion for Relighting with 3D Gaussian Splatting",
+      "short": "VisibilitySplat",
+      "first_seen": "2026-10-16",
+      "digest": "2026-10-16",
+      "content_day": "2026-10-15",
+      "reappearances": [],
+      "note": "WSCG 2026; sparse BVH ray-traced transmittance visibility for 3DGS inverse rendering; full HTML methods, tables and limitations read; original Figure 2."
+    },
+    "2610.20341": {
+      "title": "InfiniSplat v2: Analyzing and Improving Feed-Forward 3DGS from Any Views",
+      "short": "InfiniSplat v2",
+      "first_seen": "2026-10-16",
+      "digest": "2026-10-16",
+      "content_day": "2026-10-15",
+      "reappearances": [],
+      "note": "Multi-view feed-forward 3DGS; frozen DA3 geometry, scale-aligned cameras, large-angle supervision and learned refinement; full HTML methods and appendix read; original Figure 2."
+    },
+    "2610.21584": {
+      "title": "Geometric Queries on Tessellation-Free Displaced Surfaces",
+      "short": "Displaced Surface Queries",
+      "first_seen": "2026-10-17",
+      "digest": "2026-10-17",
+      "content_day": "2026-10-16",
+      "arxiv": "2610.21584"
+    },
+    "2610.21090": {
+      "title": "RoboCloth: A Large-Scale Real Cloth Material Dataset for Neural Reflectance Reconstruction",
+      "short": "RoboCloth",
+      "first_seen": "2026-10-17",
+      "digest": "2026-10-17",
+      "content_day": "2026-10-16",
+      "arxiv": "2610.21090"
+    },
+    "2610.19520": {
+      "title": "Spectral World Renderer: Unified 3D Hyperspectral Unmixing",
+      "short": "Spectral World Renderer",
+      "first_seen": "2026-10-18",
+      "digest": "2026-10-18",
+      "content_day": "2026-10-17",
+      "arxiv": "2610.19520"
+    },
+    "2610.13503": {
+      "title": "SplatQ: Interaction-Aware Pruning of 3D Gaussian Splatting via Quadratic Selection",
+      "short": "SplatQ",
+      "first_seen": "2026-10-18",
+      "digest": "2026-10-18",
+      "content_day": "2026-10-17",
+      "arxiv": "2610.13503"
+    },
+    "2610.11653": {
+      "title": "Tabula Rasa: Monte Carlo estimation of unit-variance noise with controlled spatio-temporal correlation",
+      "short": "Tabula Rasa",
+      "first_seen": "2026-10-19",
+      "digest": "2026-10-19",
+      "content_day": "2026-10-18",
+      "arxiv": "2610.11653"
+    },
+    "2610.21865": {
+      "title": "From Sketch to Scene: Relightable Garment Reconstruction from Marked Sketches",
+      "short": "From Sketch to Scene",
+      "first_seen": "2026-10-19",
+      "digest": "2026-10-19",
+      "content_day": "2026-10-18",
+      "arxiv": "2610.21865"
+    },
+    "2610.22778": {
+      "title": "Direct Conditional Parameterization for N-Dimensional Splatting",
+      "short": "dGS / dBS",
+      "first_seen": "2026-10-20",
+      "digest": "2026-10-20",
+      "content_day": "2026-10-19",
+      "reappearances": [],
+      "note": "Directly parameterizes conditional opacity precision (Cholesky) and factorized query-to-position regression with per-dimension coupling for N-D Gaussian/Beta splatting; NeurIPS 2026; full HTML methods and results read; original Figure 2 reproduced."
+    },
+    "2610.23237": {
+      "title": "X-Splat: Unified Gaussian Splatting for Joint RGB and X-ray 3D Reconstruction",
+      "short": "X-Splat",
+      "first_seen": "2026-10-20",
+      "digest": "2026-10-20",
+      "content_day": "2026-10-19",
+      "reappearances": [],
+      "note": "One Gaussian set with shared geometry, X-ray density on all primitives and RGB appearance only on a surface subset; proxy-based Sim(3) alignment and CT-guided depth loss; SIGGRAPH Asia 2026; full HTML read; original Figure 1 reproduced."
+    },
+    "2610.24812": {
+      "title": "SwitchSplat: Learning Discrete Object States from Casually Captured Scenes",
+      "short": "SwitchSplat",
+      "first_seen": "2026-10-21",
+      "digest": "2026-10-21",
+      "content_day": "2026-10-20",
+      "reappearances": [],
+      "note": "Static base plus per-object binary on/off Gaussian slots with differentiable softmax assignment and learnable temporal windows; SIGGRAPH Asia 2026; full HTML methods, Table 1 and limitations read; original pipeline figure reproduced."
+    },
+    "2610.25297": {
+      "title": "Walk in Envelopes: Efficient Branching Walk-on-Spheres via Certified Solution Bounds",
+      "short": "WiE",
+      "first_seen": "2026-10-21",
+      "digest": "2026-10-21",
+      "content_day": "2026-10-20",
+      "reappearances": [],
+      "note": "Certified lower/upper envelopes drive a generalized Doob transform of branching WoS into split/return-0/return-1 events, sampled exactly with screened WoS kernels; full HTML theory, Table 1 and limitations read; original Figure 1 reproduced."
+    },
+    "2610.27108": {
+      "title": "Counting Contributions, Not Views: Occlusion-Aware Densification for 3D Gaussian Splatting",
+      "short": "Occlusion-Aware Densification",
+      "note": "ACCV 2026 Oral; occlusion-aware visibility filter plus average-contribution normalizer for 3DGS ADC; HTML method, results and limitations read; original Figure 1 reproduced.",
+      "first_seen": "2026-10-22",
+      "digest": "2026-10-22",
+      "content_day": "2026-10-21",
+      "reappearances": []
+    },
+    "2610.28632": {
+      "title": "Joints, Camera, Action! Co-Generating 3D Motion and Video for Arbitrary Rigs",
+      "short": "JCA",
+      "note": "Rig-conditioned motion DiT coupled to pretrained video model via cross-attention; joint localization head for camera fitting; ~200K video-motion pairs; original Figure 2 reproduced.",
+      "first_seen": "2026-10-22",
+      "digest": "2026-10-22",
+      "content_day": "2026-10-21",
+      "reappearances": []
+    },
+    "2610.28628": {
+      "title": "Learning Adaptable Dexterous Skills via Hybrid Dexterous Mimicking",
+      "short": "AdaDex",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-22",
+      "digest": "2026-10-22",
+      "content_day": "2026-10-21",
+      "reappearances": []
+    },
+    "2610.28490": {
+      "title": "Learning from Automatic 3D Gaussian Splatting Edits for Online Bayesian Scene Change Detection",
+      "short": "3DGS-edit change detection",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-22",
+      "digest": "2026-10-22",
+      "content_day": "2026-10-21",
+      "reappearances": []
+    },
+    "2610.29780": {
+      "title": "JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling",
+      "short": "JointLight",
+      "note": "Must-read; SIGGRAPH Asia 2026 Conference Papers.",
+      "first_seen": "2026-10-23",
+      "digest": "2026-10-23",
+      "content_day": "2026-10-22",
+      "reappearances": []
+    },
+    "2610.29106": {
+      "title": "DriftNeRF: Cross-Ray Density Drifting for Sparse-View Neural Radiance Fields",
+      "short": "DriftNeRF",
+      "note": "Full entry.",
+      "first_seen": "2026-10-23",
+      "digest": "2026-10-23",
+      "content_day": "2026-10-22",
+      "reappearances": []
+    },
+    "2610.29517": {
+      "title": "AutoPhyX: Automatic Text-Condition Physics Property Generation",
+      "short": "AutoPhyX",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-23",
+      "digest": "2026-10-23",
+      "content_day": "2026-10-22",
+      "reappearances": []
+    },
+    "2610.30033": {
+      "title": "RLMuscle: Muscle-Driven Character Animation via Reinforcement Learning",
+      "short": "RLMuscle",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-23",
+      "digest": "2026-10-23",
+      "content_day": "2026-10-22",
+      "reappearances": []
+    },
+    "2610.28827": {
+      "title": "WorldStream: Streaming Interactive 3D Worlds with Hierarchical Planning and Persistent State",
+      "short": "WorldStream",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-23",
+      "digest": "2026-10-23",
+      "content_day": "2026-10-22",
+      "reappearances": []
+    },
+    "2610.30619": {
+      "title": "GSHeadRelight: Fast Relightability for 3D Gaussian Head Synthesis",
+      "short": "GSHeadRelight",
+      "note": "Must-read; SIGGRAPH 2025 paper first posted to arXiv 2026-10-22.",
+      "first_seen": "2026-10-24",
+      "digest": "2026-10-24",
+      "content_day": "2026-10-23",
+      "reappearances": []
+    },
+    "2610.30468": {
+      "title": "SplatLab: Autonomous Scientific Discovery for 3DGS Research",
+      "short": "SplatLab",
+      "note": "Optional read; NeurIPS 2026.",
+      "first_seen": "2026-10-24",
+      "digest": "2026-10-24",
+      "content_day": "2026-10-23",
+      "reappearances": []
+    },
+    "2610.30910": {
+      "title": "H-2DGS: Height-Field Gaussian Splatting for Sharp and Deformable Neurosurgical Surface Reconstruction",
+      "short": "H-2DGS",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-24",
+      "digest": "2026-10-24",
+      "content_day": "2026-10-23",
+      "reappearances": []
+    },
+    "2610.30149": {
+      "title": "A Tutte-Like Theorem for Injective Flows on Meshes",
+      "short": "Tutte-like injective flows",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-24",
+      "digest": "2026-10-24",
+      "content_day": "2026-10-23",
+      "reappearances": []
+    },
+    "2610.26067": {
+      "title": "PhysSkin++: Real-Time and Generalizable Physics-Based Animation via Self-Supervised Neural Skinning",
+      "short": "PhysSkin++",
+      "note": "必读; extended version of CVPR 2026 PhysSkin; neural skinning fields bound to 3DGS.",
+      "first_seen": "2026-10-25",
+      "digest": "2026-10-25",
+      "content_day": "2026-10-24",
+      "reappearances": []
+    },
+    "2610.27999": {
+      "title": "Matrix-Game 4.0: Harnessing Video Models for Real-Time Playable Game Worlds",
+      "short": "Matrix-Game 4.0",
+      "note": "选读; engine harness + distilled causal video re-renderer, 60 FPS on RTX 5090.",
+      "first_seen": "2026-10-25",
+      "digest": "2026-10-25",
+      "content_day": "2026-10-24",
+      "reappearances": []
+    },
+    "2610.28131": {
+      "title": "OV-Foam: How 3D Representations Shape Semantic Feature Lifting",
+      "short": "OV-Foam",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-25",
+      "digest": "2026-10-25",
+      "content_day": "2026-10-24",
+      "reappearances": []
+    },
+    "2610.24075": {
+      "title": "OrTeN: Neural Inverse Graphics for Joint Terrain and Line-scan Camera Trajectory Reconstruction",
+      "short": "OrTeN",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-25",
+      "digest": "2026-10-25",
+      "content_day": "2026-10-24",
+      "reappearances": []
+    },
+    "2610.30337": {
+      "title": "MoRE: Motion-Regularized Encoding for Articulated 3D Generation",
+      "short": "MoRE",
+      "note": "Must-read: joint-line encoding plus differentiable anchor-motion regularizer; rest-pose Gaussians articulated by part transforms.",
+      "first_seen": "2026-10-26",
+      "digest": "2026-10-26",
+      "content_day": "2026-10-25",
+      "reappearances": []
+    },
+    "2610.30326": {
+      "title": "R4DGS: Referring Segmentation in 4D Gaussian Splatting",
+      "short": "R4DGS",
+      "note": "Optional read (ACM MM 2026): training-free entity bank over 4DGS with MLLM constrained selection.",
+      "first_seen": "2026-10-26",
+      "digest": "2026-10-26",
+      "content_day": "2026-10-25",
+      "reappearances": []
+    },
+    "2608.29925": {
+      "title": "Dior: Drawing the Light of Image via Material-Decoupled Illumination Representation",
+      "short": "Dior",
+      "note": "Brief listing only in 其他值得一扫 (v2 2026-10-22).",
+      "first_seen": "2026-10-26",
+      "digest": "2026-10-26",
+      "content_day": "2026-10-25",
+      "reappearances": []
+    },
+    "2610.31293": {
+      "title": "RecallGS: Geometry-Grounded Recall for Online Semantic Gaussian Splatting",
+      "short": "RecallGS",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-26",
+      "digest": "2026-10-26",
+      "content_day": "2026-10-25",
+      "reappearances": []
+    },
+    "2610.32075": {
+      "title": "RADIANT: Object-Centric Feed-Forward Global Illumination",
+      "short": "RADIANT",
+      "note": "Must-read: 32 patch tokens per object, invariant form-factor attention, point-splat primary visibility; +3.3 dB over RenderFormer.",
+      "first_seen": "2026-10-27",
+      "digest": "2026-10-27",
+      "content_day": "2026-10-26",
+      "reappearances": []
+    },
+    "2610.31834": {
+      "title": "WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations",
+      "short": "WorldMirror",
+      "note": "Optional read: router agent over construction graph with verification rewinds; direct DROID trajectory replay vs GPT-6 Astra.",
+      "first_seen": "2026-10-27",
+      "digest": "2026-10-27",
+      "content_day": "2026-10-26",
+      "reappearances": []
+    },
+    "2610.32250": {
+      "title": "Easy-3Dfy: Object-Level Geometric Composition for Single-Image 3D Scene Construction",
+      "short": "Easy-3Dfy",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-27",
+      "digest": "2026-10-27",
+      "content_day": "2026-10-26",
+      "reappearances": []
+    },
+    "2610.32978": {
+      "title": "SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning",
+      "short": "SceneBloom",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-27",
+      "digest": "2026-10-27",
+      "content_day": "2026-10-26",
+      "reappearances": []
+    },
+    "2610.25068": {
+      "title": "Localization and Neural Splatting on the Edge: An FPGA Scene Memory for Robots",
+      "short": "LENS",
+      "note": "Brief listing only in 其他值得一扫 (v2 2026-10-23).",
+      "first_seen": "2026-10-27",
+      "digest": "2026-10-27",
+      "content_day": "2026-10-26",
+      "reappearances": []
+    },
+    "2610.34745": {
+      "title": "SceneAgent: An Agentic Pipeline from 3D and 4D Captures to Simulation Environments",
+      "short": "SceneAgent",
+      "note": "Must-read full entry.",
+      "first_seen": "2026-10-28",
+      "digest": "2026-10-28",
+      "content_day": "2026-10-27",
+      "reappearances": []
+    },
+    "2610.35626": {
+      "title": "Robot-Aligned 3D Gaussian Splatting for Precise Reaching with Wrist-Camera VLA Policies",
+      "short": "PrecisionReach-GS",
+      "note": "Optional-read full entry.",
+      "first_seen": "2026-10-28",
+      "digest": "2026-10-28",
+      "content_day": "2026-10-27",
+      "reappearances": []
+    },
+    "2610.35224": {
+      "title": "GaussianSpline: Adaptive Bézier Splines for Highly Dynamic 4D Gaussian Splatting",
+      "short": "GaussianSpline",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-28",
+      "digest": "2026-10-28",
+      "content_day": "2026-10-27",
+      "reappearances": []
+    },
+    "2610.33060": {
+      "title": "MARC: Mechanism-Aware Reflective Correction for Articulated Object Code Generation",
+      "short": "MARC",
+      "note": "Brief listing only in 其他值得一扫 (v1 2026-10-19, cross-listed 10-27).",
+      "first_seen": "2026-10-28",
+      "digest": "2026-10-28",
+      "content_day": "2026-10-27",
+      "reappearances": []
+    },
+    "2610.35756": {
+      "title": "VidEdit3D: Flexible 3D Gaussian Editing with Video Diffusion",
+      "short": "VidEdit3D",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-28",
+      "digest": "2026-10-28",
+      "content_day": "2026-10-27",
+      "reappearances": []
+    },
+    "2610.34344": {
+      "title": "Birth-Death Structural Learning for 3D Gaussian Splatting",
+      "short": "Birth-Death 3DGS",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-28",
+      "digest": "2026-10-28",
+      "content_day": "2026-10-27",
+      "reappearances": []
+    },
+    "2610.35854": {
+      "title": "FL4N: Feed-forward Latent Model for 4D Novel View Synthesis",
+      "short": "FL4N",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-28",
+      "digest": "2026-10-28",
+      "content_day": "2026-10-27",
+      "reappearances": []
+    },
+    "2610.37036": {
+      "title": "GraftRay: Physically Based Mesh Insertion into Gaussian Splatting Scenes via Path Tracing",
+      "short": "GraftRay",
+      "note": "Must-read: per-Gaussian material priors, rectangular area emitters, censored-LDR radiance fit over path-traced basis images, stochastic-transparency OptiX path tracer, differential compositing.",
+      "first_seen": "2026-10-29",
+      "digest": "2026-10-29",
+      "content_day": "2026-10-28",
+      "reappearances": []
+    },
+    "2610.37668": {
+      "title": "Honeycomb-Surfels: Compact Hexagonal Primitives for Efficient Scene Rendering and Reconstruction",
+      "short": "Hexels",
+      "note": "Optional: hexagonal surfels with first-order color field; memory-matched gains over 2DGS.",
+      "first_seen": "2026-10-29",
+      "digest": "2026-10-29",
+      "content_day": "2026-10-28",
+      "reappearances": []
+    },
+    "2610.37170": {
+      "title": "From 12 to 200 Demonstrations: How ACT, Diffusion Policy, SmolVLA and π0.5 Scale on a Low-Cost Arm",
+      "short": "SO-101 scaling",
+      "note": "Optional: real-robot data-scaling study on SO-101; π0.5 recipe sensitivity (LoRA vs action expert).",
+      "first_seen": "2026-10-29",
+      "digest": "2026-10-29",
+      "content_day": "2026-10-28",
+      "reappearances": []
+    },
+    "2610.36420": {
+      "title": "SO-101 Bench: Accessible Spatial Manipulation",
+      "short": "SO-101 Bench",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-29",
+      "digest": "2026-10-29",
+      "content_day": "2026-10-28",
+      "reappearances": []
+    },
+    "2610.36931": {
+      "title": "From Walks to Skeletons: A Reusable Transport Architecture for Interactive Monte Carlo PDE Solvers",
+      "short": "Transport Skeletons",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-29",
+      "digest": "2026-10-29",
+      "content_day": "2026-10-28",
+      "reappearances": []
+    },
+    "2610.35904": {
+      "title": "ObjectTwin: Measuring the Asset Correspondence Gap for Capture-Anchored Digital Twins",
+      "short": "ObjectTwin",
+      "note": "Brief listing only in 其他值得一扫.",
+      "first_seen": "2026-10-29",
+      "digest": "2026-10-29",
+      "content_day": "2026-10-28",
+      "reappearances": []
+    },
+    "2610.36598": {
+      "title": "OpenJaws: An Open Hardware UMI Framework with Stereo Localization for Generalist Manipulation",
+      "short": "OpenJaws",
+      "first_seen": "2026-10-30",
+      "digest": "2026-10-30",
+      "content_day": "2026-10-29",
+      "reappearances": [],
+      "note": "Must-read full section."
+    },
+    "2610.37326": {
+      "title": "ScIntBench: Physical Interaction Plausibility in 3D Scene Generation",
+      "short": "ScIntBench",
+      "first_seen": "2026-10-30",
+      "digest": "2026-10-30",
+      "content_day": "2026-10-29",
+      "reappearances": [],
+      "note": "Select-read full section."
+    },
+    "2610.36098": {
+      "title": "Texture Consolidation of Generated Multi-View Renderings",
+      "short": "Texture Consolidation",
+      "first_seen": "2026-10-30",
+      "digest": "2026-10-30",
+      "content_day": "2026-10-29",
+      "reappearances": [],
+      "note": "Brief listing only in 其他值得一扫."
+    },
+    "2610.34717": {
+      "title": "VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware",
+      "short": "VLA-HWBench",
+      "first_seen": "2026-10-30",
+      "digest": "2026-10-30",
+      "content_day": "2026-10-29",
+      "reappearances": [],
+      "note": "Brief listing only in 其他值得一扫."
+    },
+    "2610.36853": {
+      "title": "LingGS: Decoupling Feed-Forward Geometry Prediction from Camera Tracking for High-Fidelity Gaussian SLAM",
+      "short": "LingGS",
+      "first_seen": "2026-10-30",
+      "digest": "2026-10-30",
+      "content_day": "2026-10-29",
+      "reappearances": [],
+      "note": "Brief listing only in 其他值得一扫."
+    },
+    "2610.35902": {
+      "title": "StereoSplat: Metric-Scale Novel View Synthesis via Stereo-Grounded Gaussian Splatting",
+      "short": "StereoSplat",
+      "first_seen": "2026-10-30",
+      "digest": "2026-10-30",
+      "content_day": "2026-10-29",
+      "reappearances": [],
+      "note": "Brief listing only in 其他值得一扫."
+    },
+    "2610.36371": {
+      "title": "BoxWorld: Let World Engines Control and Video Generators Render",
+      "short": "BoxWorld",
+      "first_seen": "2026-10-30",
+      "digest": "2026-10-30",
+      "content_day": "2026-10-29",
+      "reappearances": [],
+      "note": "Brief listing only in 其他值得一扫."
+    },
+    "2610.37172": {
+      "title": "DomeGS: Perceptually Consistent Background Completion for Unbounded 3D Gaussian Splatting in Virtual Reality",
+      "short": "DomeGS",
+      "first_seen": "2026-10-30",
+      "digest": "2026-10-30",
+      "content_day": "2026-10-29",
+      "reappearances": [],
+      "note": "Brief listing only in 其他值得一扫."
+    },
+    "2610.35952": {
+      "title": "Walk on Multiscale Media: Compiling Editable and Composable Transport Medium Prefabs for Monte Carlo PDE Solvers",
+      "short": "WoMM",
+      "first_seen": "2026-10-31",
+      "digest": "2026-10-31",
+      "content_day": "2026-10-30",
+      "reappearances": [],
+      "note": "Must-read full section."
+    },
+    "2610.37818": {
+      "title": "GOFish: Full Field-of-View Gaussian Splatting and Mesh Extraction",
+      "short": "GOFish",
+      "first_seen": "2026-10-31",
+      "digest": "2026-10-31",
+      "content_day": "2026-10-30",
+      "reappearances": [],
+      "note": "Selected full section."
+    },
+    "2610.40565": {
+      "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
+      "short": "Gym-Anything for Robotics",
+      "first_seen": "2026-10-31",
+      "digest": "2026-10-31",
+      "content_day": "2026-10-30",
+      "reappearances": [],
+      "note": "Brief listing only in 其他值得一扫."
+    },
+    "2610.39385": {
+      "title": "UMI-Live for In-The-Wild Bimanual Robotics Data Collection",
+      "short": "UMI-Live",
+      "first_seen": "2026-10-31",
+      "digest": "2026-10-31",
+      "content_day": "2026-10-30",
+      "reappearances": [],
+      "note": "Brief listing only in 其他值得一扫."
+    },
+    "2610.40599": {
+      "title": "HairDeck: Animation-Ready Stylized Hair Cards from a Single Image",
+      "short": "HairDeck",
+      "first_seen": "2026-10-31",
+      "digest": "2026-10-31",
+      "content_day": "2026-10-30",
+      "reappearances": [],
+      "note": "Brief listing only in 其他值得一扫."
+    },
+    "2609.37115": {
+      "title": "NRF-GS: Neural Residual Fields for Expressive and Compact Gaussian Splatting",
+      "short": "NRF-GS",
+      "first_seen": "2026-10-31",
+      "digest": "2026-10-31",
+      "content_day": "2026-10-30",
+      "reappearances": [],
+      "note": "Brief listing; replaced version notes NeurIPS 2026 acceptance."
+    },
+    "2610.39076": {
+      "title": "Tactus: Tactile & Pose Sensing Glove for Natural Dexterity Data Collection",
+      "short": "Tactus",
+      "first_seen": "2026-10-31",
+      "digest": "2026-10-31",
+      "content_day": "2026-10-30",
+      "reappearances": [],
+      "note": "Brief listing only in 其他值得一扫."
+    },
+    "2610.04007": {
+      "title": "VolS-GS: Relightable Gaussian Splatting with Volumetric Subsurface Scattering",
+      "short": "VolS-GS",
+      "first_seen": "2026-11-01",
+      "digest": "2026-11-01",
+      "content_day": "2026-10-31",
+      "reappearances": [],
+      "note": "Must-read (main-line backfill; first posted 2026-10-02)."
+    },
+    "2610.38441": {
+      "title": "Neural Explicit Shape Representation",
+      "short": "NeuOctree",
+      "first_seen": "2026-11-01",
+      "digest": "2026-11-01",
+      "content_day": "2026-10-31",
+      "reappearances": [],
+      "note": "Selected read."
+    },
+    "2610.25681": {
+      "title": "RxGS: Relightable Gaussian Stylization via BRDF Decomposition",
+      "short": "RxGS",
+      "first_seen": "2026-11-01",
+      "digest": "2026-11-01",
+      "content_day": "2026-10-31",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.35347": {
+      "title": "CVTSplat: Multi-view Reconstruction Using an Adaptive Centroidal Voronoi Tessellation",
+      "short": "CVTSplat",
+      "first_seen": "2026-11-01",
+      "digest": "2026-11-01",
+      "content_day": "2026-10-31",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.39975": {
+      "title": "Mastering Multi-State Dynamics: Continuum Damage and Viscoplastic MPM for RL-Based Dexterous Manipulation",
+      "short": "MG-CD-MPM",
+      "first_seen": "2026-11-01",
+      "digest": "2026-11-01",
+      "content_day": "2026-10-31",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.34263": {
+      "title": "RacerGS: Residual-Autoregressive Context for 3D Gaussian Splatting Compression",
+      "short": "RacerGS",
+      "first_seen": "2026-11-01",
+      "digest": "2026-11-01",
+      "content_day": "2026-10-31",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.37406": {
+      "title": "CTBakeGS: training-free baking of photorealistic CT volume renderings into 3D Gaussian splats",
+      "short": "CTBakeGS",
+      "first_seen": "2026-11-01",
+      "digest": "2026-11-01",
+      "content_day": "2026-10-31",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.39924": {
+      "title": "PhysAg3D: Bridging 3D Generative and Agentic Models for High-Fidelity and Physically-Interactive Assets",
+      "short": "PhysAg3D",
+      "first_seen": "2026-11-02",
+      "digest": "2026-11-02",
+      "content_day": "2026-11-01",
+      "reappearances": [],
+      "note": "Must-read."
+    },
+    "2610.34473": {
+      "title": "PhysCreator: Creating Physically-Attributed 3D Assets at Will",
+      "short": "PhysCreator",
+      "first_seen": "2026-11-02",
+      "digest": "2026-11-02",
+      "content_day": "2026-11-01",
+      "reappearances": [],
+      "note": "Main entry (optional read)."
+    },
+    "2610.36011": {
+      "title": "E0.5: From Reconstructive to Future-Predictive 3D Foundations for Robotic World-Action Modeling",
+      "short": "E0.5",
+      "first_seen": "2026-11-02",
+      "digest": "2026-11-02",
+      "content_day": "2026-11-01",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.36840": {
+      "title": "Trace-WAM: Learning to Act via 3D Motion Prediction for World Action Models",
+      "short": "Trace-WAM",
+      "first_seen": "2026-11-02",
+      "digest": "2026-11-02",
+      "content_day": "2026-11-01",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.36945": {
+      "title": "Total Deformation-based MPM for Perfectly Elastic Solid Simulation with Strong Deformations",
+      "short": "Total Deformation MPM",
+      "first_seen": "2026-11-02",
+      "digest": "2026-11-02",
+      "content_day": "2026-11-01",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.33158": {
+      "title": "Gaussian Episodic Memory for Long-Term Spatiotemporal Reasoning",
+      "short": "GEMS",
+      "first_seen": "2026-11-02",
+      "digest": "2026-11-02",
+      "content_day": "2026-11-01",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.40453": {
+      "title": "PhysInsert: Physically Plausible Object Insertion with Geometric Priors and Bidirectional Object-Scene Interactions",
+      "short": "PhysInsert",
+      "first_seen": "2026-11-02",
+      "digest": "2026-11-02",
+      "content_day": "2026-11-01",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.41602": {
+      "title": "DrawSplat: Atlanta World-Guided Implicit Gaussian SLAM for Indoor Reconstruction",
+      "short": "DrawSplat",
+      "first_seen": "2026-11-03",
+      "digest": "2026-11-03",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Must-read: point-line tracking, line-induced Atlanta World planes as differentiable center/normal losses on anchor-based implicit Gaussians; full HTML read; original pipeline and ablation figures."
+    },
+    "2610.41011": {
+      "title": "Prior-Guided Single-Exposure HDR Novel View Synthesis via Base-Gain Representation",
+      "short": "PriorGS",
+      "first_seen": "2026-11-03",
+      "digest": "2026-11-03",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Optional read: pseudo-HDR supervision, LDR base + 3D gain field, DoRF-prior monotonic CRF closed loop; full HTML read; original pipeline figure."
+    },
+    "2610.41625": {
+      "title": "RTPolicy: Real-Time (32.9 Hz) Multi-View Visuomotor Policy for Robotic Manipulation on Edge Devices",
+      "short": "RTPolicy",
+      "first_seen": "2026-11-03",
+      "digest": "2026-11-03",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Low-end embodied interest; abstract only."
+    },
+    "2610.41408": {
+      "title": "SACQ: Structure-Aware Codebook Quantization for Ultra-Low-Bit Vision-Language-Action Models",
+      "short": "SACQ",
+      "first_seen": "2026-11-03",
+      "digest": "2026-11-03",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Low-end embodied interest; abstract only."
+    },
+    "2610.41651": {
+      "title": "When Depth Lies: Benchmarking Vision-Language Models on Mirror-Induced RGB-D Ambiguity",
+      "short": "MIRA-Bench",
+      "first_seen": "2026-11-03",
+      "digest": "2026-11-03",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.41190": {
+      "title": "FlowMoDE: Coarse-to-fine Flow Matching for Detail-aware Sim-to-Real Monocular Depth Estimation",
+      "short": "FlowMoDE",
+      "first_seen": "2026-11-03",
+      "digest": "2026-11-03",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.40976": {
+      "title": "Dynamic Skinning: Kinematics-Driven Cartoon Effects for Articulated Characters",
+      "short": "Dynamic Skinning",
+      "first_seen": "2026-11-03",
+      "digest": "2026-11-03",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Brief listing only; TVCG 2026 accepted."
+    },
+    "2610.40754": {
+      "title": "DyCraft: An Agentic System for Long-Horizon 4D Scene Generation",
+      "short": "DyCraft",
+      "first_seen": "2026-11-03",
+      "digest": "2026-11-03",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.41857": {
+      "title": "When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks",
+      "short": "SimuGuard",
+      "first_seen": "2026-11-03",
+      "digest": "2026-11-03",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Brief listing only."
+    },
+    "2610.20504": {
+      "title": "Graph-Reweighted Behavior Cloning with Human Interventions for Precise Robotic Manipulation",
+      "short": "GR-BC",
+      "first_seen": "2026-11-03",
+      "digest": "2026-11-03",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Covered in 圈内 via media report and project page; CoRL 2026 per project BibTeX."
+    },
+    "2611.01534": {
+      "title": "AbacusGS: Gaussian Splatting without Per-Splat Sorting",
+      "short": "AbacusGS",
+      "first_seen": "2026-11-04",
+      "digest": "2026-11-04",
+      "content_day": "2026-11-03",
+      "reappearances": [],
+      "note": "Must-read. Octree boxes (<=128 splats) with write-time in-box order along a camera-derived axis; per frame sort visible boxes and pick read direction; order-aware fine-tuning, -0.13 dB vs control, 4.5x faster CPU-sorted OpenGL viewer. Full HTML read; original Fig. 2/3."
+    },
+    "2611.02044": {
+      "title": "Unified Loss-Aware Density Control for 3D Gaussian Splatting",
+      "short": "Loss-Aware ADC",
+      "first_seen": "2026-11-04",
+      "digest": "2026-11-04",
+      "content_day": "2026-11-03",
+      "reappearances": [],
+      "note": "Selected; NeurIPS 2026. Taylor surrogates for joint position-scale split, cloning strength and selective opacity decay. Full HTML read; original Fig. 1/2."
+    },
+    "2611.03114": {
+      "title": "3D Gaussian Splatting within Self-Learned Neural View-Dependent Color Fields",
+      "short": "Neural Color Fields 3DGS",
+      "first_seen": "2026-11-04",
+      "digest": "2026-11-04",
+      "content_day": "2026-11-03",
+      "reappearances": [],
+      "note": "Brief (abstract only)."
+    },
+    "2611.02767": {
+      "title": "GaussFlaw: Fine-Grained Perceptual Diagnosis for 3D Gaussian Splatting",
+      "short": "GaussFlaw",
+      "first_seen": "2026-11-04",
+      "digest": "2026-11-04",
+      "content_day": "2026-11-03",
+      "reappearances": [],
+      "note": "Brief (abstract only)."
+    },
+    "2611.03033": {
+      "title": "GPU-Native Real-Time Textured Mesh Reconstruction with Seam-Aware Multi-View Radiometric Correction",
+      "short": "GPU-Native Textured Mesh",
+      "first_seen": "2026-11-04",
+      "digest": "2026-11-04",
+      "content_day": "2026-11-03",
+      "reappearances": [],
+      "note": "Brief (abstract only); WACV 2027."
+    },
+    "2611.02658": {
+      "title": "OctreeSplat: Hierarchical Octree-Guided Feed-Forward Gaussian Splatting",
+      "short": "OctreeSplat",
+      "first_seen": "2026-11-04",
+      "digest": "2026-11-04",
+      "content_day": "2026-11-03",
+      "reappearances": [],
+      "note": "Brief (abstract only)."
+    },
+    "2611.01645": {
+      "title": "UA-Depth: Uncertainty-Aware Depth Restoration for Material-Agnostic Object Manipulation",
+      "short": "UA-Depth",
+      "first_seen": "2026-11-04",
+      "digest": "2026-11-04",
+      "content_day": "2026-11-03",
+      "reappearances": [],
+      "note": "Brief (abstract only)."
+    },
+    "2611.02999": {
+      "title": "SyncHeC: Markerless Spatio-Temporal Hand-Eye Calibration via Differentiable Rendering and Continuous-Time Joint Optimization",
+      "short": "SyncHeC",
+      "first_seen": "2026-11-04",
+      "digest": "2026-11-04",
+      "content_day": "2026-11-03",
+      "reappearances": [],
+      "note": "Brief (abstract only)."
+    },
+    "2611.01543": {
+      "title": "GSExplorer: Interactive World Generation with a Persistent 3D Gaussian World State",
+      "short": "GSExplorer",
+      "first_seen": "2026-11-04",
+      "digest": "2026-11-04",
+      "content_day": "2026-11-03",
+      "reappearances": [],
+      "note": "Brief (abstract only)."
+    },
+    "2611.04493": {
+      "title": "Physical Diffusion Policy via MPM-Guided 3D Gaussian Simulation",
+      "short": "Physical Diffusion Policy",
+      "first_seen": "2026-11-05",
+      "digest": "2026-11-05",
+      "content_day": "2026-11-04",
+      "reappearances": [],
+      "note": "Must-read. FF-3DGS bound 1:1 to MPM particles; video/Chamfer/Dirichlet-constrained inversion of E, nu, yield stress, viscosity with VLM init and material bounds; material-aware MoE diffusion policy; DINOv2 physics memory bank. Full HTML read; original Fig. 1/3."
+    },
+    "2611.04374": {
+      "title": "IGSW: Multi-Weather Urban Scene Reconstruction with Intrinsic-Decoupled Gaussian Splatting",
+      "short": "IGSW",
+      "first_seen": "2026-11-05",
+      "digest": "2026-11-05",
+      "content_day": "2026-11-04",
+      "reappearances": [],
+      "note": "Selected. Weather-shared albedo/normal + weather-specific irradiance/residual heads on 4D Gaussians; diffusion inverse-renderer priors as feature-level soft supervision; structure-preservation gate. Full HTML read; original Fig. 2/6."
+    },
+    "2611.03775": {
+      "title": "FlowRig: Unified Skeleton Generation for 3D and 4D Meshes via Flow Matching",
+      "short": "FlowRig",
+      "first_seen": "2026-11-05",
+      "digest": "2026-11-05",
+      "content_day": "2026-11-04",
+      "reappearances": [],
+      "note": "Brief listing (abstract only)."
+    },
+    "2611.04492": {
+      "title": "Hybrid Particle-Voxel Dynamics for Multimodal 3D World Simulation",
+      "short": "3D World Simulator",
+      "first_seen": "2026-11-05",
+      "digest": "2026-11-05",
+      "content_day": "2026-11-04",
+      "reappearances": [],
+      "note": "Brief listing (abstract only)."
+    },
+    "2611.04666": {
+      "title": "Phase-DGS: Phase-guided Dynamic Gaussian Splatting from Unsynchronized Multi-view Video",
+      "short": "Phase-DGS",
+      "first_seen": "2026-11-05",
+      "digest": "2026-11-05",
+      "content_day": "2026-11-04",
+      "reappearances": [],
+      "note": "Brief listing (abstract only)."
+    },
+    "2611.04195": {
+      "title": "SettleSplat: Monocular Gaussian Mapping under In-View Scene Changes",
+      "short": "SettleSplat",
+      "first_seen": "2026-11-05",
+      "digest": "2026-11-05",
+      "content_day": "2026-11-04",
+      "reappearances": [],
+      "note": "Brief listing (abstract only)."
+    },
+    "2611.04870": {
+      "title": "PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations",
+      "short": "PrimeSim",
+      "first_seen": "2026-11-05",
+      "digest": "2026-11-05",
+      "content_day": "2026-11-04",
+      "reappearances": [],
+      "note": "Brief listing (abstract only)."
+    },
+    "2611.04498": {
+      "title": "3DGS-VBench+ and 3DGSV-Assessor",
+      "short": "3DGS-VBench+",
+      "first_seen": "2026-11-05",
+      "digest": "2026-11-05",
+      "content_day": "2026-11-04",
+      "reappearances": [],
+      "note": "Brief listing (abstract only)."
+    },
+    "2611.06020": {
+      "title": "METRIC-GS: Selective Metric-Scale Estimation for 3D Gaussian Splatting",
+      "short": "METRIC-GS",
+      "first_seen": "2026-11-06",
+      "digest": "2026-11-06",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Must-read."
+    },
+    "2611.06593": {
+      "title": "BudgetSplat: Budget-Controllable Generalizable Gaussian Splatting",
+      "short": "BudgetSplat",
+      "first_seen": "2026-11-06",
+      "digest": "2026-11-06",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Optional full write-up."
+    },
+    "2611.05593": {
+      "title": "GaussianRenderFormer: Transformer-based Rendering of 3D Gaussian Splats",
+      "short": "GaussianRenderFormer",
+      "first_seen": "2026-11-06",
+      "digest": "2026-11-06",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief listing (abstract + HTML figures)."
+    },
+    "2611.06258": {
+      "title": "CrossPressor: Scalable Cross-View Fusion for Feed-Forward 3D Gaussian Splatting",
+      "short": "CrossPressor",
+      "first_seen": "2026-11-06",
+      "digest": "2026-11-06",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief listing (abstract only). WACV 2027."
+    },
+    "2611.06273": {
+      "title": "Quo Vadis, Driving Scene Reconstruction? Occlusion-Aware Gaussian Densification",
+      "short": "OccSplat",
+      "first_seen": "2026-11-06",
+      "digest": "2026-11-06",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief listing (abstract + HTML figure). ACCV 2026 CV4DC."
+    },
+    "2611.05802": {
+      "title": "GREP: Grounding Generated Room Evaluation in Principles",
+      "short": "GREP",
+      "first_seen": "2026-11-06",
+      "digest": "2026-11-06",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief listing (abstract only)."
+    },
+    "2611.05874": {
+      "title": "Feature Puzzles: Single-Image Supervision for Multi-View 3D-Aware Segmentation",
+      "short": "Feature Puzzles",
+      "first_seen": "2026-11-06",
+      "digest": "2026-11-06",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief listing (abstract only)."
+    },
+    "2611.05969": {
+      "title": "CLEAR: Color-Texture Latent Alignment for Single Image Reflection Removal",
+      "short": "CLEAR",
+      "first_seen": "2026-11-06",
+      "digest": "2026-11-06",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief listing (abstract only). WACV 2027."
+    },
+    "2611.07979": {
+      "title": "Perception Over Geometry: Rethinking Gaussian Allocation in Mesh-based Splatting",
+      "short": "P-MGS",
+      "first_seen": "2026-11-07",
+      "digest": "2026-11-07",
+      "content_day": "2026-11-06",
+      "reappearances": [],
+      "note": "Must-read: perception-complexity Gaussian allocation + post-hoc mesh binding for editable mesh–Gaussian assets."
+    },
+    "2611.08288": {
+      "title": "Hierarchical Incremental Beta Splatting for Online Reconstruction",
+      "short": "HIBS",
+      "first_seen": "2026-11-07",
+      "digest": "2026-11-07",
+      "content_day": "2026-11-06",
+      "reappearances": [],
+      "note": "Optional: online beta-kernel confidence dial with relocation and closed-form LoD merge."
+    },
+    "2611.08264": {
+      "title": "SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes",
+      "short": "SplatAnything",
+      "first_seen": "2026-11-07",
+      "digest": "2026-11-07",
+      "content_day": "2026-11-06",
+      "reappearances": [],
+      "note": "Brief: GSNorm median neighbor spacing for feed-forward 3DGS scale supervision."
+    },
+    "2611.08372": {
+      "title": "MOMASPLAT: Dynamic Novel-View Demonstration Augmentation for Mobile Manipulation",
+      "short": "MOMASPLAT",
+      "first_seen": "2026-11-07",
+      "digest": "2026-11-07",
+      "content_day": "2026-11-06",
+      "reappearances": [],
+      "note": "Brief: separate scene/object 3DGS for mobile-manipulation novel-view demos with contact dynamics."
+    },
+    "2611.07049": {
+      "title": "Gaussians Can Subtract: Neural Dissolve Fields for Hybrid Scene Rendering",
+      "short": "Gaussolve",
+      "first_seen": "2026-11-07",
+      "digest": "2026-11-07",
+      "content_day": "2026-11-06",
+      "reappearances": [],
+      "note": "Brief: Neural Dissolve Field before residual Gaussians for hybrid mesh–Gaussian conflicts."
+    },
+    "2611.06974": {
+      "title": "T²-Splat: Adaptive Topology Mesh Splatting with Texture Residuals",
+      "short": "T2-Splat",
+      "first_seen": "2026-11-07",
+      "digest": "2026-11-07",
+      "content_day": "2026-11-06",
+      "reappearances": [],
+      "note": "Brief: Safe RDT + dynamic topology evolution + residual Mip textures for triangle splatting."
+    },
+    "2611.07573": {
+      "title": "Integrating Learned Priors through Prior-Space Reparameterization for Physically Based Inverse Rendering",
+      "short": "PRep-IR",
+      "first_seen": "2026-11-08",
+      "digest": "2026-11-08",
+      "content_day": "2026-11-06",
+      "reappearances": [],
+      "note": "Must-read: permutohedral lattice over fused material priors as shared variables; pure photometric objective."
+    },
+    "2611.01823": {
+      "title": "LUMEN: Geometry-Guided Diffusion Model for Spatially-Varying HDR Illumination Estimation",
+      "short": "LUMEN",
+      "first_seen": "2026-11-08",
+      "digest": "2026-11-08",
+      "content_day": "2026-11-03",
+      "reappearances": [],
+      "note": "Optional: partial panorama from VGGT point cloud conditions DiT to generate HDR envmaps."
+    },
+    "2611.07354": {
+      "title": "MIKU: Material Invariance and Knowledge Unification for PBR Generation",
+      "short": "MIKU",
+      "first_seen": "2026-11-08",
+      "digest": "2026-11-08",
+      "content_day": "2026-11-06",
+      "reappearances": [],
+      "note": "Brief: SIGGRAPH Asia 2026 TOG; unified PBR parameterization + two-stage albedo/MR generation."
+    },
+    "2611.06442": {
+      "title": "TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics",
+      "short": "TwinBridge",
+      "first_seen": "2026-11-08",
+      "digest": "2026-11-08",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief: 3DGS+physics twin for policy init and dense visual rewards."
+    },
+    "2611.06355": {
+      "title": "FlashRelight: Portrait Video Relighting with Dynamic Lighting",
+      "short": "FlashRelight",
+      "first_seen": "2026-11-08",
+      "digest": "2026-11-08",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief: NeurIPS 2026; delight-then-relight portrait video."
+    },
+    "2611.00551": {
+      "title": "RATR: Training-Free Material Rebinding via Role Assignment and Temporal Routing",
+      "short": "RATR",
+      "first_seen": "2026-11-08",
+      "digest": "2026-11-08",
+      "content_day": "2026-11-02",
+      "reappearances": [],
+      "note": "Brief: training-free material transfer via condition role assignment."
+    },
+    "2611.07709": {
+      "title": "AffineGS: Unlocking Accurate Geometry in 3DGS via Spatially Varying Affine Rectification",
+      "short": "AffineGS",
+      "first_seen": "2026-11-09",
+      "digest": "2026-11-09",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Must-read: spatially varying affine rectification of monocular disparity + normal-aware gradient regularizer; NeurIPS 2026."
+    },
+    "2611.07867": {
+      "title": "PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State",
+      "short": "PlayGen2",
+      "first_seen": "2026-11-09",
+      "digest": "2026-11-09",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Must-read: explicit 3D world state decoupled from neural rendering; real-time on laptop."
+    },
+    "2611.07902": {
+      "title": "XM4D: 4D Reconstruction through Certifiable Geometric Optimization",
+      "short": "XM4D",
+      "first_seen": "2026-11-09",
+      "digest": "2026-11-09",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Optional: certifiable QCQP/SDP 4D reconstruction initializing dynamic GS."
+    },
+    "2611.08330": {
+      "title": "InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image",
+      "short": "InstantHand",
+      "first_seen": "2026-11-09",
+      "digest": "2026-11-09",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief: NeurIPS 2026; single-image feed-forward Gaussian hand."
+    },
+    "2611.07909": {
+      "title": "EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure",
+      "short": "EDGAR",
+      "first_seen": "2026-11-09",
+      "digest": "2026-11-09",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief: TOG; one-step diffusion refinement of Gaussian avatars."
+    },
+    "2611.08342": {
+      "title": "4D Point Splatting for mmWave Radar Micro-Doppler Differentiable Rendering",
+      "short": "4DPS",
+      "first_seen": "2026-11-09",
+      "digest": "2026-11-09",
+      "content_day": "2026-11-05",
+      "reappearances": [],
+      "note": "Brief: differentiable mmWave radar rendering via 4D point splatting."
+    },
+    "2611.08665": {
+      "title": "Dynamic GPU Voxel Grids and Voxel-sequential Processing in NanoVDB",
+      "short": "NanoVDB-Dynamic",
+      "first_seen": "2026-11-10",
+      "digest": "2026-11-10",
+      "content_day": "2026-11-09",
+      "reappearances": [],
+      "note": "Must-read: GPU-native dynamic topology ops and voxel-sequential access for NanoVDB (TOG 45(6))."
+    },
+    "2611.09145": {
+      "title": "Augmentron: Scalable Multi-View Visual Augmentation for Robot Learning",
+      "short": "Augmentron",
+      "first_seen": "2026-11-10",
+      "digest": "2026-11-10",
+      "content_day": "2026-11-09",
+      "reappearances": [],
+      "note": "Optional: generate reusable scene assets once and render via camera geometry for multi-view consistent robot data augmentation."
+    },
+    "2611.08577": {
+      "title": "Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation",
+      "short": "MR0",
+      "first_seen": "2026-11-10",
+      "digest": "2026-11-10",
+      "content_day": "2026-11-09",
+      "reappearances": [],
+      "note": "Brief: Meituan desktop-manipulation VLA with Rollback CFG-DAgger."
+    },
+    "2611.08897": {
+      "title": "Segmenting Geometric Textures of 3D Meshes",
+      "short": "GeoTexSeg",
+      "first_seen": "2026-11-10",
+      "digest": "2026-11-10",
+      "content_day": "2026-11-09",
+      "reappearances": [],
+      "note": "Brief: mesh geometric-texture segmentation, Pacific Graphics 2026."
+    },
+    "2611.09693": {
+      "title": "Real-Time Self-Penetration Repair for Skinned Characters with Soft Contact Budgets",
+      "short": "SelfPenRepair",
+      "first_seen": "2026-11-10",
+      "digest": "2026-11-10",
+      "content_day": "2026-11-09",
+      "reappearances": [],
+      "note": "Brief: training-free pose QP + skin compression for self-penetration repair."
+    },
+    "2611.11210": {
+      "title": "DynOLAT: OLAT Video Prediction for Controllable Dynamic Full-Body Relighting",
+      "short": "DynOLAT",
+      "first_seen": "2026-11-11",
+      "digest": "2026-11-11",
+      "content_day": "2026-11-10",
+      "reappearances": [],
+      "note": "Must-read: OLAT basis video prediction + linear env-map assembly; SIGGRAPH Asia 2026 / TOG."
+    },
+    "2611.12319": {
+      "title": "Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs",
+      "short": "SMBalance",
+      "first_seen": "2026-11-11",
+      "digest": "2026-11-11",
+      "content_day": "2026-11-10",
+      "reappearances": [],
+      "note": "Must-read: LPT persistent kernel + depth-wise tile chunking for 3DGS alpha blending."
+    },
+    "2611.10370": {
+      "title": "ClearForm: Shared-Surface Gaussian Splatting for Transparent and Opaque Scenes",
+      "short": "ClearForm",
+      "first_seen": "2026-11-11",
+      "digest": "2026-11-11",
+      "content_day": "2026-11-10",
+      "reappearances": [],
+      "note": "Brief: dual-opacity planar Gaussians for transparent interfaces."
+    },
+    "2611.11586": {
+      "title": "FastGRT: Accelerating Training of 3D Gaussian Ray Tracing",
+      "short": "FastGRT",
+      "first_seen": "2026-11-11",
+      "digest": "2026-11-11",
+      "content_day": "2026-11-10",
+      "reappearances": [],
+      "note": "Brief: Vulkan Gaussian ray tracing training speedup."
+    },
+    "2611.10199": {
+      "title": "RigidGS: Geometry-Aware Object Decoupling for Rigid-Body Interaction in 3D Gaussian Splatting",
+      "short": "RigidGS",
+      "first_seen": "2026-11-11",
+      "digest": "2026-11-11",
+      "content_day": "2026-11-10",
+      "reappearances": [],
+      "note": "Brief: frozen upstream object identities, WACV 2027."
+    },
+    "2611.10562": {
+      "title": "ZARA: Zero-shot Animatable and Relightable 3D Avatar reconstruction from a single image",
+      "short": "ZARA",
+      "first_seen": "2026-11-11",
+      "digest": "2026-11-11",
+      "content_day": "2026-11-10",
+      "reappearances": [],
+      "note": "Brief: feed-forward relightable avatar Gaussians."
+    },
+    "2611.11304": {
+      "title": "TransArt3D: From Two States to Articulated 3D Reconstruction with Video Transition Priors",
+      "short": "TransArt3D",
+      "first_seen": "2026-11-11",
+      "digest": "2026-11-11",
+      "content_day": "2026-11-10",
+      "reappearances": [],
+      "note": "Brief: articulated asset from two endpoint images via video prior."
+    },
+    "2611.12103": {
+      "title": "Real-Time Volumetric Light Transport Inference without a Path",
+      "short": "VolLTInfer",
+      "first_seen": "2026-11-11",
+      "digest": "2026-11-11",
+      "content_day": "2026-11-10",
+      "reappearances": [],
+      "note": "Brief: infer volumetric radiance from cheap features."
+    },
+    "2611.12650": {
+      "title": "Explicit LOD-Conditioned Anisotropic Filtering for Neural Texture Compression",
+      "short": "AF-NTC",
+      "first_seen": "2026-11-11",
+      "digest": "2026-11-11",
+      "content_day": "2026-11-10",
+      "reappearances": [],
+      "note": "Brief: anisotropic filtering for NTC."
+    },
+    "2611.12162": {
+      "title": "Same Physics, Different Gradients: A State-of-the-Art Report on Differentiable Physics Simulation",
+      "short": "DiffSimSTAR",
+      "first_seen": "2026-11-11",
+      "digest": "2026-11-11",
+      "content_day": "2026-11-10",
+      "reappearances": [],
+      "note": "Brief: differentiable simulation survey."
+    },
+    "2611.14451": {
+      "title": "A Lightweight Differentiable Method for Real-Time Skin Rendering and Digitization",
+      "short": "SkinSSSS",
+      "first_seen": "2026-11-12",
+      "digest": "2026-11-12",
+      "content_day": "2026-11-11",
+      "reappearances": [],
+      "note": "Must-read: differentiable screen-space SSS for real-time skin parameters (Computers & Graphics)."
+    },
+    "2611.13677": {
+      "title": "Deformable Texture Maps: Compiling Dynamic Microgeometry into Neural Textures",
+      "short": "DTM",
+      "first_seen": "2026-11-12",
+      "digest": "2026-11-12",
+      "content_day": "2026-11-11",
+      "reappearances": [],
+      "note": "Must-read: deformation-conditioned neural intrinsic textures with texture-space caching."
+    },
+    "2511.21098": {
+      "title": "Pygmalion Effect in Vision: Image-to-Clay Translation for Reflective Geometry Reconstruction",
+      "short": "Pygmalion",
+      "first_seen": "2026-11-12",
+      "digest": "2026-11-12",
+      "content_day": "2026-11-11",
+      "reappearances": [],
+      "note": "Recommended: image-to-clay geometry prior for reflective GS (NeurIPS 2026, v2)."
+    },
+    "2611.13772": {
+      "title": "RF3DGS: Reflection-Free 3D Gaussian Splatting with Self-Priors",
+      "short": "RF3DGS",
+      "first_seen": "2026-11-12",
+      "digest": "2026-11-12",
+      "content_day": "2026-11-11",
+      "reappearances": [],
+      "note": "Brief: 3D reflection removal."
+    },
+    "2611.13808": {
+      "title": "FastWild-GS: Minutes-Scale In-the-Wild Gaussian Splatting via Compact Per-Image Appearance Adaptation",
+      "short": "FastWild-GS",
+      "first_seen": "2026-11-12",
+      "digest": "2026-11-12",
+      "content_day": "2026-11-11",
+      "reappearances": [],
+      "note": "Brief: fast in-the-wild GS."
+    },
+    "2611.13280": {
+      "title": "RetinexGS: Retinex-Inspired Gaussian Splatting for Low-Light RAW Reconstruction",
+      "short": "RetinexGS",
+      "first_seen": "2026-11-12",
+      "digest": "2026-11-12",
+      "content_day": "2026-11-11",
+      "reappearances": [],
+      "note": "Brief: low-light RAW GS (EMBC 2026)."
+    },
+    "2503.00868": {
+      "title": "Physics-Driven Extraction of Dynamic Fluid Asset from Monocular Video with Generative 3DGS",
+      "short": "FluidAsset",
+      "first_seen": "2026-11-12",
+      "digest": "2026-11-12",
+      "content_day": "2026-11-11",
+      "reappearances": [],
+      "note": "Brief: fluid asset via differentiable APIC (TVCG, v3)."
+    },
+    "2611.12716": {
+      "title": "Spaghetti Splatting: Differentiating Curvilinear Dirac Masses via Convolution",
+      "short": "SpaghettiSplatting",
+      "first_seen": "2026-11-12",
+      "digest": "2026-11-12",
+      "content_day": "2026-11-11",
+      "reappearances": [],
+      "note": "Brief: curve primitives superset of 3DGS (backfill)."
+    },
+    "2611.13810": {
+      "title": "Camera equalisation of an 11.5x drop in environmental illuminance: four imitation-learning policies on an SO-101 arm",
+      "short": "SO101Lux",
+      "first_seen": "2026-11-12",
+      "digest": "2026-11-12",
+      "content_day": "2026-11-11",
+      "reappearances": [],
+      "note": "Brief: illuminance vs camera auto-exposure on SO-101."
+    },
+    "2611.12930": {
+      "title": "Topology-Aware Reinforcement Learning for CAD Decomposition toward All-Hexahedral Meshing",
+      "short": "DecompRL",
+      "first_seen": "2026-11-12",
+      "digest": "2026-11-12",
+      "content_day": "2026-11-11",
+      "reappearances": [],
+      "note": "Brief: RL CAD decomposition for hex meshing."
+    },
+    "2611.11087": {
+      "title": "SoftPAT3D: Physics-Augmented Text-to-3D Scene Generation with Deformables",
+      "short": "SoftPAT3D",
+      "first_seen": "2026-11-13",
+      "digest": "2026-11-13",
+      "content_day": "2026-11-04..2026-11-10 backfill",
+      "reappearances": [],
+      "note": "Must-read: simulation-ready deformables in text-to-3D scenes (Stanford)."
+    },
+    "2611.11602": {
+      "title": "Martine: Benchmarking Multi-View 3D Surface Reconstruction Across Viewpoint Coverage, Resolution, and Lighting",
+      "short": "Martine",
+      "first_seen": "2026-11-13",
+      "digest": "2026-11-13",
+      "content_day": "2026-11-04..2026-11-10 backfill",
+      "reappearances": [],
+      "note": "Must-read: NeurIPS 2026 D&B benchmark; multi-light not better than single-light."
+    },
+    "2611.12077": {
+      "title": "Architectural Textured Proxy Generation",
+      "short": "ATP",
+      "first_seen": "2026-11-13",
+      "digest": "2026-11-13",
+      "content_day": "2026-11-04..2026-11-10 backfill",
+      "reappearances": [],
+      "note": "Recommended: image-guided architectural proxies (Shenzhen University, SIGGRAPH Asia 2026)."
+    },
+    "2611.10699": {
+      "title": "PLS-GS: Probabilistic Lidar Scaffolds for Compact, Surface-Aligned Gaussian Splatting",
+      "short": "PLS-GS",
+      "first_seen": "2026-11-13",
+      "digest": "2026-11-13",
+      "content_day": "2026-11-04..2026-11-10 backfill",
+      "reappearances": [],
+      "note": "Brief: LiDAR GMM scaffold for 3DGS (WACV 2027)."
+    },
+    "2611.07900": {
+      "title": "Structure from Collision via Hypothesis-Space Reasoning",
+      "short": "SfC-Hypothesis",
+      "first_seen": "2026-11-13",
+      "digest": "2026-11-13",
+      "content_day": "2026-11-04..2026-11-10 backfill",
+      "reappearances": [],
+      "note": "Brief: hidden cavities from collision via MPM (WACV 2027)."
+    },
+    "2611.07289": {
+      "title": "Patch-Based Generalized Neural Texture Upscaling",
+      "short": "NeuralTexUpscale",
+      "first_seen": "2026-11-13",
+      "digest": "2026-11-13",
+      "content_day": "2026-11-04..2026-11-10 backfill",
+      "reappearances": [],
+      "note": "Brief: generalized MLP texture upscaling at sampling time."
+    },
+    "2611.10013": {
+      "title": "From Video to Digital Twin: An Exploratory Study of World Models and Gaussian Splatting on In-the-Wild Video",
+      "short": "Video2Twin",
+      "first_seen": "2026-11-13",
+      "digest": "2026-11-13",
+      "content_day": "2026-11-04..2026-11-10 backfill",
+      "reappearances": [],
+      "note": "Brief: world model + 3DGS + OpenUSD from news video."
+    },
+    "2611.12686": {
+      "title": "Differentiable Inverse Rendering Recovers Intrinsic Properties from Intravascular Optical Coherence Tomography",
+      "short": "IVOCT-DiffIR",
+      "first_seen": "2026-11-13",
+      "digest": "2026-11-13",
+      "content_day": "2026-11-04..2026-11-10 backfill",
+      "reappearances": [],
+      "note": "Brief: differentiable inverse rendering for OCT attenuation."
+    },
+    "2611.17185": {
+      "title": "Neural Render Proxies for Interactive and Differentiable Lighting",
+      "short": "NRP",
+      "first_seen": "2026-11-14",
+      "digest": "2026-11-14",
+      "content_day": "2026-11-13",
+      "reappearances": [],
+      "note": "Must-read: EGSR 2026/CGF differentiable lighting proxy for production renderers (ETH Zurich, DisneyResearch|Studios)."
+    },
+    "2611.15153": {
+      "title": "MatrixSplat: Matrix-Parallel and Feature-Scalable 3D Gaussian Splatting Rendering on GPUs",
+      "short": "MatrixSplat",
+      "first_seen": "2026-11-14",
+      "digest": "2026-11-14",
+      "content_day": "2026-11-13",
+      "reappearances": [],
+      "note": "Must-read: NeurIPS 2026 matrix-parallel 3DGS feature rendering on Tensor Cores."
+    },
+    "2611.16650": {
+      "title": "Learning the Missing Derivative: Neural Multiple-Scattering Operators for Inverse Volume Rendering",
+      "short": "MS-Operator",
+      "first_seen": "2026-11-14",
+      "digest": "2026-11-14",
+      "content_day": "2026-11-13",
+      "reappearances": [],
+      "note": "Recommended: neural operator for multiple-scattering derivatives in inverse volume rendering (FSU)."
+    },
+    "2611.16673": {
+      "title": "PIM: A Physical Intuition Model for Low-Latency Prediction of Object Interaction Outcomes",
+      "short": "PIM",
+      "first_seen": "2026-11-14",
+      "digest": "2026-11-14",
+      "content_day": "2026-11-13",
+      "reappearances": [],
+      "note": "Recommended: direct equilibrium prediction of object interactions (Zhejiang University)."
+    },
+    "2611.16012": {
+      "title": "Topology-Aware 4D Gaussian Splatting for Egocentric Videos",
+      "short": "Topo-4DGS",
+      "first_seen": "2026-11-14",
+      "digest": "2026-11-14",
+      "content_day": "2026-11-13",
+      "reappearances": [],
+      "note": "Brief: topology-aware 4DGS for egocentric cutting/assembly/opening; TopoEgo benchmark."
+    },
+    "2611.16259": {
+      "title": "Reconstruct What You Can: Distractor-free 4D Gaussian Splatting",
+      "short": "ReCan-GS",
+      "first_seen": "2026-11-14",
+      "digest": "2026-11-14",
+      "content_day": "2026-11-13",
+      "reappearances": [],
+      "note": "Brief: WACV 2027 distractor-free 4DGS via deformation-sensitivity (CMU, Fujitsu Research of America)."
+    },
+    "2611.16701": {
+      "title": "Sprint3D: Accelerating End-to-End 3D Asset Generation through Pipeline Optimization",
+      "short": "Sprint3D",
+      "first_seen": "2026-11-14",
+      "digest": "2026-11-14",
+      "content_day": "2026-11-13",
+      "reappearances": [],
+      "note": "Brief: 33x end-to-end speedup of public Pixal3D pipeline; code released (Alaya Lab et al.)."
+    },
+    "2607.14203": {
+      "title": "Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation",
+      "short": "Instant NuRec",
+      "first_seen": "2026-11-14",
+      "digest": "2026-11-14",
+      "content_day": "2026-11-13",
+      "reappearances": [],
+      "note": "Brief: first coverage of NVIDIA feed-forward driving 3DGS world model; v2 dated 2026-11-11."
+    },
+    "2611.13628": {
+      "title": "DepthGS: Depth-Guided Gaussian Splatting with Adaptive Regularization for High-Quality Surface Reconstruction",
+      "short": "DepthGS",
+      "first_seen": "2026-11-15",
+      "digest": "2026-11-15",
+      "content_day": "2026-11-10..2026-11-12 backfill",
+      "reappearances": [],
+      "note": "Must-read: TPAMI-accepted depth-difference-weighted normal regularization on PGSR (SUSTech, CCRI, XJTU, CityU HK); weekend backfill of 11-10 paper missed by 11-12 digest."
+    },
+    "2611.16840": {
+      "title": "Kosmo-GFM: A Production-Ready Geometry Foundation Model",
+      "short": "Kosmo-GFM",
+      "first_seen": "2026-11-15",
+      "digest": "2026-11-15",
+      "content_day": "2026-11-10..2026-11-12 backfill",
+      "reappearances": [],
+      "note": "Recommended: geometry foundation model + PoseEngine for 3DGS/4DGS (Kosmo Research); weekend backfill of 11-12 paper missed by 11-14 digest."
+    },
+    "2611.10652": {
+      "title": "SHIN: Scalable Hierarchy for INcremental 3D Gaussian Splatting",
+      "short": "SHIN",
+      "first_seen": "2026-11-15",
+      "digest": "2026-11-15",
+      "content_day": "2026-11-10..2026-11-12 backfill",
+      "reappearances": [],
+      "note": "Brief: incremental scalable 3DGS hierarchy with reusable base and enhancement layers."
+    },
+    "2611.05359": {
+      "title": "GSCV++: Lightweight 3D Gaussian Splatting Sequence Compression via Standard Video Codecs",
+      "short": "GSCV++",
+      "first_seen": "2026-11-15",
+      "digest": "2026-11-15",
+      "content_day": "2026-11-10..2026-11-12 backfill",
+      "reappearances": [],
+      "note": "Brief: 3DGS sequence compression via standard video codecs; first inclusion of 11-03/11-04 paper."
+    },
+    "2611.12932": {
+      "title": "URL-Sim: Unified and Regulated LiDAR Simulation for High-Fidelity Reconstruction of Dynamic Driving Scenes",
+      "short": "URL-Sim",
+      "first_seen": "2026-11-15",
+      "digest": "2026-11-15",
+      "content_day": "2026-11-10..2026-11-12 backfill",
+      "reappearances": [],
+      "note": "Brief: dynamic Gaussian scene-graph LiDAR simulation of vehicles, pedestrians, and cyclists."
+    },
+    "2611.17752": {
+      "title": "Stage-wise Lineage-aware Dropout for Sparse-View 3D Gaussian Splatting",
+      "short": "Lineage Dropout",
+      "first_seen": "2026-11-16",
+      "digest": "2026-11-16",
+      "content_day": "2026-11-15 (weekend backfill: 2026-11-13 submissions)",
+      "reappearances": [],
+      "note": "Must-read: lineage-family dropout plus lineage-balanced densification for sparse-view 3DGS; full HTML methods, ablations and cross-framework table read; original Figures 1 and 3 reproduced."
+    },
+    "2611.18340": {
+      "title": "DIRT: Depth-completed Image-based Rendering using Two-band Blending for Live Novel-view Synthesis",
+      "short": "DIRT",
+      "first_seen": "2026-11-16",
+      "digest": "2026-11-16",
+      "content_day": "2026-11-15 (weekend backfill: 2026-11-13 submissions)",
+      "reappearances": [],
+      "note": "Recommended: training-free live NVS with screen-space depth completion, disocclusion-aware warping and two-band blending; full HTML methods and live/offline tables read; original Figures 1 and 4 reproduced."
+    },
+    "2611.17957": {
+      "title": "MacroGS: Macro-Pixel Shared Gaussian Primitives for Arbitrary-Scale Light Field Super-Resolution",
+      "short": "MacroGS",
+      "first_seen": "2026-11-16",
+      "digest": "2026-11-16",
+      "content_day": "2026-11-15 (weekend backfill: 2026-11-13 submissions)",
+      "reappearances": [],
+      "note": "Brief: one shared Gaussian set per macro pixel for arbitrary-scale light-field SR."
+    },
+    "2611.18253": {
+      "title": "Pose-based Neural Clothing for Animated Characters",
+      "short": "Pose-based Neural Clothing",
+      "first_seen": "2026-11-16",
+      "digest": "2026-11-16",
+      "content_day": "2026-11-15 (weekend backfill: 2026-11-13 submissions)",
+      "reappearances": [],
+      "note": "Brief: SCA 2026 / CGF; VAE latent plus progressive pose-driven training and local gradient histogram loss for garment wrinkles."
+    },
+    "2611.17458": {
+      "title": "FOMOS: Feature-Oriented Meshing of SDFs",
+      "short": "FOMOS",
+      "first_seen": "2026-11-16",
+      "digest": "2026-11-16",
+      "content_day": "2026-11-15 (weekend backfill: 2026-11-13 submissions)",
+      "reappearances": [],
+      "note": "Brief: single-parameter SDF meshing with local feature size from a medial scaffold."
+    },
+    "2611.18099": {
+      "title": "EcoVGGT: Pinned-Key Inference for Efficient and Streamable Feed-Forward 3D Reconstruction from Long Videos",
+      "short": "EcoVGGT",
+      "first_seen": "2026-11-17",
+      "digest": "2026-11-17",
+      "content_day": "2026-11-16 (no independent arXiv announcement; 2026-11-13 backfill)",
+      "reappearances": [],
+      "note": "Must-read: 31 evenly spread pinned keys, exact cached decomposition, online streaming and alignment-band failure score; full HTML methods, main tables and limitations read; original Figure 2 reproduced."
+    },
+    "2611.18078": {
+      "title": "TelePhysica: Agentic Reconstruction of Physically Interactive Scenes",
+      "short": "TelePhysica",
+      "first_seen": "2026-11-17",
+      "digest": "2026-11-17",
+      "content_day": "2026-11-16 (no independent arXiv announcement; 2026-11-13 backfill)",
+      "reappearances": [],
+      "note": "Must-read: closed-loop silhouette plus zero-force equilibrium verification, unified rigid/articulated/cloth/tetrahedral solver and trajectory-conditioned video; full HTML methods, experiments and failure breakdown read; original Figure 1 reproduced."
+    },
+    "2611.18267": {
+      "title": "TetraCoder: Adaptive Tetrahedral Encoding for Neural Fields",
+      "short": "TetraCoder",
+      "first_seen": "2026-11-17",
+      "digest": "2026-11-17",
+      "content_day": "2026-11-16 (no independent arXiv announcement; 2026-11-13 backfill)",
+      "reappearances": [],
+      "note": "Brief: hash-free adaptive tetrahedral neural-field encoding with exact analytic mesh extraction and editing; methods and result tables read; original representation figure reproduced."
+    },
+    "2611.18562": {
+      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+      "short": "RURL",
+      "first_seen": "2026-11-17",
+      "digest": "2026-11-17",
+      "content_day": "2026-11-16 (no independent arXiv announcement; 2026-11-13 backfill)",
+      "reappearances": [],
+      "note": "Brief: simulation-only robot-use RL for a 27B reasoning model, including real dual-arm trials and limitations; methods, main results and training cost read."
+    },
+    "2611.18708": {
+      "title": "TopSDF: Topological Signed Distance Field for High-Quality Triangle Mesh Extraction from 3D Gaussian Splatting",
+      "short": "TopSDF",
+      "first_seen": "2026-11-18",
+      "digest": "2026-11-18",
+      "content_day": "2026-11-17",
+      "reappearances": [],
+      "note": "Must-read: topological SDF as multivariate GRF with closed-form RKHS covariance (20-DoF vs 4-DoF), ODT meshing energy and energy-driven densification; HTML methods, Tables 1-2 and limitations read; original Figures 2 and 1 reproduced."
+    },
+    "2611.21334": {
+      "title": "Real-world Polarimetric Environment Map Dataset",
+      "short": "Polarimetric Env Maps",
+      "first_seen": "2026-11-18",
+      "digest": "2026-11-18",
+      "content_day": "2026-11-17",
+      "reappearances": [],
+      "note": "Must-read: SIGGRAPH Asia 2026 Conference Papers; 100 full-sphere HDR RGB-Stokes env maps; min-rotation perspective frame and S2L2 blending; HTML methods, assessment and limitations read; original Figures 1 and 2 reproduced; project page recorded."
+    },
+    "2611.20948": {
+      "title": "One Code per Material: Neural Representation and Generation of Measured BTFs",
+      "short": "One Code per Material",
+      "first_seen": "2026-11-18",
+      "digest": "2026-11-18",
+      "content_day": "2026-11-17",
+      "reappearances": [],
+      "note": "Select: per-material Fourier MLP and 256-d global code with shared decoder plus class-conditional flow; HTML methods, reconstruction/generation results and limitations read; original relighting figure reproduced."
+    },
+    "2611.20283": {
+      "title": "CiGS: Conduction in Gaussian Splats for Interior Temperature Field from Thermal Images",
+      "short": "CiGS",
+      "first_seen": "2026-11-18",
+      "digest": "2026-11-18",
+      "content_day": "2026-11-17",
+      "reappearances": [],
+      "note": "Select: RaDe-GS geometry plus thermal BIE on a point cloud, density subtraction, differentiable inverse for pipes/insulation/cracks; HTML methods, real capture and limitations read; original cutaway figure reproduced."
+    },
+    "2611.20546": {
+      "title": "A Gaussian Primitive Data Management Framework for Efficient 3DGS Trajectory Rendering",
+      "short": "GDM-GS",
+      "first_seen": "2026-11-18",
+      "digest": "2026-11-18",
+      "content_day": "2026-11-17",
+      "reappearances": [],
+      "note": "Select: holed-frustum index, shared materialization, CPU-GPU hybrid selection for structured 3DGS trajectory rendering; HTML methods and Table 2 read; original index figure reproduced."
+    },
+    "2611.19429": {
+      "title": "Prepare Lighter and Faster for Open-Vocabulary Queries: A Query-Wise 3D Segmenter for Gaussian Splatting",
+      "short": "Query-Wise 3D Segmenter",
+      "first_seen": "2026-11-18",
+      "digest": "2026-11-18",
+      "content_day": "2026-11-17",
+      "reappearances": [],
+      "note": "Brief: accepted at WACV 2027; query-wise open-vocabulary 3DGS segmentation. Comments and method headings checked."
+    },
+    "2611.21383": {
+      "title": "The Mask Is Not the Object: Volumetric Supervision for 3D Gaussian Segmentation",
+      "short": "The Mask Is Not the Object",
+      "first_seen": "2026-11-18",
+      "digest": "2026-11-18",
+      "content_day": "2026-11-17",
+      "reappearances": [],
+      "note": "Brief: accepted at NeurIPS 2026; volumetric supervision for 3D Gaussian segmentation. Comments and method headings checked."
+    },
+    "2611.19773": {
+      "title": "SemLite-GS: Semantic-Selective Parallel Gaussian Splatting for Lightweight Building Reconstruction from UAV Oblique Imagery",
+      "short": "SemLite-GS",
+      "first_seen": "2026-11-18",
+      "digest": "2026-11-18",
+      "content_day": "2026-11-17",
+      "reappearances": [],
+      "note": "Brief: semantic-selective parallel PGSR and plane-guided SDF for lightweight UAV building meshes; code https://github.com/IRIS-LAB-whu/SemLite-GS. Abstract and method headings checked."
+    },
+    "2611.22805": {
+      "title": "DOOM-GS: Dynamic Out-of-core Optimization for Massive Gaussian Splatting",
+      "short": "DOOM-GS",
+      "first_seen": "2026-11-19",
+      "digest": "2026-11-19",
+      "content_day": "2026-11-18",
+      "reappearances": [],
+      "note": "Must-read: first out-of-core training for massive dynamic GS with space-time blocks, overlap-aware camera scheduling and learnable point splatting; DynamicMatrixCity; HTML methods, Table 1 and conclusion read; original Figures 1 and 3 reproduced."
+    },
+    "2611.22512": {
+      "title": "ATS: Anti-Aliased Triangle Splatting with Exact Per-Primitive Integrals",
+      "short": "ATS",
+      "first_seen": "2026-11-19",
+      "digest": "2026-11-19",
+      "content_day": "2026-11-18",
+      "reappearances": [],
+      "note": "Must-read: closed-form pixel integral of the Triangle Splatting window via bisectors and Green's theorem, conservative culling; HTML methods, Tables 1-3 and limitations read; original Figures 3 and 4 reproduced."
+    },
+    "2611.22095": {
+      "title": "CueSplat: Learning to Schedule Sparse Deformation for Dynamic Gaussian Splatting on Edge Devices",
+      "short": "CueSplat",
+      "first_seen": "2026-11-19",
+      "digest": "2026-11-19",
+      "content_day": "2026-11-18",
+      "reappearances": [],
+      "note": "Selected: post-training sparse deformation scheduling on frozen 4DGS backbones for edge devices; HTML methods, Technicolor ablation and limitations read; original Figure 4 reproduced."
+    },
+    "2611.21867": {
+      "title": "FaceRiff: Data-Efficient Unified Text-to-3D Face Asset Synthesis via Geometric Conditioning",
+      "short": "FaceRiff",
+      "first_seen": "2026-11-19",
+      "digest": "2026-11-19",
+      "content_day": "2026-11-18",
+      "reappearances": [],
+      "note": "Selected: SIGGRAPH Asia 2026 Conference Papers; text-to-UV face assets (mesh, lighting-independent albedo, displacement) via SDXL LoRA; HTML methods and expert study read; original teaser and architecture figure reproduced."
+    },
+    "2611.22240": {
+      "title": "Cross3DGS: Unified Vulkan-Based 3D Gaussian Splatting Training from Workstations to Mobile Devices",
+      "short": "Cross3DGS",
+      "first_seen": "2026-11-19",
+      "digest": "2026-11-19",
+      "content_day": "2026-11-18",
+      "reappearances": [],
+      "note": "Brief: WACV 2027 EOF workshop; Vulkan 3DGS trainer with per-device schedule selection across desktop and mobile GPUs."
+    },
+    "2611.22059": {
+      "title": "Accelerating 3D Gaussian Splatting Training through Selective Freezing and Computation Caching",
+      "short": "ElsaGS",
+      "first_seen": "2026-11-19",
+      "digest": "2026-11-19",
+      "content_day": "2026-11-18",
+      "reappearances": [],
+      "note": "Brief: algorithm-hardware co-design with progressive Gaussian freezing and FGcache; custom architecture, not a drop-in CUDA speedup."
+    },
+    "2611.23054": {
+      "title": "ReTouchGS: Ultralight Render-free Aesthetic Color Enhancement and Transfer for 3D Gaussian Splatting",
+      "short": "ReTouchGS",
+      "first_seen": "2026-11-19",
+      "digest": "2026-11-19",
+      "content_day": "2026-11-18",
+      "reappearances": [],
+      "note": "Brief: scene-level LUT for reference-free aesthetic color enhancement and reference-guided transfer on pretrained 3DGS."
+    },
+    "2611.22235": {
+      "title": "CoSphere-SLAM: Multi-Agent Panoramic Gaussian Splatting SLAM with Spherical Loop Closure",
+      "short": "CoSphere-SLAM",
+      "first_seen": "2026-11-19",
+      "digest": "2026-11-19",
+      "content_day": "2026-11-18",
+      "reappearances": [],
+      "note": "Brief: first multi-agent panoramic Gaussian splatting SLAM with spherical loop closure."
+    },
+    "2607.05598": {
+      "title": "SSA-3DGS: Unsupervised Removal of Screen-Space Artifacts for 3D Gaussian Splatting",
+      "short": "SSA-3DGS",
+      "first_seen": "2026-11-19",
+      "digest": "2026-11-19",
+      "content_day": "2026-11-18",
+      "reappearances": [],
+      "note": "Brief, first inclusion: WACV 2027; v3 revised 2026-11-17 of a 2026-07-06 preprint; unsupervised screen-space artifact overlay."
+    },
+    "2611.21890": {
+      "title": "Domain-Tuned Diffusion Super-Resolution for 4K Facial Asset Maps",
+      "short": "FaceAssetSR",
+      "first_seen": "2026-11-19",
+      "digest": "2026-11-19",
+      "content_day": "2026-11-18",
+      "reappearances": [],
+      "note": "Brief: SIGGRAPH Asia 2026 Technical Communications companion to FaceRiff; domain-tuned 1K-to-4K facial albedo/displacement upscaling."
+    },
+    "2611.23450": {
+      "title": "NIRJALA: Draining the Sea out of Gaussian Splatting with Three-Path Optics and Reversible Physics",
+      "short": "NIRJALA",
+      "first_seen": "2026-11-20",
+      "digest": "2026-11-20",
+      "content_day": "2026-11-19",
+      "reappearances": [
+        {
+          "digest": "2026-11-26",
+          "content_day": "2026-11-25",
+          "reason": "Authors withdrew v2 on 2026-11-24 (announced 2026-11-25) citing unresolved data provenance and authorization issues in Sections 4-5; re-mentioned with why."
+        }
+      ],
+      "note": "Must-read: three-path underwater 3DGS with bounded inversion gain and reversible physics anchor; SAJALA Cycles suite; full HTML methods, tables and limits read; original Figures 1 and 2 reproduced; authors report best-of-several-runs numbers. Re-mentioned 2026-11-26 after author withdrawal of v2."
+    },
+    "2611.24404": {
+      "title": "RAPID: Reconstruction Accelerated by Polarization-Informed Depth for 2D Gaussian Splatting",
+      "short": "RAPID",
+      "first_seen": "2026-11-20",
+      "digest": "2026-11-20",
+      "content_day": "2026-11-19",
+      "reappearances": [],
+      "note": "Must-read: Pol2DGS initializes oriented 2DGS from polarization-integrated dense depth, TSDF fusion and curvature-adaptive sampling; HTML/PDF methods and tables read; original Figures 2 and 1 reproduced."
+    },
+    "2611.24565": {
+      "title": "Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning",
+      "short": "LightHarness",
+      "first_seen": "2026-11-20",
+      "digest": "2026-11-20",
+      "content_day": "2026-11-19",
+      "reappearances": [],
+      "note": "Selected: VLM agentic image-to-code reconstruction with Lighting Reasoning Memory; no extra training or differentiable rendering; full HTML methods and limits read; original pipeline figure reproduced."
+    },
+    "2611.23736": {
+      "title": "GaussLearner: 3D Gaussian Primitives as Self-Regulating Continual Learners",
+      "short": "GaussLearner",
+      "first_seen": "2026-11-20",
+      "digest": "2026-11-20",
+      "content_day": "2026-11-19",
+      "reappearances": [],
+      "note": "Selected: continual 3DGS attributes support/pressure via alpha-composition weights instead of 2D change masks; CL-3D dataset; HTML methods and main table read; original paradigm figure reproduced."
+    },
+    "2611.23416": {
+      "title": "OCLDA-GS: Object-Centric Local Deformation-Aware Gaussian Streaming",
+      "short": "OCLDA-GS",
+      "first_seen": "2026-11-20",
+      "digest": "2026-11-20",
+      "content_day": "2026-11-19",
+      "reappearances": [],
+      "note": "Brief: object-centric streaming 3DGS with motion-aware anchors and local deformation correction; modest PSNR gains over IGS."
+    },
+    "2611.24521": {
+      "title": "RAID: Representation Autoencoder for Intrinsic Decomposition",
+      "short": "RAID",
+      "first_seen": "2026-11-20",
+      "digest": "2026-11-20",
+      "content_day": "2026-11-19",
+      "reappearances": [],
+      "note": "Brief: 2D intrinsic decomposition via DINOv3 X-to-X teacher and RGB student, 165M params; PDF abstract and intro read, no HTML."
+    },
+    "2611.23554": {
+      "title": "Layer-Matched Sparse Attention for Low-Redundancy 3D Reconstruction",
+      "short": "LMSA",
+      "first_seen": "2026-11-20",
+      "digest": "2026-11-20",
+      "content_day": "2026-11-19",
+      "reappearances": [],
+      "note": "Brief: training-free VGGT global-attention thinning that keeps matching layers exact and importance-samples hubs on diffuse layers."
+    },
+    "2611.24723": {
+      "title": "Multi-Band Galaxy Novel-View Synthesis with Radiative Gaussian Fields",
+      "short": "GalaxyGS",
+      "first_seen": "2026-11-20",
+      "digest": "2026-11-20",
+      "content_day": "2026-11-19",
+      "reappearances": [],
+      "note": "Brief: physically inspired multi-band galaxy NVS with separate stellar/dust Gaussian fields; overlapping authorship with DOOM-GS."
+    },
+    "2611.24007": {
+      "title": "FreeForward4D: Annotation-Free Feed-Forward 4D Reconstruction of Driving Scenes",
+      "short": "FreeForward4D",
+      "first_seen": "2026-11-20",
+      "digest": "2026-11-20",
+      "content_day": "2026-11-19",
+      "reappearances": [],
+      "note": "Brief: RGB-only feed-forward 4D driving reconstruction by reconciling pretrained camera/depth/track priors into one metric frame."
+    },
+    "2611.25338": {
+      "title": "VideoRNG: Relightable Neural Gaussians from Generative Video Models",
+      "short": "VideoRNG",
+      "first_seen": "2026-11-21",
+      "digest": "2026-11-21",
+      "content_day": "2026-11-20",
+      "reappearances": [],
+      "note": "Must-read: text/image to RGBA turntable then feed-forward rtRNG with directional decoder and stochastic Gaussian ray tracing; HTML methods, Tables 2-4 and limits read; original Figures 2 and 1 reproduced."
+    },
+    "2611.25523": {
+      "title": "Multi-View Relighting with Mergeable Radiance Fields",
+      "short": "MergeableRF",
+      "first_seen": "2026-11-21",
+      "digest": "2026-11-21",
+      "content_day": "2026-11-20",
+      "reappearances": [],
+      "note": "Must-read: shared-geometry per-basis appearance MLPs merged by coefficients for single-pass relighting of NeRF/3DGS; HTML methods, Tables 1-3 and limits read; original Figure 1 reproduced."
+    },
+    "2611.25340": {
+      "title": "SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video",
+      "short": "SceneAnything",
+      "first_seen": "2026-11-21",
+      "digest": "2026-11-21",
+      "content_day": "2026-11-20",
+      "reappearances": [],
+      "note": "Selected: agentic Blender mesh scene reconstruction from one video via owner/author/judge harness; HTML methods, Tables 1-2 and limits read; original Figures 2 and 5 reproduced."
+    },
+    "2611.26045": {
+      "title": "PaveSplat: Resolution-Robust Feed-Forward Gaussian Splatting with Residually Corrected Surface-Aligned Covariances",
+      "short": "PaveSplat",
+      "first_seen": "2026-11-21",
+      "digest": "2026-11-21",
+      "content_day": "2026-11-20",
+      "reappearances": [],
+      "note": "Selected: ACCV 2026; residual quaternion on analytic surface-aligned covariance for high-res re-rendering; HTML methods and Table 1 read; original Figures 2 and 1 reproduced; project and code recorded."
+    },
+    "2611.25934": {
+      "title": "AGSR: Aperture-Guided Super-Resolution for Gaussian Splatting",
+      "short": "AGSR",
+      "first_seen": "2026-11-21",
+      "digest": "2026-11-21",
+      "content_day": "2026-11-20",
+      "reappearances": [],
+      "note": "Brief: accepted at MMSP 2026 with Best Paper Award; inference-time multi-aperture covariance contraction for 3DGS super-resolution. Comments and method headings checked."
+    },
+    "2611.26431": {
+      "title": "FFGaussType: Feed-Forward Conversion of Glyph and SVG Geometry into Compact Gaussian Assets",
+      "short": "FFGaussType",
+      "first_seen": "2026-11-21",
+      "digest": "2026-11-21",
+      "content_day": "2026-11-20",
+      "reappearances": [],
+      "note": "Brief: feed-forward glyph/SVG to normal-carrying Gaussian assets; project page recorded, code to be released after publication."
+    },
+    "2611.25838": {
+      "title": "ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds",
+      "short": "ContextRenderer",
+      "first_seen": "2026-11-21",
+      "digest": "2026-11-21",
+      "content_day": "2026-11-20",
+      "reappearances": [],
+      "note": "Brief: USTC/SJTU/UBC/HIT autoregressive video renderer for interactive game-world proxies; project page recorded."
+    },
+    "2611.24941": {
+      "title": "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
+      "short": "UltraTex",
+      "first_seen": "2026-11-22",
+      "digest": "2026-11-22",
+      "content_day": "2026-11-21 (no independent arXiv announcement; 2026-11-19 backfill)",
+      "reappearances": [],
+      "note": "Must-read: SIGGRAPH Asia 2026 / TOG; cascaded multi-view albedo + world-space shading normals, then VLM material tokens and photometric alignment for metallic-roughness; HTML methods, Tables 1-3 and limitations read; original Figures 2, 1 and relighting figure reproduced."
+    },
+    "2611.23935": {
+      "title": "Facet-SLAM: Real-Time Triangle Splatting SLAM",
+      "short": "Facet-SLAM",
+      "first_seen": "2026-11-22",
+      "digest": "2026-11-22",
+      "content_day": "2026-11-21 (no independent arXiv announcement; 2026-11-19 backfill)",
+      "reappearances": [],
+      "note": "Selected: first real-time RGB-D triangle-splatting SLAM; GICP on depth-fused centroids and non-translating mapper; HTML methods, tracking/geometry tables and limitations read; original Figures 2 and geometry visualization reproduced."
+    },
+    "2611.17438": {
+      "title": "Real-Time Diffusion Relighting as a Neural Sensor: Closing the Low-Light Domain Gap for Robotic Perception",
+      "short": "Neural Sensor",
+      "first_seen": "2026-11-22",
+      "digest": "2026-11-22",
+      "content_day": "2026-11-21 (no independent arXiv announcement; 2026-11-16 backfill)",
+      "reappearances": [],
+      "note": "Brief: IROS 2026; asynchronous diffusion relighting as a neural sensor for low-light detection; methods and main results read."
+    },
+    "cvpr2026-ghpt": {
+      "title": "GHPT: Real-Time Relightable Gaussian Splatting using Hybrid Path Tracing",
+      "short": "GHPT",
+      "first_seen": "2026-11-23",
+      "digest": "2026-11-23",
+      "content_day": "2026-11-22 (no independent arXiv announcement; CVPR 2026 and 2026-11-20 backfill)",
+      "reappearances": [],
+      "note": "Must-read: CVPR 2026; three-stage hybrid path tracing on PGSR mesh + FIPT on Gaussian G-buffer for real-time relighting; conference PDF methods, Tables 1-3 and implementation details read; original Figures 2, 1 and 5 reproduced. No arXiv id; keyed by venue+short name. Project page code link was not publicly available."
+    },
+    "2611.25963": {
+      "title": "MorphTwin: Enriching Deformable Material Responses from Videos for Morphable and Interactive Physical Twins",
+      "short": "MorphTwin",
+      "first_seen": "2026-11-23",
+      "digest": "2026-11-23",
+      "content_day": "2026-11-22 (no independent arXiv announcement; CVPR 2026 and 2026-11-20 backfill)",
+      "reappearances": [],
+      "note": "Selected: missed 2026-11-20 announcement; relaxable response carriers decouple bulk and shear in spring-graph physical twins; PDF/HTML methods, main tables and identification experiments read; original Figures 2, 3 and 5 reproduced. No public project page or code found."
+    },
+    "2611.27030": {
+      "title": "TSIR: Ray-Traced Triangle Splats for Inverse Rendering",
+      "first_seen": "2026-11-24",
+      "digest": "2026-11-24",
+      "content_day": "2026-11-23",
+      "reappearances": []
+    },
+    "2611.27525": {
+      "title": "PennyGS: Full Resolution 3DGS Training in Minutes on Consumer GPUs",
+      "first_seen": "2026-11-24",
+      "digest": "2026-11-24",
+      "content_day": "2026-11-23",
+      "reappearances": []
+    },
+    "2611.27719": {
+      "title": "VeilGS: Solving Darkness as a Veil of 2D Basis Maps over Retinex 3DGS",
+      "first_seen": "2026-11-24",
+      "digest": "2026-11-24",
+      "content_day": "2026-11-23",
+      "reappearances": []
+    },
+    "2611.27224": {
+      "title": "EAST: Efficient Adaptive Splatting Television for Dynamic 3D Scenes",
+      "first_seen": "2026-11-24",
+      "digest": "2026-11-24",
+      "content_day": "2026-11-23",
+      "reappearances": []
+    },
+    "2611.27396": {
+      "title": "ParaBMG: Parallel B-Spline Mesh Generation on GPU",
+      "first_seen": "2026-11-24",
+      "digest": "2026-11-24",
+      "content_day": "2026-11-23",
+      "reappearances": []
+    },
+    "2611.27003": {
+      "title": "S2D-Splat: Sparse-to-Dense 3D Gaussian Splatting via Multi-View Geometric Consistency",
+      "first_seen": "2026-11-24",
+      "digest": "2026-11-24",
+      "content_day": "2026-11-23",
+      "reappearances": []
+    },
+    "2611.31023": {
+      "title": "WildAnySplat: Feed-Forward 3D Gaussian Splatting in the Wild",
+      "short": "WildAnySplat",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "Must-read: SIGGRAPH Asia 2026 Conference Papers; student-teacher feed-forward 3DGS for in-the-wild transients and appearance variation."
+    },
+    "2611.30351": {
+      "title": "NNS-GS: Non-Local Neural Scattering for Relightable Gaussian Splatting",
+      "short": "NNS-GS",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "Must-read: dual-space non-local subsurface scattering for relightable 3DGS of translucent objects, Beihang and Nanjing University."
+    },
+    "2611.31018": {
+      "title": "DiffSimp: Differentiable Mesh Simplification for Gradient-Based Low-Poly Modeling",
+      "short": "DiffSimp",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "Selected: training-free differentiable QEM edge-collapse layer for inverse rendering and low-poly optimization."
+    },
+    "2611.30102": {
+      "title": "LMnOP: Pruning 3D Gaussian Splatting via Leave-Many-Out Importance",
+      "short": "LMnOP",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "Selected: leave-many-out importance and mu-sigma rendering for 3DGS pruning without fine-tuning."
+    },
+    "2611.28111": {
+      "title": "GC-GS: Optimizing 3D Gaussian Splatting with Gradient Conflict as a Geometry Signal",
+      "short": "GC-GS",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "Brief: gradient conflict as geometry signal; Comments say WACV2027 without explicit Accepted."
+    },
+    "2611.29236": {
+      "title": "Complementary Geometry in Gaussian Splatting",
+      "short": "Reveal",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "Brief: post-hoc selective replacement of rendered GS depth by multi-view depth candidates."
+    },
+    "2611.31140": {
+      "title": "HoloSplat: Real-Time Token Streaming for Feed-Forward Human Reconstruction",
+      "short": "HoloSplat",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "Brief: ShanghaiTech feed-forward human reconstruction with token streaming."
+    },
+    "2611.28792": {
+      "title": "ArgsWorld: Unifying 3DGS Scene Reconstruction, Generation and Extrapolation with Autoregressive Diffusion Transformer",
+      "short": "ArgsWorld",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "Brief: autoregressive diffusion world model that also emits explicit 3DGS scenes."
+    },
+    "2611.28793": {
+      "title": "STAC++: Plug-and-Play Adaptive Spatio-Temporal Aware Cache Compression for Streaming 3D Reconstruction",
+      "short": "STAC++",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "Brief: training-free spatial KV cache compression for streaming 3D reconstruction."
+    },
+    "2611.28802": {
+      "title": "Not All Directions Are Flat: Decomposed-Gradient Flatness for Sparse-View 3D Gaussian Splatting",
+      "short": "Decomposed-Gradient Flatness",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "One-line: decomposed-gradient flat minima for sparse-view 3DGS."
+    },
+    "2611.28191": {
+      "title": "BReD: BEV Residual Diffusion for Feed-Forward Road Gaussian Reconstruction",
+      "short": "BReD",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "One-line: BEV residual diffusion for feed-forward road elevation and Gaussians."
+    },
+    "2611.29920": {
+      "title": "Dynamic Gaussian Scene Reconstruction by Integrating Events and Structural Priors",
+      "short": "Event Structural Priors GS",
+      "first_seen": "2026-11-25",
+      "digest": "2026-11-25",
+      "content_day": "2026-11-24",
+      "reappearances": [],
+      "note": "One-line: event camera and structural priors for dynamic Gaussian reconstruction, Nankai University."
+    },
+    "2611.31918": {
+      "title": "HiGS: A Hierarchical Architecture for Fast Differentiable 3D Gaussian Splatting",
+      "short": "HiGS",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Must-read: NVIDIA hierarchical macro-tile / bounded-batch architecture for differentiable 3DGS rendering and reconstruction with exact front-to-back compositing; full HTML methods and key experiments read; original Figure 2 reproduced."
+    },
+    "2611.32202": {
+      "title": "SplatTok: Data-Driven Compression of 3D Gaussian Splats with Scene-Level Tokens",
+      "short": "SplatTok",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Must-read: UT Austin / Dolby / CU Boulder learned scene-resynthesis codec; decoder emits a new standard splat without primitive correspondence; full HTML methods and key experiments read; original Figure 2 reproduced."
+    },
+    "2611.32735": {
+      "title": "AnyPrune: Optimization-Free Pruning for Any Feedforward 3D Gaussian Splatting Pipeline",
+      "short": "AnyPrune",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Selected: University of Bologna and EPFL optimization-free transformer pruning for frozen feed-forward 3DGS pipelines; full HTML methods read; original Figure 2 reproduced from SVG."
+    },
+    "2611.31428": {
+      "title": "Enhancing Sparse-View Gaussian Splatting with Feed-Forward Priors via Spectral Fusion and Distillation",
+      "short": "Spectral Fusion GS",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Selected: University of Rochester frequency-domain fusion of a feed-forward prior and sparse-view Gaussians, then distillation; full HTML methods read; original Figure 6 reproduced."
+    },
+    "2611.32628": {
+      "title": "Completion-Aware Compression for Progressive 3D Gaussian Splatting",
+      "short": "Completion-Aware GS",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Brief: Sungkyunkwan University progressive/streaming 3DGS compression optimizing partial-file quality."
+    },
+    "2611.32025": {
+      "title": "View Management with Gaussian Placement and Opacity Regularization for Online 3DGS",
+      "short": "View Management 3DGS",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Brief: Seoul National University online 3DGS view management, edge-guided placement and opacity regularization."
+    },
+    "2611.32042": {
+      "title": "Instant LiDAR: Feed-Forward Gaussian Reconstruction for LiDAR Simulation",
+      "short": "Instant LiDAR",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Brief: NVIDIA feed-forward Gaussian reconstruction for LiDAR simulation."
+    },
+    "2611.32335": {
+      "title": "GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM",
+      "short": "GOLD-SLAM",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Brief: Hunan University, Tsinghua University and collaborators; panoramic LiDAR-depth Gaussian SLAM in the spherical domain, WHOLE UAV dataset."
+    },
+    "2611.32231": {
+      "title": "ST-SfM: Spatio-Temporal Structure-from-Motion for Initialising 4D Gaussian Splatting",
+      "short": "ST-SfM",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Brief: IT University of Copenhagen spatio-temporal SfM initialization for 4DGS."
+    },
+    "2611.31435": {
+      "title": "Tornado4D: Physics-Guided 4D Gaussian Reconstruction of a Laboratory Tornado from Sparse One-Sided Videos",
+      "short": "Tornado4D",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Brief: University of Maryland, College Park; physics-guided 4DGS of a laboratory tornado from sparse one-sided videos."
+    },
+    "2611.31844": {
+      "title": "BendGS: Observation-Conditioned Gaussian Self-Modeling for Continuum Robots",
+      "short": "BendGS",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Brief: Kyung Hee University observation-conditioned Gaussian self-modeling for continuum robots."
+    },
+    "2611.31812": {
+      "title": "Generalizable Feed-Forward 3D Hand-Object Reconstruction with Coarse-to-Fine Contact Estimation",
+      "short": "Horcrux",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Brief: KETI feed-forward hand-object reconstruction with coarse-to-fine contact estimation."
+    },
+    "2611.32491": {
+      "title": "X-3DComposer: Feed-Forward 3D Scene Composition with Any Assets from Any Views",
+      "short": "X-3DComposer",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Brief: Sun Yat-sen University feed-forward 3D scene composition from arbitrary assets and views."
+    },
+    "2512.12898": {
+      "title": "Beyond Primitive Bloat: High-Fidelity Gaussian Splatting via Coordinate-Convolution Neural Network",
+      "short": "CCNN-GS",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "Brief, first inclusion: Samsung Research CCNN residual on coarse Gaussian renders; v1 2025-12-15, v3 2026-11-24 appeared in the 2026-11-25 cs.GR replacements."
+    },
+    "2611.31766": {
+      "title": "RoMo Hands: A Large Scale Richly Organized Text to Hand Motion Dataset",
+      "short": "RoMo Hands",
+      "first_seen": "2026-11-26",
+      "digest": "2026-11-26",
+      "content_day": "2026-11-25",
+      "reappearances": [],
+      "note": "One-line: NeurIPS 2026 accepted large-scale text-to-hand motion dataset; mentioned only, not expanded."
+    },
+    "2611.34226": {
+      "title": "LiveRelight: Sub-Second Global Illumination Editing for Gaussian Interiors",
+      "short": "LiveRelight",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Must-read: University of Copenhagen and Google DeepMind; precompute geometric light exchange for sub-second indoor GI edits on 2D Gaussians with sparse radiosity on a triangle proxy; full HTML methods and key experiments read; original Figure 1 reproduced."
+    },
+    "2611.34284": {
+      "title": "ReMeDi: Single-Image PBR Material Estimation via Reparameterization between Metal and Dielectric Hypotheses",
+      "short": "ReMeDi",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Must-read: Nanjing University, Peking University, and Tencent; reparameterize base color as a metalness-weighted blend of metal/dielectric hypotheses with two networks; full HTML methods read; original pipeline and Figure 1 reproduced."
+    },
+    "2611.33796": {
+      "title": "SprintGS: Eliminating Redundancy for Fast 3D Gaussian Splatting Training",
+      "short": "SprintGS",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Select: KDDI Research; FastGS-based training speedup via scheduled tile culling, convergence-aware pruning, shuffle-efficient backward, and fused loss; full HTML methods read; original Figure 3 reproduced."
+    },
+    "2611.34223": {
+      "title": "AnyCam4D: Ray-Based 4D Gaussian Rendering for Arbitrary Camera Models",
+      "short": "AnyCam4D",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief: ray-based 4D Gaussian rendering for non-pinhole cameras."
+    },
+    "2611.34128": {
+      "title": "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images",
+      "short": "FoundSurface",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief: NeurIPS 2026 feedforward continuous surface reconstruction from unposed images."
+    },
+    "2611.33374": {
+      "title": "VersionGS: Compact and Motion-Robust Dynamic Gaussian Splatting via Versioned Gaussians",
+      "short": "VersionGS",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief: Purdue University; versioned Gaussians for fast-motion dynamic scenes."
+    },
+    "2611.33462": {
+      "title": "FoamSurf: A Voronoi-Surfel Representation for Differentiable Rendering",
+      "short": "FoamSurf",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief: Voronoi-surfel differentiable rendering in scattering media."
+    },
+    "2605.05876": {
+      "title": "3DSS: 3D Surface Splatting for Inverse Rendering",
+      "short": "3DSS",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief, first inclusion: May 2026 inverse-rendering surface splatting paper appearing as v4 in the 2026-11-26 replacement list."
+    },
+    "2611.33698": {
+      "title": "Efficient Scene-Distribution-Aware Second-Order Optimization for 3D Gaussian Splatting",
+      "short": "Second-Order 3DGS",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief: ACCV 2026; scene-distribution-aware second-order 3DGS optimization with multi-view batches."
+    },
+    "2611.33467": {
+      "title": "SplatWAM: Splatting World Action Models for Real-Time 3D Imagination",
+      "short": "SplatWAM",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief: world action models over compact 3D Gaussian primitives."
+    },
+    "2611.33380": {
+      "title": "FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots",
+      "short": "FOCI",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief: ETH Zurich and Comillas; overlap-integral trajectory optimization on Gaussian scenes and robots."
+    },
+    "2611.34939": {
+      "title": "A Mesh for Every Moment",
+      "short": "MEMO",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief: per-frame meshes for complete dynamic scenes from synchronized cameras."
+    },
+    "2611.34894": {
+      "title": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video",
+      "short": "What a Drop Reveals",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief: sim-to-real stiffness / yield-stress estimation from a drop video."
+    },
+    "2611.34940": {
+      "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
+      "short": "LuxAvatar",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief: real-time relightable head avatars."
+    },
+    "2606.11390": {
+      "title": "Large-Scale Gaussian Splatting with a Multi-GPU PyTorch Backend",
+      "short": "Multi-GPU 3DGS",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "Brief, first inclusion: June 2026 multi-GPU PyTorch Gaussian splatting backend appearing as v2 in the 2026-11-26 replacement list."
+    },
+    "2611.33382": {
+      "title": "ArtTet: Watertight Part Meshes of Articulated Objects from Rigid-Body Rules and Partitioned Marching Tetrahedra",
+      "short": "ArtTet",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "One-line leftover: watertight per-part meshes of articulated objects."
+    },
+    "2611.34549": {
+      "title": "CADENCE: Sensor-Grounded World-Consistent Gaussian SLAM for Collaborative Mobile Reconstruction",
+      "short": "CADENCE",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "One-line leftover: collaborative mobile Gaussian SLAM."
+    },
+    "2611.34932": {
+      "title": "MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References",
+      "short": "MERLoc",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "One-line leftover: robot localization with pose retrieval over 3DGS references."
+    },
+    "2611.33905": {
+      "title": "Tortho-Gaussian++: Suppressing Geometric Drift and Floaters for Robust Gravity-Aligned TDOM Generation in Large-Scale Aerial Scenes",
+      "short": "Tortho-Gaussian++",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "One-line leftover: large-scale aerial TDOM Gaussian reconstruction."
+    },
+    "2611.33824": {
+      "title": "Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction",
+      "short": "ToysRUs IHOS",
+      "first_seen": "2026-11-27",
+      "digest": "2026-11-27",
+      "content_day": "2026-11-26",
+      "reappearances": [],
+      "note": "One-line leftover: ToysRUs in-hand object scanning dataset and SfM discussion."
+    },
+    "2606.09018": {
+      "title": "MaterialClusterGS: Palette-Based Material Decomposition and Physically-Based Relighting with 2D Gaussian Splatting",
+      "short": "MaterialClusterGS",
+      "first_seen": "2026-11-28",
+      "digest": "2026-11-28",
+      "content_day": "2026-11-27",
+      "reappearances": [],
+      "note": "Must-read backfill (no Friday arXiv announcement): Peking University and University of Science and Technology of China; shared BRDF palette plus spatial material field for 2DGS inverse rendering; full HTML methods and key experiments read; original Figure 3 and Figure 1 reproduced."
+    },
+    "2611.31516": {
+      "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment Meets Learned Structure-from-Motion",
+      "short": "InitFree-SfM",
+      "first_seen": "2026-11-28",
+      "digest": "2026-11-28",
+      "content_day": "2026-11-27",
+      "reappearances": [],
+      "note": "Brief first inclusion of 2026-11-24 announcement miss: University of Oxford, TUM, Hanyang University, and Lund University; initialization-free BA with learned correspondences, metric depth, and depth-augmented OSE; abstract and reported ETH3D comparisons."
+    }
+  },
+  "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
+  "updated": "2026-11-28",
+  "version": 1
+}
