@@ -15,7 +15,6 @@ let digests = [];
 let byDate = new Map();
 let viewYear, viewMonth; // month 0-11
 let currentDate = null;
-let leftCollapsed = false;
 let digestRequest = 0;
 
 async function loadIndex() {
@@ -48,7 +47,7 @@ function fillCalendar(el) {
   });
 
   const first = new Date(viewYear, viewMonth, 1);
-  let startPad = (first.getDay() + 6) % 7;
+  const startPad = (first.getDay() + 6) % 7;
   const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
   const prevDays = new Date(viewYear, viewMonth, 0).getDate();
 
@@ -56,7 +55,7 @@ function fillCalendar(el) {
     const day = prevDays - startPad + i + 1;
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = 'cal-cell muted';
+    btn.className = 'cal-cell outside-month';
     btn.textContent = String(day);
     btn.disabled = true;
     el.appendChild(btn);
@@ -68,18 +67,22 @@ function fillCalendar(el) {
     btn.type = 'button';
     btn.className = 'cal-cell';
     btn.textContent = String(day);
-    if (byDate.has(dateStr)) {
+    const entry = byDate.get(dateStr);
+    if (entry) {
       btn.classList.add('has');
-      btn.title = byDate.get(dateStr).title || dateStr;
+      btn.title = entry.title || dateStr;
+      btn.setAttribute('aria-label', `${dateStr} ${entry.title || '科研日报'}`);
       btn.onclick = () => {
         closeMobilePanel();
-        showDigest(byDate.get(dateStr));
+        showDigest(entry);
       };
     } else {
-      btn.classList.add('muted');
       btn.disabled = true;
     }
-    if (dateStr === currentDate) btn.classList.add('active');
+    if (dateStr === currentDate) {
+      btn.classList.add('active');
+      btn.setAttribute('aria-current', 'date');
+    }
     el.appendChild(btn);
   }
 
@@ -88,7 +91,7 @@ function fillCalendar(el) {
   for (let i = 1; i <= rem; i++) {
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = 'cal-cell muted';
+    btn.className = 'cal-cell outside-month';
     btn.textContent = String(i);
     btn.disabled = true;
     el.appendChild(btn);
@@ -98,20 +101,31 @@ function fillCalendar(el) {
 function fillTimeline(list) {
   if (!list) return;
   list.innerHTML = '';
+  if (!digests.length) {
+    const empty = document.createElement('li');
+    empty.className = 'timeline-empty';
+    empty.textContent = '暂无归档记录';
+    list.appendChild(empty);
+    return;
+  }
   digests.forEach(d => {
     const li = document.createElement('li');
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.dataset.date = d.date;
-    const date = document.createElement('span');
+    const date = document.createElement('time');
     date.className = 'timeline-date';
+    date.dateTime = d.date;
     date.textContent = d.date;
     const subtitle = document.createElement('span');
     subtitle.className = 'timeline-subtitle';
     subtitle.textContent = d.subtitle || d.title || '';
     btn.append(date, subtitle);
     btn.title = d.title || d.subtitle || d.date;
-    if (d.date === currentDate) btn.classList.add('active');
+    if (d.date === currentDate) {
+      btn.classList.add('active');
+      btn.setAttribute('aria-current', 'date');
+    }
     btn.onclick = () => {
       closeMobilePanel();
       showDigest(d);
@@ -127,9 +141,10 @@ function syncChrome() {
   fillCalendar(document.getElementById('mobileCalendar'));
   fillTimeline(document.getElementById('timeline'));
   fillTimeline(document.getElementById('mobileTimeline'));
+  document.querySelectorAll('[data-archive-count]').forEach(el => { el.textContent = `${digests.length} 篇`; });
   updateNavButtons();
   const label = document.getElementById('mobileDateLabel');
-  if (label) label.textContent = currentDate || '—';
+  if (label) label.textContent = currentDate || '选择日期';
 }
 
 function currentIndex() {
@@ -166,8 +181,35 @@ function goNewer() {
 function closeMobilePanel() {
   const panel = document.getElementById('mobileDatePanel');
   const toggle = document.getElementById('mobileDateToggle');
-  if (panel) panel.hidden = true;
-  if (toggle) toggle.setAttribute('aria-expanded', 'false');
+  if (panel.hidden) return;
+  const restoreFocus = panel.contains(document.activeElement);
+  panel.hidden = true;
+  toggle.setAttribute('aria-expanded', 'false');
+  if (restoreFocus) toggle.focus({ preventScroll: true });
+}
+
+function initMobilePanel() {
+  const toggle = document.getElementById('mobileDateToggle');
+  const panel = document.getElementById('mobileDatePanel');
+  toggle.addEventListener('click', () => {
+    if (panel.hidden) {
+      panel.hidden = false;
+      toggle.setAttribute('aria-expanded', 'true');
+    } else closeMobilePanel();
+  });
+  document.addEventListener('click', event => {
+    if (!panel.hidden && !toggle.contains(event.target) && !panel.contains(event.target)) closeMobilePanel();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !panel.hidden) {
+      event.preventDefault();
+      closeMobilePanel();
+      toggle.focus({ preventScroll: true });
+    }
+  });
+  window.addEventListener('resize', () => {
+    if (!toggle.offsetWidth) closeMobilePanel();
+  });
 }
 
 function slugify(text, used) {
@@ -224,6 +266,7 @@ function articleAnchor(content, date, anchor) {
 function jumpToArticleAnchor(content, date, anchor, behavior = 'smooth') {
   const target = articleAnchor(content, date, anchor);
   if (!target) return false;
+  if (behavior === 'smooth' && matchMedia('(prefers-reduced-motion: reduce)').matches) behavior = 'instant';
   target.scrollIntoView({ behavior, block: 'start' });
   return true;
 }
@@ -258,16 +301,20 @@ function assignHeadingIds(content, date) {
   });
 }
 
+function uiIcon(name, className = '') {
+  return `<svg class="icon ${className}" aria-hidden="true"><use href="#icon-${name}" /></svg>`;
+}
+
 function buildArticleToc(content, date) {
   if (!content.querySelector('h2, h3')) return null;
   const wrap = document.createElement('div');
-  wrap.className = 'article-toc'; // collapsed by default (no is-open)
+  wrap.className = 'article-toc';
 
   const toggle = document.createElement('button');
   toggle.type = 'button';
   toggle.className = 'article-toc-toggle';
   toggle.setAttribute('aria-expanded', 'false');
-  toggle.innerHTML = `<span>目录</span><span class="chev" aria-hidden="true">›</span>`;
+  toggle.innerHTML = `${uiIcon('list')}<span>目录</span>${uiIcon('down', 'chevron')}`;
 
   const body = document.createElement('div');
   body.className = 'article-toc-body';
@@ -292,9 +339,8 @@ function buildArticleToc(content, date) {
   wrap.appendChild(body);
 
   toggle.addEventListener('click', () => {
-    const open = wrap.classList.toggle('is-open');
-    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    body.hidden = !open;
+    body.hidden = !body.hidden;
+    toggle.setAttribute('aria-expanded', String(!body.hidden));
   });
 
   refresh();
@@ -349,7 +395,7 @@ function buildSectionOrderPanel(groups, order, onChange) {
   const panel = document.createElement('details');
   panel.className = 'section-order';
   const summary = document.createElement('summary');
-  summary.textContent = '调整分区顺序';
+  summary.innerHTML = `${uiIcon('sort')}<span>调整分区顺序</span>${uiIcon('down', 'chevron')}`;
   const instructions = document.createElement('p');
   instructions.className = 'section-order-note';
   instructions.textContent = '拖动把手，或用上下按钮调整。顺序仅保存在当前浏览器。';
@@ -360,7 +406,7 @@ function buildSectionOrderPanel(groups, order, onChange) {
   status.setAttribute('role', 'status');
   const reset = document.createElement('button');
   reset.type = 'button';
-  reset.className = 'section-order-reset';
+  reset.className = 'chrome-button section-order-reset';
   reset.textContent = '恢复默认顺序';
   panel.append(summary, instructions, list, reset, status);
 
@@ -409,16 +455,17 @@ function buildSectionOrderPanel(groups, order, onChange) {
     handle.setAttribute('aria-hidden', 'true');
     const label = document.createElement('span');
     label.textContent = name;
-    const stepButton = (text, direction, delta) => {
+    const stepButton = (icon, direction, delta) => {
       const button = document.createElement('button');
       button.type = 'button';
-      button.textContent = text;
+      button.className = 'chrome-button icon-button';
+      button.innerHTML = uiIcon(icon);
       button.setAttribute('aria-label', `${name}${direction}`);
       button.addEventListener('click', () => move(id, order.indexOf(id) + delta));
       return button;
     };
-    const up = stepButton('↑', '上移', -1);
-    const down = stepButton('↓', '下移', 1);
+    const up = stepButton('up', '上移', -1);
+    const down = stepButton('down', '下移', 1);
     row.append(handle, label, up, down);
     rows.set(id, { row, name, up, down });
   }
@@ -474,7 +521,7 @@ function buildSectionOrderPanel(groups, order, onChange) {
 
 // Parse math before Marked handles Markdown escapes (including \\(, \\[ and
 // LaTeX commands such as \\,). KaTeX's DOM auto-render runs too late for those.
-marked.use({
+window.marked?.use({
   extensions: [
     {
       name: 'mathBlock',
@@ -499,12 +546,12 @@ marked.use({
   ],
 });
 
-function setLeftCollapsed(collapsed) {
-  leftCollapsed = collapsed;
-  const shell = document.getElementById('shell');
-  const expand = document.getElementById('expandLeft');
-  if (shell) shell.classList.toggle('left-collapsed', collapsed);
-  if (expand) expand.hidden = !collapsed;
+function showContentMessage(message) {
+  const note = document.createElement('p');
+  note.className = 'content-message';
+  note.setAttribute('role', 'status');
+  note.textContent = message;
+  document.getElementById('content').replaceChildren(note);
 }
 
 function syncUrlForDigest(date, anchor = null) {
@@ -520,27 +567,7 @@ function syncUrlForDigest(date, anchor = null) {
   if (location.hash !== hash) history.replaceState(null, '', `${path}${hash}`);
 }
 
-async function showDigest(entry) {
-  const request = ++digestRequest;
-  const requested = parseDigestHash(location.hash);
-  const requestedAnchor = !requested.date || requested.date === entry.date ? requested.anchor : null;
-  const content = document.getElementById('content');
-  content.innerHTML = '<p class="muted">加载中…</p>';
-  currentDate = entry.date;
-  const dt = parseYmd(entry.date);
-  viewYear = dt.getFullYear();
-  viewMonth = dt.getMonth();
-  syncChrome();
-  syncUrlForDigest(entry.date, requestedAnchor);
-
-  const res = await fetch(BASE + entry.path, { cache: 'no-store' });
-  if (request !== digestRequest) return;
-  if (!res.ok) {
-    content.firstElementChild.textContent = `找不到 ${entry.path}`;
-    return;
-  }
-  let md = await res.text();
-  if (request !== digestRequest) return;
+function renderDigest(content, entry, md) {
   md = md.replace(/\]\((?:\.\/)?(20\d{2}-\d{2}-\d{2}\/figs\/[^)]+)\)/g, `](${BASE}digests/$1)`);
   content.innerHTML = marked.parse(md);
   const groups = groupDigestSections(content);
@@ -553,23 +580,74 @@ async function showDigest(entry) {
       a.rel = 'noopener noreferrer';
     }
   });
+  content.querySelectorAll('table').forEach(table => {
+    const scroll = document.createElement('div');
+    scroll.className = 'table-scroll';
+    table.before(scroll);
+    scroll.appendChild(table);
+  });
 
   // Assign anchor IDs in source order so personal ordering never changes them.
   const order = groups ? loadSectionOrder() : null;
   if (groups) arrangeDigestSections(groups, order);
   const toc = buildArticleToc(content, entry.date);
   const chrome = document.createDocumentFragment();
-  const h1 = content.querySelector('h1');
-  if (h1 && entry.subtitle) {
+  let h1 = content.querySelector('h1');
+  if (!h1) {
+    h1 = document.createElement('h1');
+    h1.textContent = entry.title || '科研日报';
+    content.prepend(h1);
+  }
+  const meta = document.createElement('p');
+  meta.className = 'eyebrow digest-meta';
+  meta.textContent = '日报归档';
+  if (!h1.textContent.includes(entry.date)) {
+    const date = document.createElement('time');
+    date.dateTime = entry.date;
+    date.textContent = entry.date;
+    meta.append(' / ', date);
+  }
+  h1.before(meta);
+  if (entry.subtitle) {
     const subtitle = document.createElement('p');
     subtitle.className = 'digest-subtitle';
     subtitle.textContent = entry.subtitle;
     chrome.appendChild(subtitle);
   }
-  if (toc) chrome.appendChild(toc.element);
-  if (groups) chrome.appendChild(buildSectionOrderPanel(groups, order, () => toc.refresh()));
-  if (h1) h1.after(chrome);
-  else content.prepend(chrome);
+  if (toc) {
+    const controls = document.createElement('div');
+    controls.className = 'article-controls';
+    controls.appendChild(toc.element);
+    if (groups) controls.appendChild(buildSectionOrderPanel(groups, order, () => toc.refresh()));
+    chrome.appendChild(controls);
+  }
+  h1.after(chrome);
+}
+
+async function showDigest(entry) {
+  const request = ++digestRequest;
+  const requested = parseDigestHash(location.hash);
+  const requestedAnchor = !requested.date || requested.date === entry.date ? requested.anchor : null;
+  const content = document.getElementById('content');
+  showContentMessage('正在加载日报…');
+  currentDate = entry.date;
+  const dt = parseYmd(entry.date);
+  viewYear = dt.getFullYear();
+  viewMonth = dt.getMonth();
+  syncChrome();
+  syncUrlForDigest(entry.date, requestedAnchor);
+
+  try {
+    const res = await fetch(BASE + entry.path, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`找不到 ${entry.path}`);
+    const md = await res.text();
+    if (request !== digestRequest) return;
+    if (!window.marked) throw new Error('Markdown 渲染器未加载，请刷新后重试。');
+    renderDigest(content, entry, md);
+  } catch (error) {
+    if (request === digestRequest) showContentMessage(`无法加载这期日报。${error.message}`);
+    return;
+  }
 
   requestAnimationFrame(() => {
     if (request !== digestRequest) return;
@@ -587,6 +665,8 @@ function shiftMonth(delta) {
   fillCalendar(document.getElementById('calendar'));
   fillCalendar(document.getElementById('mobileCalendar'));
 }
+
+initMobilePanel();
 
 (async () => {
   try {
@@ -610,17 +690,6 @@ function shiftMonth(delta) {
     document.getElementById('mobilePrev').onclick = goOlder;
     document.getElementById('mobileNext').onclick = goNewer;
 
-    document.getElementById('collapseLeft').onclick = () => setLeftCollapsed(true);
-    document.getElementById('expandLeft').onclick = () => setLeftCollapsed(false);
-
-    const mobileToggle = document.getElementById('mobileDateToggle');
-    const mobilePanel = document.getElementById('mobileDatePanel');
-    mobileToggle.onclick = () => {
-      const open = mobilePanel.hidden;
-      mobilePanel.hidden = !open;
-      mobileToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    };
-
     window.addEventListener('hashchange', () => {
       const { date, anchor } = parseDigestHash(location.hash);
       if (!date || !byDate.has(date)) return;
@@ -637,9 +706,10 @@ function shiftMonth(delta) {
     if (initial) await showDigest(initial);
     else {
       syncChrome();
-      document.getElementById('content').innerHTML = '<p class="muted">还没有日报。</p>';
+      const empty = document.getElementById('emptyArchive');
+      document.getElementById('content').replaceChildren(empty.content.cloneNode(true));
     }
   } catch (e) {
-    document.getElementById('content').innerHTML = `<p class="muted">加载失败：${e.message}</p>`;
+    showContentMessage(`无法加载日报索引。${e.message}`);
   }
 })();
