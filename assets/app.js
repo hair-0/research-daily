@@ -266,6 +266,8 @@ function articleAnchor(content, date, anchor) {
 function jumpToArticleAnchor(content, date, anchor, behavior = 'smooth') {
   const target = articleAnchor(content, date, anchor);
   if (!target) return false;
+  const section = target.closest('.digest-section');
+  if (section) setDigestSectionExpanded(section, true);
   if (behavior === 'smooth' && matchMedia('(prefers-reduced-motion: reduce)').matches) behavior = 'instant';
   target.scrollIntoView({ behavior, block: 'start' });
   return true;
@@ -360,31 +362,83 @@ function loadSectionOrder() {
   return SECTION_IDS.slice();
 }
 
-function groupDigestSections(content) {
+function setDigestSectionExpanded(section, expanded) {
+  const toggle = section.querySelector('.digest-section-toggle');
+  if (!toggle) return;
+  const body = section.querySelector('.digest-section-body');
+  const title = section.querySelector('h2').textContent.trim();
+  if (!expanded && body.contains(document.activeElement)) toggle.focus({ preventScroll: true });
+  body.hidden = !expanded;
+  toggle.setAttribute('aria-expanded', String(expanded));
+  const label = `${expanded ? '折叠' : '展开'}「${title}」`;
+  toggle.setAttribute('aria-label', label);
+  toggle.title = label;
+}
+
+function sectionStart(heading) {
+  // An empty anchor immediately before a title belongs to that title, too.
+  let start = heading;
+  const emptyAnchor = 'a[id]:not([href]):empty';
+  for (let node = heading.previousSibling; node; node = node.previousSibling) {
+    if (node.nodeType === Node.TEXT_NODE && !node.textContent.trim()) continue;
+    if (node.nodeType !== Node.ELEMENT_NODE) break;
+    // Marked can place a standalone inline anchor inside an otherwise empty P.
+    const anchorParagraph = node.tagName === 'P' && !node.textContent.trim()
+      && node.children.length && Array.from(node.children).every(child => child.matches(emptyAnchor));
+    if (!node.matches(emptyAnchor) && !anchorParagraph) break;
+    start = node;
+  }
+  return start;
+}
+
+function wrapDigestSections(content) {
   const headings = Array.from(content.children).filter(node => node.tagName === 'H2');
+  const starts = headings.map(sectionStart);
+  const wrapped = new Map(headings.map((heading, i) => {
+    const section = document.createElement('section');
+    section.className = 'digest-section';
+    section.setAttribute('aria-labelledby', heading.id);
+    content.insertBefore(section, starts[i]);
+
+    while (section.nextSibling !== heading) {
+      const anchor = section.nextSibling;
+      if (anchor.nodeType === Node.ELEMENT_NODE) anchor.classList.add('digest-section-anchor');
+      section.appendChild(anchor);
+    }
+    const row = document.createElement('div');
+    row.className = 'digest-section-heading';
+    row.appendChild(heading);
+    section.appendChild(row);
+
+    const body = document.createElement('div');
+    body.className = 'digest-section-body';
+    body.id = `rd-section-body-${i + 1}`;
+    while (document.getElementById(body.id)) body.id += '-panel';
+    const end = starts[i + 1];
+    while (section.nextSibling && section.nextSibling !== end) body.appendChild(section.nextSibling);
+    section.appendChild(body);
+
+    if (body.children.length || body.textContent.trim()) {
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'chrome-button icon-button digest-section-toggle';
+      toggle.setAttribute('aria-controls', body.id);
+      toggle.innerHTML = uiIcon('triangle', 'section-triangle');
+      toggle.addEventListener('click', () => setDigestSectionExpanded(section, body.hidden));
+      row.appendChild(toggle);
+      setDigestSectionExpanded(section, true);
+    }
+    return [heading, section];
+  }));
+
+  // The five-section sorter remains gated to the current publishing format.
   const first = headings.findIndex(heading => SECTION_IDS.includes(heading.id));
   const group = headings.slice(first, first + SECTION_IDS.length);
   const footer = headings[first + SECTION_IDS.length];
   if (first < 0 || !isSectionOrder(group.map(heading => heading.id))
     || !footer || footer.textContent.trim() !== '覆盖说明'
     || headings.filter(heading => SECTION_IDS.includes(heading.id)).length !== SECTION_IDS.length) return null;
-
-  const sections = new Map(group.map((heading, i) => {
-    const section = document.createElement('section');
-    section.className = 'digest-section';
-    section.setAttribute('aria-labelledby', heading.id);
-    content.insertBefore(section, heading);
-    const end = group[i + 1] || footer;
-    let node = heading;
-    while (node !== end) {
-      const next = node.nextSibling;
-      section.appendChild(node);
-      node = next;
-    }
-    return [heading.id, section];
-  }));
-
-  return { sections, footer };
+  return { sections: new Map(group.map(h => [h.id, wrapped.get(h)])), footer: wrapped.get(footer) };
 }
 
 function arrangeDigestSections(groups, order) {
@@ -446,7 +500,7 @@ function buildSectionOrderPanel(groups, order, onChange) {
   }
 
   for (const [id, section] of groups.sections) {
-    const name = section.firstElementChild.textContent.trim();
+    const name = section.querySelector('h2').textContent.trim();
     const row = document.createElement('li');
     row.dataset.section = id;
     const handle = document.createElement('span');
@@ -567,12 +621,51 @@ function syncUrlForDigest(date, anchor = null) {
   if (location.hash !== hash) history.replaceState(null, '', `${path}${hash}`);
 }
 
+function formatDigestFigures(content) {
+  const onlyChild = (parent, child) => parent && parent.children.length === 1
+    && parent.firstElementChild === child && !parent.textContent.trim();
+
+  content.querySelectorAll('img[src]').forEach(img => {
+    let src = img.getAttribute('src');
+    // Reference-style Markdown and raw HTML images also use issue-relative paths.
+    const relative = src.match(/^(?:\.\/)?(20\d{2}-\d{2}-\d{2}\/figs\/.+)$/);
+    if (relative) {
+      src = `${BASE}digests/${relative[1]}`;
+      img.setAttribute('src', src);
+    }
+    if (!img.hasAttribute('loading')) img.setAttribute('loading', 'lazy');
+    if (!img.hasAttribute('decoding')) img.setAttribute('decoding', 'async');
+
+    let figure = img.closest('figure');
+    if (!figure) {
+      const parent = img.parentElement;
+      const media = parent?.tagName === 'A' && onlyChild(parent, img) ? parent : img;
+      const paragraph = media.parentElement;
+      if (paragraph?.tagName !== 'P' || !onlyChild(paragraph, media)) return;
+      figure = document.createElement('figure');
+      if (paragraph.id) figure.id = paragraph.id;
+      paragraph.replaceWith(figure);
+      figure.appendChild(media);
+    }
+    figure.classList.add('digest-figure');
+    if (/\.svg$/i.test(src.split(/[?#]/, 1)[0])) img.classList.add('digest-diagram');
+    const title = img.getAttribute('title')?.trim();
+    if (title && !figure.querySelector('figcaption')) {
+      const caption = document.createElement('figcaption');
+      caption.textContent = title;
+      figure.appendChild(caption);
+      img.removeAttribute('title');
+    }
+  });
+}
+
 function renderDigest(content, entry, md) {
   md = md.replace(/\]\((?:\.\/)?(20\d{2}-\d{2}-\d{2}\/figs\/[^)]+)\)/g, `](${BASE}digests/$1)`);
   content.innerHTML = marked.parse(md);
-  const groups = groupDigestSections(content);
   assignHeadingIds(content, entry.date);
+  const groups = wrapDigestSections(content);
   qualifyDigestLinks(content, entry.date);
+  formatDigestFigures(content);
 
   content.querySelectorAll('a').forEach(a => {
     if (a.hostname && a.hostname !== location.hostname) {
@@ -592,7 +685,7 @@ function renderDigest(content, entry, md) {
   if (groups) arrangeDigestSections(groups, order);
   const toc = buildArticleToc(content, entry.date);
   const chrome = document.createDocumentFragment();
-  let h1 = content.querySelector('h1');
+  let h1 = content.querySelector(':scope > h1');
   if (!h1) {
     h1 = document.createElement('h1');
     h1.textContent = entry.title || '科研日报';

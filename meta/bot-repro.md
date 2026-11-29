@@ -32,9 +32,9 @@
 0. **轻量守卫（所有任务先做）**：读最新 `failover.json`、`digests/index.json`、当日 digest；综合核验今日是否成功。成功则立即结束。
 1. primary 确认当前名册资格、窗口且今日缺稿，并按 v4 协议成功 CAS claim 后，读完整长期记忆、blog/academic commits 与 `seen-papers.json`。
 2. 按最新 `research-interests.md` 和 `digest-spec.md` 查论文、产品发布、机械工程与数学、开源和搞机的原始出处，按五区精选去重，不凑条数。
-3. 写带五个固定 `<h2>` ID 的 Markdown。论文保留 **`### 短名 · Venue/arXiv · 日期`**、日期限定锚点、概要与简评，必读优先使用论文公开原图。
+3. 写带五个固定 `<h2>` ID 的 Markdown。论文保留 **`### 短名 · Venue/arXiv · 日期`**、日期限定锚点、概要与简评，必读优先使用论文公开原图。需要用图解清楚呈现流程或对比时，按 `digest-spec.md` 配 SVG、替代文字和图注。
 4. 更新 `seen-papers.json`、`digests/index.json` 与 `failover.json`（`last_success`、`active_owner`、publish event）。
-5. 按 failover.md 复核当日租约、窗口和 claim_id，清空 claim；以最新已验证 main 为唯一父提交，将所有产物与成功状态用一个逻辑 commit 非强制 fast-forward 推送 main（Git author/committer 统一为维护者 `rubatotree <rubatotree@outlook.com>`，严禁设为 Bot 名或虚构 noreply 邮箱；commit 正文署 `编写：<代号>`）；按五区默认顺序私聊简报并附当期链接。
+5. 按 failover.md 复核当日租约、窗口和 claim_id，清空 claim；以最新已验证 main 为唯一父提交，将所有产物与成功状态用一个逻辑 commit 非强制 fast-forward 推送 main（Git author/committer 统一为维护者 `rubatotree <rubatotree@outlook.com>`，严禁设为 Bot 名或虚构 noreply 邮箱；commit 正文署 `编写：<代号>`）；按 `digest-spec.md` 的私聊模板发送简报、合适的论文配图和当期链接。
 6. standby 按名册的平台时间启动（当前 Cocoa / order 2 为 06:00），提前醒来等待至可认领区间；若仍缺稿，必须基于刚读取的版本 CAS claim；未成功 claim 不得做检索/写作。
 
 ## 发布可靠性
