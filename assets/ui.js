@@ -1,8 +1,6 @@
 (() => {
   const THEME_KEY = 'research-daily.theme.v1';
   const SIDEBAR_WIDTH_KEY = 'research-daily.sidebar-width.v1';
-  const ACCENT_KEY = 'research-daily.accent.v1';
-  const DEFAULT_ACCENT = '#166653';
 
   function readPreference(key) {
     try { return localStorage.getItem(key); } catch { return null; }
@@ -23,142 +21,24 @@
     function render() {
       const theme = (choice === 'light' || choice === 'dark') ? choice : (system.matches ? 'dark' : 'light');
       const dark = theme === 'dark';
+      const changed = document.documentElement.dataset.theme !== theme;
       document.documentElement.dataset.theme = theme;
       button.setAttribute('aria-pressed', String(dark));
       button.title = dark ? '切换到浅色模式' : '切换到深色模式';
+      if (changed) document.dispatchEvent(new CustomEvent('research-daily:mode-change', { detail: theme }));
     }
 
-    button.addEventListener('click', () => {
-      choice = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    function selectMode(mode) {
+      choice = mode;
       savePreference(THEME_KEY, choice);
       render();
+    }
+    button.addEventListener('click', () => selectMode(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
+    document.addEventListener('research-daily:mode-request', ({ detail }) => {
+      if (detail === 'light' || detail === 'dark') selectMode(detail);
     });
     if (system.addEventListener) system.addEventListener('change', render);
     else system.addListener(render);
-    render();
-  }
-
-  const validHex = value => /^#[\da-f]{6}$/i.test(value || '');
-  const toHex = rgb => `#${rgb.map(channel => channel.toString(16).padStart(2, '0')).join('')}`;
-  const mix = (from, to, amount) => from.map((channel, i) => Math.round(channel + (to[i] - channel) * amount));
-
-  function luminance(rgb) {
-    const [r, g, b] = rgb.map(channel => {
-      const value = channel / 255;
-      return value <= .04045 ? value / 12.92 : ((value + .055) / 1.055) ** 2.4;
-    });
-    return .2126 * r + .7152 * g + .0722 * b;
-  }
-
-  function legibleAccent(color, endpoint, backgrounds) {
-    const backdrop = backgrounds.map(luminance);
-    const legible = rgb => {
-      const value = luminance(rgb);
-      return backdrop.every(bg => (Math.max(bg, value) + .05) / (Math.min(bg, value) + .05) >= 4.75);
-    };
-    if (legible(color)) return color;
-    let low = 0;
-    let high = 1;
-    for (let i = 0; i < 12; i++) {
-      const mid = (low + high) / 2;
-      if (legible(mix(color, endpoint, mid))) high = mid;
-      else low = mid;
-    }
-    return mix(color, endpoint, high);
-  }
-
-  function applyAccent(hex) {
-    const seed = hex.slice(1).match(/../g).map(value => parseInt(value, 16));
-    const white = [255, 255, 255];
-    const black = [0, 0, 0];
-    const style = document.documentElement.style;
-    for (const dark of [false, true]) {
-      const surface = dark ? black : white;
-      const endpoint = dark ? white : black;
-      const hoverSurface = dark ? [25, 25, 25] : [231, 238, 242];
-      const soft = mix(seed, surface, dark ? .87 : .9);
-      const accent = legibleAccent(mix(seed, endpoint, dark ? .36 : 0), endpoint, [surface, soft, hoverSurface]);
-      const roles = {
-        accent,
-        hover: mix(accent, endpoint, .15),
-        soft,
-        border: mix(soft, accent, dark ? .45 : .25),
-      };
-      if (!dark) roles.wash = mix(seed, surface, .95);
-      for (const [role, rgb] of Object.entries(roles)) {
-        style.setProperty(`--palette-${dark ? 'dark' : 'light'}-${role}`, toHex(rgb));
-      }
-    }
-  }
-
-  function browserAccent() {
-    const probe = document.createElement('span');
-    probe.style.color = 'AccentColor';
-    if (!probe.style.color) return null;
-    probe.hidden = true;
-    document.body.appendChild(probe);
-    const color = getComputedStyle(probe).color;
-    probe.remove();
-    if (validHex(color)) return color.toLowerCase();
-    const rgb = color && color.match(/^rgba?\(([^)]+)\)$/i);
-    if (!rgb) return null;
-    const channels = rgb[1].trim().split(/[,\s/]+/, 3).map(value => {
-      const n = parseFloat(value) * (value.endsWith('%') ? 2.55 : 1);
-      return Math.round(Math.max(0, Math.min(255, n)));
-    });
-    return channels.length === 3 && channels.every(Number.isFinite) ? toHex(channels) : null;
-  }
-
-  function initPalette() {
-    const panel = document.getElementById('palettePicker');
-    const summary = panel.querySelector('summary');
-    const input = document.getElementById('accentColor');
-    const reset = document.getElementById('resetAccent');
-    const status = document.getElementById('paletteStatus');
-    const saved = readPreference(ACCENT_KEY);
-    let choice = validHex(saved) ? saved.toLowerCase() : null;
-    let applied = null;
-
-    function render() {
-      const system = choice ? null : browserAccent();
-      const seed = choice || system || DEFAULT_ACCENT;
-      if (input.value !== seed) input.value = seed;
-      const label = choice ? `自定义强调色 ${seed.toUpperCase()}` : (system ? '跟随浏览器强调色' : '使用默认青绿色');
-      if (status.textContent !== label) status.textContent = label;
-      reset.disabled = !choice;
-      if (seed !== applied) {
-        applyAccent(seed);
-        applied = seed;
-      }
-    }
-
-    function preview() {
-      if (!validHex(input.value)) return;
-      choice = input.value.toLowerCase();
-      render();
-    }
-    input.addEventListener('input', preview);
-    input.addEventListener('change', () => {
-      preview();
-      savePreference(ACCENT_KEY, choice);
-    });
-    reset.addEventListener('click', () => {
-      choice = null;
-      savePreference(ACCENT_KEY, null);
-      render();
-      input.focus({ preventScroll: true });
-    });
-    document.addEventListener('click', event => {
-      if (panel.open && !panel.contains(event.target)) panel.open = false;
-    });
-    document.addEventListener('keydown', event => {
-      if (panel.open && event.key === 'Escape') {
-        event.preventDefault();
-        panel.open = false;
-        summary.focus();
-      }
-    });
-    window.addEventListener('focus', () => { if (!choice) render(); });
     render();
   }
 
@@ -290,5 +170,4 @@
 
   initTheme();
   initSidebar();
-  initPalette();
 })();
