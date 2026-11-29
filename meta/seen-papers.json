@@ -3772,6 +3772,16 @@
       "content_day": "2026-11-28",
       "venue": "arXiv",
       "reappearances": []
+    },
+    "2611.34915": {
+      "title": "Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation",
+      "short": "Memory Is Not Ground Truth",
+      "first_seen": "2026-11-29",
+      "digest": "2026-11-29",
+      "content_day": "2026-11-28",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Weekend backfill. Dependence-aware downranking of unsupported semantic memories without asserting target absence; Figure 2 and matched high-level goal decisions on Spot."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",

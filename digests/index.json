@@ -5,9 +5,11 @@
     {
       "date": "2026-11-29",
       "content_day": "2026-11-28",
+      "content_start": "2026-11-28T00:00:00+08:00",
+      "content_end": "2026-11-28T23:59:59+08:00",
       "path": "digests/2026-11-29.md",
       "title": "科研日报 · 2026-11-29",
-      "subtitle": "干扰跟随与视觉推理"
+      "subtitle": "机器人记忆与视觉推理"
     }
   ],
   "owner": "rubatotree",

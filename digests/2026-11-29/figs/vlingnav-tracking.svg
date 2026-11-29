@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="title description">
+  <title id="title">VLingNav 模拟干扰跟随中的推理策略对比</title>
+  <desc id="description">固定每五步推理的跟随成功率为 68.5%，碰撞率为 9.18%。自适应推理的跟随成功率为 67.6%，碰撞率为 5.51%。数据来自 Wang 等论文表 6。两组刻度不同。</desc>
+  <rect x="1" y="1" width="478" height="298" rx="15" fill="#faf8f3" stroke="#d8d0c2" stroke-width="2"/>
+  <g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#242625">
+    <text x="21" y="36" font-size="25" font-weight="700">干扰跟随 · 推理策略对比</text>
+    <text x="22" y="61" font-size="17" fill="#545852">VLingNav 模拟实验 · 论文表 6</text>
+    <g fill="#fffefb" stroke="#ded6c9">
+      <rect x="18" y="76" width="444" height="99" rx="9"/>
+      <rect x="18" y="185" width="444" height="99" rx="9"/>
+    </g>
+    <g font-size="20" font-weight="700">
+      <text x="31" y="103">跟随成功率</text>
+      <text x="31" y="212">碰撞率</text>
+    </g>
+    <g text-anchor="end" font-size="16" fill="#545852">
+      <text x="449" y="102">0–100%</text>
+      <text x="449" y="211">0–10%</text>
+    </g>
+    <g font-size="17">
+      <text x="31" y="131">固定每 5 步</text>
+      <text x="31" y="158">自适应</text>
+      <text x="31" y="240">固定每 5 步</text>
+      <text x="31" y="267">自适应</text>
+    </g>
+    <g fill="#ebe9e1">
+      <rect x="156" y="117" width="200" height="15" rx="3"/>
+      <rect x="156" y="144" width="200" height="15" rx="3"/>
+      <rect x="156" y="226" width="200" height="15" rx="3"/>
+      <rect x="156" y="253" width="200" height="15" rx="3"/>
+    </g>
+    <g fill="#626a70">
+      <rect x="156" y="117" width="137" height="15" rx="3"/>
+      <rect x="156" y="226" width="183.6" height="15" rx="3"/>
+    </g>
+    <g fill="#21656a">
+      <rect x="156" y="144" width="135.2" height="15" rx="3"/>
+      <rect x="156" y="253" width="110.2" height="15" rx="3"/>
+    </g>
+    <g text-anchor="end" font-size="21" font-weight="700">
+      <text x="449" y="132">68.5%</text>
+      <text x="449" y="159">67.6%</text>
+      <text x="449" y="241">9.18%</text>
+      <text x="449" y="268">5.51%</text>
+    </g>
+  </g>
+</svg>
