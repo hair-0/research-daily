@@ -3782,9 +3782,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Weekend backfill. Dependence-aware downranking of unsupported semantic memories without asserting target absence; Figure 2 and matched high-level goal decisions on Spot."
+    },
+    "2611.26434": {
+      "title": "HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation",
+      "short": "HumanCOIN",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "November 29 official write-up; synchronized human manipulation signals, not directly observed intent."
+    },
+    "2611.29240": {
+      "title": "Tacinf: A Unified Tactile Infrastructure for Robot Manipulation",
+      "short": "Tacinf",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dated backfill; Table 1 separates simulation gripper configurations, not a tactile-only or hardware result."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "version": 1
 }
