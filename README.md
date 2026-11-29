@@ -47,10 +47,10 @@ python3 -m http.server 8080
 
 GitHub Pages 的发布来源为 `main` 分支根目录，站点路径为 `/research-daily/`。保留根目录的 `.nojekyll`，让 Pages 原样发布日报 Markdown、索引和配图。
 
-右上角可切换浅色和深色，首次访问跟随系统设置。默认浅色是方格纸，默认深色为纯黑。齿轮里的「配色与背景」另有深色方格纸、浏览器强调色、纯黑和 VS Code 风格预设。选预设会切换到对应模式，也可用色盘或六位 HEX 分别修改页面背景和强调色，浅色和深色各自记住选择。[VS Code 内置主题参考](https://code.visualstudio.com/docs/configure/themes)
+右上角可切换浅色和深色，首次访问跟随系统设置。默认浅色是方格纸，默认深色背景是 `#1B1B1B`。齿轮里的「配色与背景」另有深色方格纸、浏览器强调色、纯黑 `#000000` 和 VS Code 风格预设。选预设会切换到对应模式，也可用色盘或六位 HEX 分别修改页面背景和强调色，浅色和深色各自记住选择。 [VS Code 内置主题参考](https://code.visualstudio.com/docs/configure/themes)
 
-桌面端拖动日期侧栏右缘可调整宽度，聚焦后可按左右方向键，双击恢复默认宽度。主题、配色与侧栏宽度都只保存在当前浏览器，手机端使用顶部日期面板。
+「正文布局」可选限宽、满宽或论文双列。默认限宽 `52rem`。满宽保留单列，双列仅在论文区可用宽度足够时并排。桌面端拖动日期侧栏右缘可调整宽度，聚焦后可按左右方向键，双击恢复默认宽度。主题、配色、布局与侧栏宽度都只保存在当前浏览器，手机端使用顶部日期面板。
 
-版式以细方格为背景，刊头使用双线和书签，每个栏目独立成纸张块。正文使用 Palatino 和随站分发的 LXGW Bright GB 网页子集，字形缺失时使用系统字体。右下角显示当前日报的阅读进度，点击可回到顶部。[参考博客样式](https://github.com/physnya/blog/blob/main/docs/.vuepress/custom.css) · [字体来源](https://github.com/lxgw/LxgwBright) · [字体许可](assets/fonts/OFL-LXGW-Bright.txt)
+版式以细方格为背景，刊头使用双线和书签，每个栏目独立成纸张块，论文区内每篇各占一张卡片。正文使用 Palatino 和随站分发的 LXGW Bright GB 网页子集，字形缺失时使用系统字体。右下角蓝弧按阅读百分比顺时针填充，点击可回到顶部。 [参考博客样式](https://github.com/physnya/blog/blob/main/docs/.vuepress/custom.css) · [字体来源](https://github.com/lxgw/LxgwBright) · [字体许可](assets/fonts/OFL-LXGW-Bright.txt)
 
-各栏目标题右侧的三角可以折叠正文，目录或论文锚点会打开对应栏目。分区顺序也在「阅读设置」里调整，新版日报即时应用，历史稿保留原顺序。覆盖窗口按香港时间（UTC+8）显示到秒。网页版支持论文原图与带图注的 SVG。Bot 私聊简报按 [推送版式](meta/digest-spec.md#私聊推送版式) 排版，仍用五区默认顺序，推荐项目附核验过的官方入口。
+各栏目标题右侧的三角可以折叠正文，分层目录或论文锚点会打开对应栏目。分区顺序也在「阅读设置」里调整，新版日报即时应用，历史稿保留原顺序。覆盖窗口按香港时间（UTC+8）显示到秒。网页版支持论文原图、带图注的 SVG 和固定三项的 AI 简评。Bot 私聊简报仍用五区默认顺序，推荐项目附核验过的官方入口。 [写作规范](meta/digest-spec.md#ai-简评固定结构) · [推送版式](meta/digest-spec.md#私聊推送版式)

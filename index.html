@@ -88,6 +88,15 @@
                 <svg class="icon" aria-hidden="true"><use href="#icon-close" /></svg>
               </button>
             </div>
+            <section class="settings-group" aria-labelledby="readerLayoutTitle">
+              <h3 id="readerLayoutTitle">正文布局</h3>
+              <div class="reader-layout-options" id="readerLayoutOptions" role="radiogroup" aria-labelledby="readerLayoutTitle" aria-describedby="readerLayoutHint">
+                <label><input type="radio" name="readerLayout" value="bounded" checked /><span>限宽</span></label>
+                <label><input type="radio" name="readerLayout" value="full" /><span>满宽</span></label>
+                <label><input type="radio" name="readerLayout" value="grid" /><span>论文双列</span></label>
+              </div>
+              <p class="settings-note" id="readerLayoutHint">论文双列在宽屏并排，可用宽度不足时自动改为单列。</p>
+            </section>
             <section class="settings-group" aria-labelledby="paletteTitle">
               <h3 id="paletteTitle">配色与背景</h3>
               <div class="palette-preset">
@@ -202,7 +211,8 @@
   <button type="button" class="reading-progress" id="readingProgress" aria-label="阅读进度 0%，回到顶部" title="回到顶部" hidden>
     <svg class="reading-ring" viewBox="0 0 48 48" aria-hidden="true">
       <circle class="reading-track" cx="24" cy="24" r="21" />
-      <circle class="reading-arc" cx="24" cy="24" r="21" pathLength="100" />
+      <circle class="reading-arc" cx="24" cy="24" r="21" pathLength="100"
+        stroke-dasharray="100 100" stroke-dashoffset="100" transform="rotate(-90 24 24)" />
     </svg>
     <span id="readingPercent" aria-hidden="true">0%</span>
   </button>

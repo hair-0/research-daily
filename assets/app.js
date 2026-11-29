@@ -309,8 +309,9 @@ function uiIcon(name, className = '') {
 
 function buildArticleToc(content, date) {
   if (!content.querySelector('h2, h3')) return null;
-  const wrap = document.createElement('div');
+  const wrap = document.createElement('nav');
   wrap.className = 'article-toc';
+  wrap.setAttribute('aria-label', '日报目录');
 
   const toggle = document.createElement('button');
   toggle.type = 'button';
@@ -324,16 +325,32 @@ function buildArticleToc(content, date) {
   const ol = document.createElement('ol');
 
   function refresh() {
-    ol.textContent = '';
-    content.querySelectorAll('h2, h3').forEach(h => {
+    ol.replaceChildren();
+    let parentItem = null;
+    let sublist = null;
+    for (const h of content.querySelectorAll('h2, h3')) {
       const li = document.createElement('li');
       const a = document.createElement('a');
+      const isSection = h.tagName === 'H2';
       a.textContent = h.textContent;
-      a.className = h.tagName === 'H3' ? 'toc-h3' : 'toc-h2';
+      a.className = isSection ? 'toc-h2' : 'toc-h3';
       linkArticleAnchor(a, content, date, h.id);
       li.appendChild(a);
-      ol.appendChild(li);
-    });
+      if (isSection) {
+        parentItem = li;
+        sublist = null;
+        ol.appendChild(li);
+      } else if (parentItem) {
+        if (!sublist) {
+          sublist = document.createElement('ol');
+          sublist.className = 'toc-sublist';
+          parentItem.appendChild(sublist);
+        }
+        sublist.appendChild(li);
+      } else {
+        ol.appendChild(li);
+      }
+    }
   }
 
   body.appendChild(ol);
@@ -378,6 +395,45 @@ function sectionStart(heading) {
   return start;
 }
 
+function appendHeadingAnchors(previous, heading, destination) {
+  while (previous.nextSibling !== heading) {
+    const anchor = previous.nextSibling;
+    if (anchor.nodeType === Node.ELEMENT_NODE) anchor.classList.add('digest-section-anchor');
+    destination.appendChild(anchor);
+  }
+}
+
+function wrapPaperReview(card) {
+  const title = Array.from(card.children).find(node => node.tagName === 'H4' && node.textContent.trim() === 'AI 简评');
+  const points = title?.nextElementSibling;
+  if (points?.tagName !== 'UL') return;
+  const review = document.createElement('div');
+  review.className = 'paper-review';
+  title.before(review);
+  review.append(title, points);
+}
+
+function wrapPaperCards(body) {
+  const headings = Array.from(body.children).filter(node => node.tagName === 'H3');
+  if (!headings.length) return;
+  const starts = headings.map(sectionStart);
+  const list = document.createElement('div');
+  list.className = 'paper-list';
+  body.classList.add('paper-section-body');
+  body.insertBefore(list, starts[0]);
+
+  headings.forEach((heading, i) => {
+    const card = document.createElement('article');
+    card.className = 'paper-card';
+    card.setAttribute('aria-labelledby', heading.id);
+    appendHeadingAnchors(list, heading, card);
+    const end = starts[i + 1];
+    while (list.nextSibling && list.nextSibling !== end) card.appendChild(list.nextSibling);
+    wrapPaperReview(card);
+    list.appendChild(card);
+  });
+}
+
 function wrapDigestSections(content) {
   const headings = Array.from(content.children).filter(node => node.tagName === 'H2');
   const starts = headings.map(sectionStart);
@@ -387,11 +443,7 @@ function wrapDigestSections(content) {
     section.setAttribute('aria-labelledby', heading.id);
     content.insertBefore(section, starts[i]);
 
-    while (section.nextSibling !== heading) {
-      const anchor = section.nextSibling;
-      if (anchor.nodeType === Node.ELEMENT_NODE) anchor.classList.add('digest-section-anchor');
-      section.appendChild(anchor);
-    }
+    appendHeadingAnchors(section, heading, section);
     const row = document.createElement('div');
     row.className = 'digest-section-heading';
     row.appendChild(heading);
@@ -404,6 +456,7 @@ function wrapDigestSections(content) {
     const end = starts[i + 1];
     while (section.nextSibling && section.nextSibling !== end) body.appendChild(section.nextSibling);
     section.appendChild(body);
+    if (heading.id === 'rd-papers') wrapPaperCards(body);
 
     if (body.children.length || body.textContent.trim()) {
       const toggle = document.createElement('button');
@@ -472,6 +525,7 @@ function initReadingProgress() {
   const article = document.getElementById('content');
   const button = document.getElementById('readingProgress');
   const value = document.getElementById('readingPercent');
+  const arc = button.querySelector('.reading-arc');
   let frame = 0;
   let previous = -1;
 
@@ -485,7 +539,7 @@ function initReadingProgress() {
     if (percent === previous) return;
     previous = percent;
     value.textContent = `${percent}%`;
-    button.style.setProperty('--reading-pct', String(percent));
+    arc.setAttribute('stroke-dashoffset', String(100 - percent));
     button.setAttribute('aria-label', `阅读进度 ${percent}%，回到顶部`);
   }
 
@@ -495,6 +549,7 @@ function initReadingProgress() {
 
   window.addEventListener('scroll', schedule, { passive: true });
   window.addEventListener('resize', schedule);
+  document.addEventListener(readingSettings.layoutEvent, schedule);
   if (window.ResizeObserver) new ResizeObserver(schedule).observe(article);
   button.addEventListener('click', () => {
     if (currentDate) syncUrlForDigest(currentDate);

@@ -9,9 +9,12 @@ const readingSettings = (() => {
   const sectionIds = Object.freeze(Array.from(sections.keys()));
   const ORDER_KEY = 'research-daily.section-order.v1';
   const ORDER_EVENT = 'research-daily:section-order-change';
+  const LAYOUT_KEY = 'research-daily.reader-layout.v1';
+  const LAYOUT_EVENT = 'research-daily:reader-layout-change';
   const LEGACY_ACCENT_KEY = 'research-daily.accent.v1';
   const APPEARANCE_KEY = 'research-daily.appearance.v1';
   const DEFAULT_ACCENT = '#166653';
+  const DEFAULT_DARK_BACKGROUND = '#1b1b1b';
   // Paper tones from physnya/blog, with the previous palettes still available.
   const PAPER_LIGHT = {
     label: '方格纸', mode: 'light', background: '#f3efe4', surface: '#fffdf6', rail: '#f3efe4',
@@ -39,6 +42,25 @@ const readingSettings = (() => {
       if (value === null) localStorage.removeItem(key);
       else localStorage.setItem(key, value);
     } catch { /* Preferences still apply in the open tab. */ }
+  }
+
+  function initReaderLayout() {
+    const choices = Array.from(document.querySelectorAll('#readerLayoutOptions input'));
+    const saved = readPreference(LAYOUT_KEY);
+    const initial = choices.find(choice => choice.value === saved) || choices.find(choice => choice.defaultChecked);
+    if (!initial) return;
+
+    const apply = choice => { document.documentElement.dataset.readerLayout = choice.value; };
+    initial.checked = true;
+    apply(initial);
+    for (const choice of choices) {
+      choice.addEventListener('change', () => {
+        if (!choice.checked) return;
+        apply(choice);
+        savePreference(LAYOUT_KEY, choice.value);
+        document.dispatchEvent(new Event(LAYOUT_EVENT));
+      });
+    }
   }
 
   function isSectionOrder(order) {
@@ -212,7 +234,7 @@ const readingSettings = (() => {
     const surface = customBackground ? canvas
       : (preset?.surface ? legibleSurface(fromHex(preset.surface)) : (!preset && mode === 'light' ? WHITE : canvas));
     const rail = legibleSurface(customBackground ? mix(canvas, neutral, .08)
-      : (preset?.rail ? fromHex(preset.rail) : (mode === 'dark' ? BLACK : mix(seed, WHITE, .94))));
+      : (preset?.rail ? fromHex(preset.rail) : (mode === 'dark' ? canvas : mix(seed, WHITE, .94))));
     const soft = legibleSurface(preset?.soft && !customBackground ? fromHex(preset.soft) : mix(surface, endpoint, dark ? .075 : .045));
     const hover = legibleSurface(mix(surface, endpoint, dark ? .115 : .085));
     const accentSoft = legibleSurface(mix(surface, seed, .13));
@@ -239,6 +261,7 @@ const readingSettings = (() => {
       'accent-border': mix(accentSoft, accent, dark ? .43 : .28),
       'on-accent': neutral,
       focus: accent,
+      'reading-arc': fitTone(fromHex(dark ? '#75b7ff' : '#1464c7'), endpoint, [surface, soft], 3.5),
       'hero-tint': wash,
       'paper-ribbon': preset?.ribbon && accentSeed === preset.accent && !customBackground ? fromHex(preset.ribbon) : accent,
     };
@@ -343,7 +366,8 @@ const readingSettings = (() => {
       const preset = PRESETS.get(config.preset) || (config.preset === 'default' && currentMode === 'light' ? PAPER_LIGHT : null);
       const system = !config.accent && !preset?.accent ? browserAccent() : null;
       const seed = config.accent || preset?.accent || system || DEFAULT_ACCENT;
-      const backdrop = config.background || preset?.background || (currentMode === 'dark' ? '#000000' : toHex(mix(fromHex(seed), WHITE, .97)));
+      const backdrop = config.background || preset?.background
+        || (currentMode === 'dark' ? DEFAULT_DARK_BACKGROUND : toHex(mix(fromHex(seed), WHITE, .97)));
       const customized = Boolean(config.accent || config.background);
       select.value = config.preset;
       accent.show(seed);
@@ -407,7 +431,8 @@ const readingSettings = (() => {
   }
 
   initSettingsMenu();
+  initReaderLayout();
   initPalette();
   initOrderControls();
-  return { sectionIds, isSectionOrder, orderEvent: ORDER_EVENT, getSectionOrder: () => order.slice() };
+  return { sectionIds, isSectionOrder, orderEvent: ORDER_EVENT, layoutEvent: LAYOUT_EVENT, getSectionOrder: () => order.slice() };
 })();
