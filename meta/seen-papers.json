@@ -3802,9 +3802,39 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dated backfill; Table 1 separates simulation gripper configurations, not a tactile-only or hardware result."
+    },
+    "2611.37041": {
+      "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies",
+      "short": "RoboMite",
+      "first_seen": "2026-12-01",
+      "digest": "2026-12-01",
+      "content_day": "2026-11-30",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Nov 30 listing. Offline decision-point QA and full-sequence simulation results are distinct outcomes."
+    },
+    "2611.36563": {
+      "title": "The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation",
+      "short": "The Right Kind of Wrong",
+      "first_seen": "2026-12-01",
+      "digest": "2026-12-01",
+      "content_day": "2026-11-30",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Nov 30 listing. Figure 4 false progress; held out of fine-tuning but not configuration selection."
+    },
+    "2611.35073": {
+      "title": "FDL: Foot–Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
+      "short": "FDL",
+      "first_seen": "2026-12-01",
+      "digest": "2026-12-01",
+      "content_day": "2026-11-30",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Nov 30 listing. Pre-contact reference adjustment; single-participant fixed-order pilot."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "version": 1
 }

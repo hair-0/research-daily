@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-01",
+      "content_day": "2026-11-30",
+      "content_start": "2026-11-30T00:00:00+08:00",
+      "content_end": "2026-11-30T23:59:59+08:00",
+      "path": "digests/2026-12-01.md",
+      "title": "科研日报 · 2026-12-01",
+      "subtitle": "记得住，不等于做得完"
+    },
+    {
       "date": "2026-11-30",
       "content_day": "2026-11-29",
       "content_start": "2026-11-29T00:00:00+08:00",
