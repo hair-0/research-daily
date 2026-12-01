@@ -251,14 +251,17 @@ a:hover { color: var(--accent-hover); }
 .palette-fields input[aria-invalid="true"] { border-color: var(--muted); }
 .palette-actions { display: flex; flex-wrap: wrap; gap: .4rem; }
 
-/* Desktop split view. The divider shares the sidebar's sticky grid cell. */
+/* Desktop split view. Both rails leave a minimum width for the reading pane. */
 .shell {
   --rail-min: 240px;
   --rail-default: 304px;
   --rail-max: 480px;
+  --toc-rail-min: 160px;
+  --toc-rail-default: 216px;
+  --toc-rail-max: 416px;
   --stage-min: 472px;
-  --toc-rail-size: 0px;
-  --rail-size: clamp(var(--rail-min), var(--rail-w, var(--rail-default)), min(var(--rail-max), calc(100% - var(--stage-min) - var(--toc-rail-size))));
+  --toc-rail-reserve: 0px;
+  --rail-size: clamp(var(--rail-min), var(--rail-w, var(--rail-default)), min(var(--rail-max), calc(100% - var(--stage-min) - var(--toc-rail-reserve))));
   --rail-height: calc(100vh - var(--header-h));
   display: grid;
   grid-template-columns: var(--rail-size) minmax(0, 1fr);
@@ -286,14 +289,17 @@ a:hover { color: var(--accent-hover); }
   scrollbar-width: thin;
 }
 .rail-resize {
+  --divider-hit-width: 1.125rem;
   z-index: 2;
   justify-self: end;
-  width: 1.125rem;
+  width: var(--divider-hit-width);
   transform: translateX(100%);
   cursor: col-resize;
   touch-action: none;
   user-select: none;
 }
+.toc-resize,
+.article-toc[hidden] + .toc-resize { display: none; }
 .rail-resize::before {
   content: "";
   position: absolute;
@@ -322,10 +328,8 @@ a:hover { color: var(--accent-hover); }
   border-inline: 1px solid currentColor;
 }
 .rail-resize:focus-visible { outline: none; }
-.rail-resize:is(:hover, :focus-visible)::before,
-.shell.is-resizing .rail-resize::before { background: var(--focus); }
-.rail-resize:is(:hover, :focus-visible) .rail-grip,
-.shell.is-resizing .rail-grip { color: var(--accent); border-color: var(--focus); background: var(--accent-soft); }
+.rail-resize:is(:hover, :focus-visible, .is-dragging)::before { background: var(--focus); }
+.rail-resize:is(:hover, :focus-visible, .is-dragging) .rail-grip { color: var(--accent); border-color: var(--focus); background: var(--accent-soft); }
 .shell.is-resizing { user-select: none; }
 
 .eyebrow {
@@ -468,7 +472,7 @@ a:hover { color: var(--accent-hover); }
   min-inline-size: 0;
   padding: var(--page-pad-top) var(--page-pad-inline) var(--page-pad-bottom);
 }
-.article-toc:not([hidden]) + .stage {
+.article-toc:not([hidden]) ~ .stage {
   --toc-clearance: calc(var(--toc-toggle-height) + .65rem);
   padding-block-start: 0;
 }
@@ -789,10 +793,10 @@ a:hover { color: var(--accent-hover); }
 }
 
 @media (min-width: 1024px) {
-  .shell { --toc-rail-size: 216px; }
+  .shell { --toc-rail-reserve: var(--toc-rail-min); }
   .reader-pane { display: flex; align-items: flex-start; }
   .stage { flex: 1; }
-  .article-toc:not([hidden]) + .stage {
+  .article-toc:not([hidden]) ~ .stage {
     --toc-clearance: 0rem;
     padding-block-start: var(--page-pad-top);
   }
@@ -800,7 +804,7 @@ a:hover { color: var(--accent-hover); }
     inset-block-start: var(--header-h);
     z-index: 1;
     display: flex;
-    flex: 0 0 var(--toc-rail-size);
+    flex: 0 0 clamp(var(--toc-rail-min), var(--toc-rail-w, var(--toc-rail-default)), min(var(--toc-rail-max), calc(100% - var(--stage-min))));
     flex-direction: column;
     inline-size: auto;
     max-inline-size: none;
@@ -812,6 +816,13 @@ a:hover { color: var(--accent-hover); }
     border-radius: 0;
     background: var(--rail-bg);
     box-shadow: none;
+  }
+  .toc-resize {
+    display: block;
+    flex: none;
+    /* Put the hit area over the stage edge without taking space from it. */
+    margin-inline-end: calc(-1 * var(--divider-hit-width));
+    transform: none;
   }
   .article-toc-label {
     display: flex;
@@ -965,7 +976,7 @@ a:hover { color: var(--accent-hover); }
 }
 
 @media (pointer: coarse) {
-  .rail-resize { width: 1.5rem; }
+  .rail-resize { --divider-hit-width: 1.5rem; }
   .section-order-handle,
   .section-order-list .icon-button { width: 2.75rem; min-height: 2.75rem; }
   .reader-layout-options span { min-height: 2.75rem; }

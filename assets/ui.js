@@ -1,6 +1,7 @@
 (() => {
   const THEME_KEY = 'research-daily.theme.v1';
   const SIDEBAR_WIDTH_KEY = 'research-daily.sidebar-width.v1';
+  const TOC_WIDTH_KEY = 'research-daily.toc-width.v1';
 
   function readPreference(key) {
     try { return localStorage.getItem(key); } catch { return null; }
@@ -42,133 +43,156 @@
     render();
   }
 
-  function initSidebar() {
+  function initSidebars() {
     const shell = document.getElementById('shell');
-    const rail = document.getElementById('leftRail');
-    const divider = document.getElementById('railResize');
+    const archive = document.getElementById('leftRail');
+    const archiveDivider = document.getElementById('railResize');
+    const outline = document.getElementById('articleToc');
+    const outlineDivider = document.getElementById('tocResize');
     const toggle = document.getElementById('sidebarToggle');
     const styles = getComputedStyle(shell);
-    const min = parseFloat(styles.getPropertyValue('--rail-min'));
-    const max = parseFloat(styles.getPropertyValue('--rail-max'));
-    const stageMin = parseFloat(styles.getPropertyValue('--stage-min'));
-    const widthProperty = '--rail-w';
+    const cssPixels = name => parseFloat(styles.getPropertyValue(name));
+    const stageMin = cssPixels('--stage-min');
+    const controls = [
+      {
+        panel: archive, divider: archiveDivider, token: '--rail', key: SIDEBAR_WIDTH_KEY,
+        available: () => shell.clientWidth - (outlineDivider?.offsetWidth ? outline.offsetWidth : 0),
+      },
+      {
+        panel: outline, divider: outlineDivider, token: '--toc-rail', key: TOC_WIDTH_KEY,
+        available: () => outline.parentElement.clientWidth,
+      },
+    ].filter(control => control.panel && control.divider);
     let drag = null;
 
-    function maxWidth() {
-      const tocWidth = parseFloat(getComputedStyle(shell).getPropertyValue('--toc-rail-size')) || 0;
-      return Math.max(min, Math.min(max, shell.clientWidth - stageMin - tocWidth));
+    function maxWidth(control) {
+      return Math.max(control.min, Math.min(control.max, control.available() - stageMin));
     }
 
-    function syncDivider(width = rail.offsetWidth, limit = maxWidth()) {
-      if (!width || divider.hidden) return;
-      divider.setAttribute('aria-valuemin', String(min));
-      divider.setAttribute('aria-valuemax', String(limit));
-      divider.setAttribute('aria-valuenow', String(width));
-      divider.setAttribute('aria-valuetext', `${width} 像素`);
+    function syncDividers() {
+      for (const control of controls) {
+        const { panel, divider, min } = control;
+        const width = panel.offsetWidth;
+        if (!width || !divider.offsetWidth) continue;
+        divider.setAttribute('aria-valuemin', String(min));
+        divider.setAttribute('aria-valuemax', String(maxWidth(control)));
+        divider.setAttribute('aria-valuenow', String(width));
+        divider.setAttribute('aria-valuetext', `${width} 像素`);
+      }
     }
 
-    function setWidth(width, limit = maxWidth()) {
-      const fitted = Math.round(Math.min(limit, Math.max(min, width)));
-      shell.style.setProperty(widthProperty, `${fitted}px`);
-      syncDivider(fitted, limit);
+    function setWidth(control, width, limit) {
+      const fitted = Math.round(Math.min(limit, Math.max(control.min, width)));
+      shell.style.setProperty(control.property, `${fitted}px`);
+      syncDividers();
       return fitted;
-    }
-
-    const saved = Number(readPreference(SIDEBAR_WIDTH_KEY));
-    // Keep the preferred width even if this viewport has to display a narrower rail.
-    if (Number.isInteger(saved) && saved >= min && saved <= max) shell.style.setProperty(widthProperty, `${saved}px`);
-    divider.hidden = false;
-    syncDivider();
-
-    toggle.addEventListener('click', () => {
-      const collapsed = !rail.hidden;
-      finishDrag(false);
-      shell.classList.toggle('left-collapsed', collapsed);
-      rail.hidden = collapsed;
-      divider.hidden = collapsed;
-      toggle.setAttribute('aria-expanded', String(!collapsed));
-      toggle.title = collapsed ? '展开日期侧栏' : '收起日期侧栏';
-      toggle.setAttribute('aria-label', toggle.title);
-      syncDivider();
-    });
-
-    divider.addEventListener('pointerdown', event => {
-      if (!event.isPrimary || event.button !== 0 || drag || !divider.setPointerCapture) return;
-      const width = rail.offsetWidth;
-      divider.setPointerCapture(event.pointerId);
-      divider.focus({ preventScroll: true });
-      drag = {
-        id: event.pointerId,
-        startX: event.clientX,
-        startWidth: width,
-        width,
-        limit: maxWidth(),
-        original: shell.style.getPropertyValue(widthProperty),
-      };
-      shell.classList.add('is-resizing');
-      event.preventDefault();
-    });
-
-    function moveDrag(event) {
-      if (!drag || event.pointerId !== drag.id) return;
-      drag.width = setWidth(drag.startWidth + event.clientX - drag.startX, drag.limit);
     }
 
     function finishDrag(commit) {
       if (!drag) return;
       const active = drag;
       drag = null;
+      const { divider, property, key } = active.control;
       if (commit && active.width !== active.startWidth) {
-        savePreference(SIDEBAR_WIDTH_KEY, active.width);
+        savePreference(key, active.width);
       } else if (active.original) {
-        shell.style.setProperty(widthProperty, active.original);
+        shell.style.setProperty(property, active.original);
       } else {
-        shell.style.removeProperty(widthProperty);
+        shell.style.removeProperty(property);
       }
       shell.classList.remove('is-resizing');
+      divider.classList.remove('is-dragging');
       if (divider.hasPointerCapture(active.id)) divider.releasePointerCapture(active.id);
-      syncDivider();
+      syncDividers();
     }
 
-    divider.addEventListener('pointermove', moveDrag);
-    divider.addEventListener('pointerup', event => {
-      if (!drag || event.pointerId !== drag.id) return;
-      moveDrag(event);
-      finishDrag(true);
-    });
-    for (const type of ['pointercancel', 'lostpointercapture']) {
-      divider.addEventListener(type, event => {
-        if (drag && event.pointerId === drag.id) finishDrag(false);
+    for (const control of controls) {
+      const { panel, divider, token, key } = control;
+      const property = control.property = token + '-w';
+      const min = control.min = cssPixels(token + '-min');
+      const max = control.max = cssPixels(token + '-max');
+      const saved = Number(readPreference(key));
+      // Keep the preferred widths when the viewport temporarily cannot fit them.
+      if (Number.isInteger(saved) && saved >= min && saved <= max) shell.style.setProperty(property, `${saved}px`);
+      divider.hidden = false;
+
+      const ownsDrag = event => drag?.control === control && drag.id === event.pointerId;
+      const moveDrag = event => {
+        if (ownsDrag(event)) {
+          drag.width = setWidth(control, drag.startWidth + event.clientX - drag.startX, drag.limit);
+        }
+      };
+
+      divider.addEventListener('pointerdown', event => {
+        if (!event.isPrimary || event.button !== 0 || drag || !divider.setPointerCapture) return;
+        const width = panel.offsetWidth;
+        divider.setPointerCapture(event.pointerId);
+        divider.focus({ preventScroll: true });
+        drag = {
+          control, id: event.pointerId, startX: event.clientX, startWidth: width, width,
+          limit: maxWidth(control), original: shell.style.getPropertyValue(property),
+        };
+        shell.classList.add('is-resizing');
+        divider.classList.add('is-dragging');
+        event.preventDefault();
+      });
+      divider.addEventListener('pointermove', moveDrag);
+      divider.addEventListener('pointerup', event => {
+        if (!ownsDrag(event)) return;
+        moveDrag(event);
+        finishDrag(true);
+      });
+      for (const type of ['pointercancel', 'lostpointercapture']) {
+        divider.addEventListener(type, event => { if (ownsDrag(event)) finishDrag(false); });
+      }
+      divider.addEventListener('focus', syncDividers);
+      divider.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && drag?.control === control) {
+          event.preventDefault();
+          finishDrag(false);
+          return;
+        }
+        if (drag) return;
+        const width = panel.offsetWidth;
+        const limit = maxWidth(control);
+        const sizes = { ArrowLeft: width - 16, ArrowRight: width + 16, Home: min, End: limit };
+        if (typeof sizes[event.key] !== 'number') return;
+        event.preventDefault();
+        const next = Math.min(limit, Math.max(min, sizes[event.key]));
+        if (next !== width) savePreference(key, setWidth(control, next, limit));
+      });
+      divider.addEventListener('dblclick', () => {
+        shell.style.removeProperty(property);
+        savePreference(key, null);
+        syncDividers();
       });
     }
 
-    divider.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && drag) {
-        event.preventDefault();
-        finishDrag(false);
-        return;
-      }
-      if (drag) return;
-      const width = rail.offsetWidth;
-      const limit = maxWidth();
-      const sizes = { ArrowLeft: width - 16, ArrowRight: width + 16, Home: min, End: limit };
-      if (typeof sizes[event.key] !== 'number') return;
-      event.preventDefault();
-      const next = Math.min(limit, Math.max(min, sizes[event.key]));
-      if (next !== width) savePreference(SIDEBAR_WIDTH_KEY, setWidth(next, limit));
-    });
-
-    divider.addEventListener('dblclick', () => {
-      shell.style.removeProperty(widthProperty);
-      savePreference(SIDEBAR_WIDTH_KEY, null);
-      syncDivider();
+    toggle.addEventListener('click', () => {
+      const collapsed = !archive.hidden;
+      finishDrag(false);
+      shell.classList.toggle('left-collapsed', collapsed);
+      archive.hidden = collapsed;
+      archiveDivider.hidden = collapsed;
+      toggle.setAttribute('aria-expanded', String(!collapsed));
+      toggle.title = collapsed ? '展开日期侧栏' : '收起日期侧栏';
+      toggle.setAttribute('aria-label', toggle.title);
+      syncDividers();
     });
     window.addEventListener('resize', () => {
       if (drag) finishDrag(false);
-      else syncDivider();
+      else syncDividers();
     });
+    if (window.ResizeObserver) {
+      const observer = new ResizeObserver(() => {
+        if (drag && !drag.control.divider.offsetWidth) finishDrag(false);
+        else syncDividers();
+      });
+      controls.forEach(({ panel }) => observer.observe(panel));
+    }
+    syncDividers();
   }
 
   initTheme();
-  initSidebar();
+  initSidebars();
 })();
