@@ -9,6 +9,7 @@ const BASE = (() => {
 
 const DOW = ['一', '二', '三', '四', '五', '六', '日'];
 const SECTION_IDS = readingSettings.sectionIds;
+const articleToc = document.getElementById('articleToc');
 
 let digests = [];
 let byDate = new Map();
@@ -268,12 +269,14 @@ function jumpToArticleAnchor(content, date, anchor, behavior = 'smooth') {
   if (!target) return false;
   const section = target.closest('.digest-section');
   if (section) setDigestSectionExpanded(section, true);
+  activeLayout?.toc?.noteJump(target);
   if (behavior === 'smooth' && matchMedia('(prefers-reduced-motion: reduce)').matches) behavior = 'instant';
   target.scrollIntoView({ behavior, block: 'start' });
+  readingProgress.schedule();
   return true;
 }
 
-function linkArticleAnchor(link, content, date, anchor) {
+function linkArticleAnchor(link, content, date, anchor, onJump) {
   link.setAttribute('href', digestHash(date, anchor));
   link.addEventListener('click', (event) => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -281,6 +284,7 @@ function linkArticleAnchor(link, content, date, anchor) {
     if (!jumpToArticleAnchor(content, date, anchor)) return;
     event.preventDefault();
     updateArticleHash(date, anchor);
+    onJump?.();
   });
 }
 
@@ -309,22 +313,34 @@ function uiIcon(name, className = '') {
 
 function buildArticleToc(content, date) {
   if (!content.querySelector('h2, h3')) return null;
-  const wrap = document.createElement('nav');
-  wrap.className = 'article-toc';
-  wrap.setAttribute('aria-label', '日报目录');
+
+  const label = document.createElement('div');
+  label.className = 'article-toc-label';
+  label.innerHTML = uiIcon('list') + '<span>本期目录</span>';
 
   const toggle = document.createElement('button');
   toggle.type = 'button';
   toggle.className = 'article-toc-toggle';
   toggle.setAttribute('aria-expanded', 'false');
-  toggle.innerHTML = `${uiIcon('list')}<span>目录</span>${uiIcon('down', 'chevron')}`;
+  toggle.setAttribute('aria-controls', 'articleTocBody');
+  toggle.innerHTML = uiIcon('list') + '<span>目录</span>';
+  const currentLabel = document.createElement('span');
+  currentLabel.className = 'article-toc-current';
+  toggle.appendChild(currentLabel);
+  toggle.insertAdjacentHTML('beforeend', uiIcon('down', 'chevron'));
 
   const body = document.createElement('div');
+  body.id = 'articleTocBody';
   body.className = 'article-toc-body';
-  body.hidden = true;
   const ol = document.createElement('ol');
+  let entries = [];
+  let current = null;
+  let preferredHeading = null;
+  let wasAtEnd = false;
 
   function refresh() {
+    setCurrent(null);
+    entries = [];
     ol.replaceChildren();
     let parentItem = null;
     let sublist = null;
@@ -334,7 +350,8 @@ function buildArticleToc(content, date) {
       const isSection = h.tagName === 'H2';
       a.textContent = h.textContent;
       a.className = isSection ? 'toc-h2' : 'toc-h3';
-      linkArticleAnchor(a, content, date, h.id);
+      linkArticleAnchor(a, content, date, h.id, closeMenu);
+      entries.push({ heading: h, link: a });
       li.appendChild(a);
       if (isSection) {
         parentItem = li;
@@ -353,17 +370,87 @@ function buildArticleToc(content, date) {
     }
   }
 
-  body.appendChild(ol);
-  wrap.appendChild(toggle);
-  wrap.appendChild(body);
+  function revealCurrent() {
+    if (!current || !body.clientHeight) return;
+    const rect = current.link.getBoundingClientRect();
+    const top = body.getBoundingClientRect().top + body.clientTop;
+    const bottom = top + body.clientHeight;
+    // Scroll the directory itself without moving the reading position.
+    if (rect.top < top + 4) body.scrollTop += rect.top - top - 4;
+    else if (rect.bottom > bottom - 4) body.scrollTop += rect.bottom - bottom + 4;
+  }
 
+  function setCurrent(entry) {
+    if (entry === current) return;
+    current?.link.removeAttribute('aria-current');
+    current = entry;
+    currentLabel.textContent = current ? current.link.textContent : '';
+    current?.link.setAttribute('aria-current', 'location');
+    revealCurrent();
+  }
+
+  function update() {
+    if (!entries.length) return;
+    const line = (parseFloat(getComputedStyle(entries[0].heading).scrollMarginTop) || 0) + 14;
+    const atEnd = window.scrollY > 0
+      && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+    if (wasAtEnd && !atEnd) preferredHeading = null;
+    wasAtEnd = atEnd;
+
+    let first = null, last = null, passed = null, endTarget = null;
+    let passedTop = -Infinity;
+    for (const entry of entries) {
+      const { top, height } = entry.heading.getBoundingClientRect();
+      if (!height) continue; // A heading in a folded section is not being read.
+      if (!first) first = entry;
+      last = entry;
+      const preferred = entry.heading === preferredHeading;
+      if (atEnd && preferred && top >= line - 14 && top < window.innerHeight) endTarget = entry;
+      if (top > line || top < passedTop - 1) continue;
+      // Two paper cards can share a row. Keep their order unless the reader jumped to one.
+      if (passed && top <= passedTop + 1 && !preferred) continue;
+      passed = entry;
+      passedTop = top;
+    }
+    setCurrent(atEnd ? (endTarget || last) : (passed || first));
+  }
+
+  function noteJump(target) {
+    const parent = target.parentElement;
+    const anchor = parent?.tagName === 'P' && !parent.textContent.trim() ? parent : target;
+    const after = anchor.nextElementSibling;
+    if (target.matches('h2, h3')) preferredHeading = target;
+    else if (after?.matches('h2, h3')) preferredHeading = after;
+    else preferredHeading = (target.closest('.paper-card')?.querySelector('h3')
+      || target.closest('.digest-section')?.querySelector('h2'));
+    wasAtEnd = false;
+  }
+
+  function closeMenu() {
+    if (toggle.getAttribute('aria-expanded') !== 'true') return;
+    if (toggle.offsetWidth && body.contains(document.activeElement)) toggle.focus({ preventScroll: true });
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+
+  body.appendChild(ol);
   toggle.addEventListener('click', () => {
-    body.hidden = !body.hidden;
-    toggle.setAttribute('aria-expanded', String(!body.hidden));
+    if (toggle.getAttribute('aria-expanded') === 'true') closeMenu();
+    else {
+      toggle.setAttribute('aria-expanded', 'true');
+      revealCurrent();
+    }
+  });
+  body.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeMenu();
+  });
+  toggle.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeMenu();
   });
 
   refresh();
-  return { element: wrap, refresh };
+  articleToc.replaceChildren(label, toggle, body);
+  articleToc.hidden = false;
+  return { refresh, update, noteJump, closeMenu };
 }
 
 function setDigestSectionExpanded(section, expanded) {
@@ -377,6 +464,7 @@ function setDigestSectionExpanded(section, expanded) {
   const label = `${expanded ? '折叠' : '展开'}「${title}」`;
   toggle.setAttribute('aria-label', label);
   toggle.title = label;
+  readingProgress.schedule();
 }
 
 function sectionStart(heading) {
@@ -513,7 +601,10 @@ window.marked?.use({
 });
 
 function showContentMessage(message) {
-  setReadingProgressVisible(false);
+  activeLayout = null;
+  readingProgress.setVisible(false);
+  articleToc.hidden = true;
+  articleToc.replaceChildren();
   const note = document.createElement('p');
   note.className = 'content-message';
   note.setAttribute('role', 'status');
@@ -532,6 +623,7 @@ function initReadingProgress() {
   function update() {
     frame = 0;
     if (button.hidden) return;
+    activeLayout?.toc?.update();
     const scroll = window.scrollY;
     // The last part of the article is readable before the bottom page padding.
     const end = scroll + article.getBoundingClientRect().bottom - window.innerHeight;
@@ -556,9 +648,12 @@ function initReadingProgress() {
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
     window.scrollTo({ top: 0, behavior: reducedMotion ? 'instant' : 'smooth' });
   });
-  return visible => {
-    button.hidden = !visible;
-    if (visible) schedule();
+  return {
+    schedule,
+    setVisible(visible) {
+      button.hidden = !visible;
+      if (visible) schedule();
+    },
   };
 }
 
@@ -721,8 +816,6 @@ function renderDigest(content, entry, md) {
 
   // Assign anchor IDs in source order so personal ordering never changes them.
   if (groups) arrangeDigestSections(groups, readingSettings.getSectionOrder());
-  const toc = buildArticleToc(content, entry.date);
-  activeLayout = groups ? { groups, toc } : null;
   let h1 = content.querySelector(':scope > h1');
   if (!h1) {
     h1 = document.createElement('h1');
@@ -749,17 +842,11 @@ function renderDigest(content, entry, md) {
     cover.appendChild(subtitle);
   }
   if (coverage) cover.appendChild(coverage);
-  if (toc) {
-    const controls = document.createElement('div');
-    controls.className = 'article-controls';
-    controls.appendChild(toc.element);
-    cover.after(controls);
-  }
+  activeLayout = { groups, toc: buildArticleToc(content, entry.date) };
 }
 
 async function showDigest(entry) {
   const request = ++digestRequest;
-  activeLayout = null;
   const requested = parseDigestHash(location.hash);
   const requestedAnchor = !requested.date || requested.date === entry.date ? requested.anchor : null;
   const content = document.getElementById('content');
@@ -788,7 +875,7 @@ async function showDigest(entry) {
     if (!requestedAnchor || !jumpToArticleAnchor(content, entry.date, requestedAnchor, 'instant')) {
       window.scrollTo({ top: 0, behavior: 'instant' });
     }
-    setReadingProgressVisible(true);
+    readingProgress.setVisible(true);
   });
 }
 
@@ -801,12 +888,16 @@ function shiftMonth(delta) {
   fillCalendar(document.getElementById('mobileCalendar'));
 }
 
-const setReadingProgressVisible = initReadingProgress();
+const readingProgress = initReadingProgress();
 initMobilePanel();
+document.addEventListener('click', event => {
+  if (!articleToc.contains(event.target)) activeLayout?.toc?.closeMenu();
+});
 document.addEventListener(readingSettings.orderEvent, ({ detail: order }) => {
-  if (!activeLayout || !readingSettings.isSectionOrder(order)) return;
+  if (!activeLayout?.groups || !readingSettings.isSectionOrder(order)) return;
   arrangeDigestSections(activeLayout.groups, order);
   activeLayout.toc.refresh();
+  readingProgress.schedule();
 });
 
 (async () => {

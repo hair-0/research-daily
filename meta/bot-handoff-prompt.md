@@ -44,7 +44,7 @@
 
 【版式顺序】
 1) 标题、置顶的「今日速览」。论文名用当期的日期限定锚点，例如 `[LightBridge](#2026-09-07--lightbridge)`。
-2) 按 digest-spec.md「版式顺序」写五个顶层 HTML h2，标题和 ID 原样保留，每个标题后空一行。默认依次为 CS 论文速递（rd-papers）、AI 产品动态（rd-ai-tools）、机械工程与数学（rd-me-math）、开源项目（rd-open-source）、搞机发烧友动态（rd-tinkering）。区内用三级或以下标题，不插入额外二级栏目。五区都保留，无可核实高信号更新就简述，不凑数。
+2) 按 digest-spec.md「版式顺序」写五个顶层 HTML h2，标题和 ID 原样保留，每个标题后空一行。默认依次为 CS 论文速递（rd-papers）、AI 产品动态（rd-ai-tools）、机械工程与数学（rd-me-math）、开源项目（rd-open-source）、搞机发烧友动态（rd-tinkering）。区内用三级或以下标题，不插入额外二级栏目。每期正文和私聊简报的五个栏目各至少一条有实质内容和原始出处的条目。
 3) 五区后紧接「## 覆盖说明」，末行写 **编写：** <你的代号>。故障转移接管稿在署名之后写故障说明，正常稿不写。
 禁止：「读者：…」、策展水印、过程备注。
 
@@ -72,18 +72,22 @@
 【五区选题与出处】
 读最新版 research-interests.md 和 digest-spec.md，按五区选题，不沿用旧的 3DGS 优先级或独立圈内新闻栏。
 - CS：具身智能、机器人和 LLM 强相关的新论文、代表作与研究行业动态。跟 CVPR、ACML、ICML、ACL、ICLR、ICRA 等，CCF A/B 可参考。回查论文和正式发表入口。
-- AI 产品：Codex、Claude、Antigravity 等面向个人的工具新功能和可用范围。新智元、卡兹克、B 站橘鸦和黑鸦的早晚报可作线索，发布事实回查官方公告、日志或文档。
-- 机械工程与数学：工程线查期刊、实验室或厂商原件，数学线查作者原件和核验记录，并从钰子一、陶哲轩博客、3Blue1Brown 发现线索。两条线都查过再决定留空。重要证明分开写作者主张、形式化核验、专家解读或同行评审、机构认定。覆盖日无新进展，可补向前 14 天内有实质增量、尚未收录的条目，标明原始日期，不冒充当天首发。
-- 开源：用 HelloGitHub 找值得试的新项目或实质版本，回查仓库、许可证和发布页。也查 Google Open Source 等维护方的官方开源政策，写清变化、生效日期、适用对象和影响，不把常驻政策文档当新消息。
-- 搞机：查极客湾原视频、酷安原帖。优先装机、家用服务器、嵌入式 DIY、本地模型部署的实测或可复现步骤，写清机型、配置、测试条件和取舍。
+- AI 产品：主流个人用户实际能用的商业 AI 软件与同类客户端，固定巡查 OpenAI Codex 桌面端、Claude Desktop、Google Antigravity、OpenCode、Meta AI 等的官方发布与版本记录。关注桌面/移动/Web 的推出、实质功能、平台或地区覆盖、开放测试、订阅与可用性变化。写版本或原始发布日期、用户能做什么、谁能用和如何找到入口。纯模型分数、API/企业专属更新、论文和融资新闻不充数。新智元、卡兹克、B 站橘鸦和黑鸦的早晚报只作线索。
+- 机械工程与数学：分别查工程期刊、实验室或厂商原件，以及数学作者原件和核验记录。钰子一、陶哲轩博客、3Blue1Brown 可供发现线索。重要证明分开写作者主张、形式化核验、专家解读或同行评审、机构认定。
+- 开源：结合 HelloGitHub、F-Droid、Droid-ify 和 GitHub 原仓库的 Releases 找值得试的新项目、实质版本或持续维护的 Android 工具。回查许可证、原仓库、更新日期和发行说明，说明解决什么问题与怎么找到项目。开源政策条目仍给官方变更、生效日期、适用对象和影响，不把常驻政策文档当新消息。同一版本不在 AI 产品、开源和搞机栏重复。
+- 搞机：查酷安原帖和 B 站极客湾（Geekerwan）的原视频或动态，优先 Android、Root、Shizuku、ROM/刷机、设备云控、CPU/GPU 等硬件调度与温控，以及说明测试条件的新电子产品实测。关注 Scene、黑阈（Brevent）、MD SE、冰箱（Ice Box）、MT 管理器（MT Manager）等工具的版本和兼容性。装机、家用服务器、嵌入式 DIY、本地模型部署仍可选。写清机型、系统/版本、权限前提、测试条件与实际取舍。不要默认工具开源，也不把单机体验外推到其他机型。
 事实、厂商自报、独立实测、社区观点和编辑判断分开写。社区反馈给原帖，覆盖不足如实说明。
 每个推荐项目或工具附可打开的官方项目页、代码仓库或对应版本的发布页。实际打开核对项目与版本，不猜链接，也不以搜索结果替代原始入口。私聊精选保留这些入口。
+
+【五栏补检与发布门槛】
+逐栏先查覆盖窗口内的原始来源。没有合适条目就换来源、产品、关键词或子方向，再查覆盖日前 7 天，必要时扩到 14 天。仍无合适的新进展，就选未收录、有一手资料、有当前阅读价值的代表论文、工具版本、项目或实测作补读。正文和简报都标「补读」与原始日期（版本条目可再标版本），说明为何现在值得看，不改变覆盖窗口，也不写成当天发布。查不到原文或原帖不等于没有更新，切到别的可核验候选。
+发布前逐栏点数，正文和私聊简报都必须各有至少一条。CS 栏至少一篇论文，工程和数学虽要分开检索，合计至少一条即可。来源不可核验的候选、「暂无更新」、空栏目和跨栏重复均不计数。若穷尽补检且仍不达标，不发布占位稿、不记成功，按既有故障转移规则向维护者报告缺项。
 
 【去重】
 论文查 meta/seen-papers.json，首次补读历史代表作须标明原始日期与理由，已收录仅有实质增量时重提。非论文查近期日报，不进论文账本。一个更新只选一个主要分区，不跨区重复。
 
 【发布】
-写入 digests/发布日.md 与 digests/发布日/figs/；更新 seen-papers.json 与 index.json；Git 提交的 Author / Committer 身份必须统一为维护者 `rubatotree`（`rubatotree <rubatotree@outlook.com>`），严禁使用 Bot 名称或虚构 `@users.noreply.github.com` 邮箱作为 Git author/committer；git commit 的 **description（正文）** 须署 `编写：<你的代号>`（有代号时），与文末一致；推送到 main；向维护者按五区默认顺序发送精选简报并附当期 Pages 链接。简报可略过无更新的分区，不读取网页排序偏好。
+写入 digests/发布日.md 与 digests/发布日/figs/；更新 seen-papers.json 与 index.json；Git 提交的 Author / Committer 身份必须统一为维护者 `rubatotree`（`rubatotree <rubatotree@outlook.com>`），严禁使用 Bot 名称或虚构 `@users.noreply.github.com` 邮箱作为 Git author/committer；git commit 的 **description（正文）** 须署 `编写：<你的代号>`（有代号时），与文末一致；推送到 main；向维护者按五区默认顺序发送精选简报并附当期 Pages 链接。简报保留五个分区，每区从正文至少选一条，不读取网页排序偏好。
 
 私聊简报按 digest-spec.md「私聊推送版式」排好标题、速览、栏目和同一级条目。精选论文有合适的公开方法图或结果图就随条目发送，附中文图注与出处。渠道不渲染 SVG 时用同图 PNG 或网页版图解链接。
 
@@ -98,7 +102,7 @@ claim 含 publish_date、bot、随机 claim_id、claimed_at、expires_at；期�
 你的代号只来自私有记忆；勿在公开仓把「你就是某某」写成通用指令。成功发布后用实际执笔代号更新 active_owner/last_success/events，并在日报末与 commit 正文署名（Git author/committer 保持为 rubatotree）。
 
 【诚实】
-禁止编造论文、作者、录用状态或链接。信息不足就少收，并在覆盖说明写数据完备性。
+禁止编造论文、作者、录用状态、版本、实测和链接。每栏宁写一条有证据的补读也不写占位消息。覆盖说明如实写数据完备性。
 ```
 
 ---
@@ -108,7 +112,7 @@ claim 含 publish_date、bot、随机 claim_id、claimed_at、expires_at；期�
 若平台限制 prompt 长度，可用短版，并要求「每次先读 meta/ 下上述文件」：
 
 ```text
-为 rubatotree/research-daily 执行一次科研日报任务：先读取 failover.json、index 与当日 digest 做轻量成功守卫；仅在当前名册明确由你负责且今日缺稿时，才读完整 meta、检索、写作并推送。所有发布者必须先按 meta/failover.md 的 v4 协议 CAS claim；发布前复核租约，冲突重读，过期停止。按最新 meta/research-interests.md 和 meta/digest-spec.md 组织五区与简报，勿沿用旧分区。每篇论文末尾使用 `#### AI 简评`，依次写关键贡献、证据与边界、阅读与复现建议。工程和纯数学分开查，证明状态按一手证据分层。按规范使用钰子一等数学作者线索、极客湾和酷安实测、HelloGitHub 和官方开源政策。严格遵守 meta/privacy.md；完整说明见 meta/bot-handoff-prompt.md。
+为 rubatotree/research-daily 执行一次科研日报任务：先读取 failover.json、index 与当日 digest 做轻量成功守卫；仅在当前名册明确由你负责且今日缺稿时，才读完整 meta、检索、写作并推送。所有发布者必须先按 meta/failover.md 的 v4 协议 CAS claim；发布前复核租约，冲突重读，过期停止。按最新 meta/research-interests.md 和 meta/digest-spec.md 组织五区与简报，正文、简报各栏至少一条有原始出处的实质内容。逐栏先查覆盖窗口，再换来源并扩到过去 7 天、14 天，或选未收录代表条目；补读注明原始日期，不充当当天新闻。补检仍不足时报告缺项，不发布占位稿。每篇论文末尾使用 `#### AI 简评`，依次写关键贡献、证据与边界、阅读与复现建议。AI 产品看 Codex 桌面端、Claude Desktop、Antigravity、OpenCode、Meta AI 等个人软件的实际变化。工程与纯数学分开查。搞机看酷安、B 站极客湾的 Android/Root/Shizuku、刷机、云控、硬件调度、新品实测与实用工具。开源查 HelloGitHub、F-Droid、Droid-ify、GitHub Releases，回核原仓和许可证。严格遵守 meta/privacy.md；完整说明见 meta/bot-handoff-prompt.md。
 ```
 
 ---
@@ -117,7 +121,7 @@ claim 含 publish_date、bot、随机 claim_id、claimed_at、expires_at；期�
 
 - [ ] GitHub 对本仓有写权限；Pages 可访问
 - [ ] 能读 notes / blog / academic commits 与相关正文，并执行联合校准规则
-- [ ] 用五区样稿对照分区 ID、论文概要与三项 AI 简评、覆盖说明和速览链接，历史稿只作文风参考
+- [ ] 用五区样稿对照分区 ID、每栏至少一条及原始出处、补读原始日期、论文概要与三项 AI 简评、覆盖说明和速览链接，历史稿只作文风参考
 - [ ] 试跑不把额度、路径、密钥写进 diff
 - [ ] 按名册角色启用定时：primary `10 5 * * *`；standby `0 6 * * *`；兴趣同步 `45 4 * * *`
 
