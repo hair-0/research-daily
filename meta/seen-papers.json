@@ -3832,9 +3832,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Nov 30 listing. Pre-contact reference adjustment; single-participant fixed-order pilot."
+    },
+    "2611.41846": {
+      "title": "Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "short": "Harness²",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Stage takeover and localization diagnostics in simulation; calibrated physical setup tested separately."
+    },
+    "2611.41908": {
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "short": "RoboPSer",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Direct transfer versus the full three-stage pipeline; not an isolated contact-model gain."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "version": 1
 }
