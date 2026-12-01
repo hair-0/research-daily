@@ -57,7 +57,7 @@
   <header class="site-header">
     <div class="masthead">
       <div class="masthead-start">
-        <button type="button" class="chrome-button icon-button sidebar-toggle" id="sidebarToggle" aria-label="收起侧栏" aria-expanded="true" aria-controls="leftRail" title="收起侧栏">
+        <button type="button" class="chrome-button icon-button sidebar-toggle" id="sidebarToggle" aria-label="收起日期侧栏" aria-expanded="true" aria-controls="leftRail" title="收起日期侧栏">
           <svg class="icon" aria-hidden="true"><use href="#icon-sidebar" /></svg>
         </button>
         <a class="brand" href="./">
@@ -96,6 +96,17 @@
                 <label><input type="radio" name="readerLayout" value="grid" /><span>论文双列</span></label>
               </div>
               <p class="settings-note" id="readerLayoutHint">论文双列在宽屏并排，可用宽度不足时自动改为单列。</p>
+              <div class="reader-width-control" id="readerWidthControl">
+                <div class="reader-width-label">
+                  <label for="readerWidth">限宽宽度</label>
+                  <output id="readerWidthValue" for="readerWidth">832 px</output>
+                </div>
+                <div class="reader-width-fields">
+                  <input type="range" id="readerWidth" min="480" max="1280" step="16" value="832" aria-describedby="readerWidthHint" />
+                  <button type="button" class="chrome-button" id="resetReaderWidth">恢复默认</button>
+                </div>
+                <p class="settings-note" id="readerWidthHint">设定正文最大宽度，空间不足时会自动收窄。</p>
+              </div>
             </section>
             <section class="settings-group" aria-labelledby="paletteTitle">
               <h3 id="paletteTitle">配色与背景</h3>
@@ -201,14 +212,14 @@
       <span class="rail-grip" aria-hidden="true"></span>
     </div>
 
-    <main class="stage">
-      <div class="reader-layout">
-        <nav id="articleToc" class="article-toc" aria-label="日报目录" hidden></nav>
+    <div class="reader-pane">
+      <nav id="articleToc" class="article-toc" aria-label="日报目录" hidden></nav>
+      <main class="stage">
         <article id="content" class="content" aria-label="日报阅读区">
           <p class="content-message" role="status">正在加载日报…</p>
         </article>
-      </div>
-    </main>
+      </main>
+    </div>
   </div>
 
   <button type="button" class="reading-progress" id="readingProgress" aria-label="阅读进度 0%，回到顶部" title="回到顶部" hidden>

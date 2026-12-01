@@ -11,6 +11,7 @@ const readingSettings = (() => {
   const ORDER_EVENT = 'research-daily:section-order-change';
   const LAYOUT_KEY = 'research-daily.reader-layout.v1';
   const LAYOUT_EVENT = 'research-daily:reader-layout-change';
+  const READER_WIDTH_KEY = 'research-daily.reader-width.v1';
   const LEGACY_ACCENT_KEY = 'research-daily.accent.v1';
   const APPEARANCE_KEY = 'research-daily.appearance.v1';
   const DEFAULT_ACCENT = '#166653';
@@ -61,6 +62,42 @@ const readingSettings = (() => {
         document.dispatchEvent(new Event(LAYOUT_EVENT));
       });
     }
+  }
+
+  function initReaderWidth() {
+    const input = document.getElementById('readerWidth');
+    if (!input) return;
+    const control = document.getElementById('readerWidthControl');
+    const output = document.getElementById('readerWidthValue');
+    const reset = document.getElementById('resetReaderWidth');
+    const root = document.documentElement;
+    const saved = Number(readPreference(READER_WIDTH_KEY));
+    if (Number.isInteger(saved) && saved >= Number(input.min) && saved <= Number(input.max)) input.value = String(saved);
+
+    function renderWidth() {
+      root.style.setProperty('--bounded-reader-width', input.value + 'px');
+      output.value = input.value + ' px';
+      input.setAttribute('aria-valuetext', input.value + ' 像素');
+    }
+
+    function syncVisibility() {
+      control.hidden = root.dataset.readerLayout !== 'bounded';
+    }
+
+    input.addEventListener('input', () => {
+      renderWidth();
+      document.dispatchEvent(new Event(LAYOUT_EVENT));
+    });
+    input.addEventListener('change', () => savePreference(READER_WIDTH_KEY, input.value));
+    reset.addEventListener('click', () => {
+      input.value = input.defaultValue;
+      savePreference(READER_WIDTH_KEY, null);
+      renderWidth();
+      document.dispatchEvent(new Event(LAYOUT_EVENT));
+    });
+    document.addEventListener(LAYOUT_EVENT, syncVisibility);
+    syncVisibility();
+    renderWidth();
   }
 
   function isSectionOrder(order) {
@@ -432,6 +469,7 @@ const readingSettings = (() => {
 
   initSettingsMenu();
   initReaderLayout();
+  initReaderWidth();
   initPalette();
   initOrderControls();
   return { sectionIds, isSectionOrder, orderEvent: ORDER_EVENT, layoutEvent: LAYOUT_EVENT, getSectionOrder: () => order.slice() };

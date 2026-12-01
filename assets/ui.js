@@ -55,7 +55,8 @@
     let drag = null;
 
     function maxWidth() {
-      return Math.max(min, Math.min(max, shell.clientWidth - stageMin));
+      const tocWidth = parseFloat(getComputedStyle(shell).getPropertyValue('--toc-rail-size')) || 0;
+      return Math.max(min, Math.min(max, shell.clientWidth - stageMin - tocWidth));
     }
 
     function syncDivider(width = rail.offsetWidth, limit = maxWidth()) {
@@ -86,7 +87,7 @@
       rail.hidden = collapsed;
       divider.hidden = collapsed;
       toggle.setAttribute('aria-expanded', String(!collapsed));
-      toggle.title = collapsed ? '展开侧栏' : '收起侧栏';
+      toggle.title = collapsed ? '展开日期侧栏' : '收起日期侧栏';
       toggle.setAttribute('aria-label', toggle.title);
       syncDivider();
     });
