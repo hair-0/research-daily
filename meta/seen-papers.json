@@ -3852,9 +3852,39 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Direct transfer versus the full three-stage pipeline; not an isolated contact-model gain."
+    },
+    "2612.02433": {
+      "title": "Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation",
+      "short": "Relate2Act",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec 2 listing. Distinguishes familiarity, held-out order, and novel combinations; tracked and simulator points are separate conditions."
+    },
+    "2612.02456": {
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "short": "InSite-Bench",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec 2 listing. Known site boundary; tool comparison measures answer accuracy, not separate evidence recall."
+    },
+    "10.1073/pnas.2615316123": {
+      "title": "Origami state machine with time-varying magnetic fields",
+      "short": "Origami state machine",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "venue": "PNAS",
+      "reappearances": [],
+      "note": "Backfill. Published online Oct 30; Princeton Nov 30 coverage. Four-cell, single-magnet prototype with external field actuation."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "version": 1
 }

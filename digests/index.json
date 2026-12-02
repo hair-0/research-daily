@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-03",
+      "content_day": "2026-12-02",
+      "content_start": "2026-12-02T00:00:00+08:00",
+      "content_end": "2026-12-02T23:59:59+08:00",
+      "path": "digests/2026-12-03.md",
+      "title": "科研日报 · 2026-12-03",
+      "subtitle": "做对动作，也要做对顺序"
+    },
+    {
       "date": "2026-12-02",
       "content_day": "2026-12-01",
       "content_start": "2026-12-01T00:00:00+08:00",
