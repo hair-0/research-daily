@@ -3882,9 +3882,29 @@
       "venue": "PNAS",
       "reappearances": [],
       "note": "Backfill. Published online Oct 30; Princeton Nov 30 coverage. Four-cell, single-magnet prototype with external field actuation."
+    },
+    "2612.04360": {
+      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+      "short": "AnyH",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec 3 listing. Horizon-conditioned prefixes; simulation comparisons and a separate static physical latency test."
+    },
+    "2612.02474": {
+      "title": "LeBox: A Self-Resetting, Self-Scoring Task Board for Low-Cost Real-World Evaluation of Robot Manipulation Policies",
+      "short": "LeBox",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec 3 listing; Nov 11 submission. Design-only v1, no physical reset or sensor accuracy measurements."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "version": 1
 }
