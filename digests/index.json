@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-05",
+      "content_day": "2026-12-04",
+      "content_start": "2026-12-04T00:00:00+08:00",
+      "content_end": "2026-12-04T23:59:59+08:00",
+      "path": "digests/2026-12-05.md",
+      "title": "科研日报 · 2026-12-05",
+      "subtitle": "插不准，先学会重试"
+    },
+    {
       "date": "2026-12-04",
       "content_day": "2026-12-03",
       "content_start": "2026-12-03T00:00:00+08:00",

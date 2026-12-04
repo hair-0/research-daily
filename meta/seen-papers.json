@@ -3902,9 +3902,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dec 3 listing; Nov 11 submission. Design-only v1, no physical reset or sensor accuracy measurements."
+    },
+    "2612.04960": {
+      "title": "FINEST: A Benchmark for Submillimeter Robotic Insertion with Exploratory Demonstrations and Force Feedback",
+      "short": "FINEST",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec 4 listing; Dec 3 submission. Physical 2-by-2 insertion study using real demonstrations, not paired transfer."
+    },
+    "2612.06015": {
+      "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+      "short": "CADAgentBench",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec 4 listing and local submission. Mechanics section; held-out FEM loads, not physical qualification."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "version": 1
 }
