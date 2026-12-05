@@ -3922,9 +3922,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dec 4 listing and local submission. Mechanics section; held-out FEM loads, not physical qualification."
+    },
+    "2612.06133": {
+      "title": "S2Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+      "short": "S²Mem",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec 4 listing; Dec 6 backfill. Visual-only history swap: 46/50 specified target switches, 43/50 pairs both complete in simulation."
+    },
+    "10.1038/s41467-026-79994-5": {
+      "title": "Self-powered membrane-driven tensegrity robot built from edible materials",
+      "short": "Membrane-driven tensegrity robot",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
+      "venue": "Nature Communications",
+      "reappearances": [],
+      "note": "Dec 2 online; Dec 6 mechanics backfill. Four-step motion experiment, not autonomous navigation."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "version": 1
 }
