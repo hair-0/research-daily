@@ -3942,9 +3942,29 @@
       "venue": "Nature Communications",
       "reappearances": [],
       "note": "Dec 2 online; Dec 6 mechanics backfill. Four-step motion experiment, not autonomous navigation."
+    },
+    "2612.05133": {
+      "title": "RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution",
+      "short": "RoboIntervene",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec 4 listing; Dec 7 backfill. Matched simulation scenes, reports recovered failures and disrupted successes separately."
+    },
+    "10.1038/s41467-026-80347-5": {
+      "title": "Super-lubricated suction for stable and flexible joints inspired by human shoulder",
+      "short": "Shoulder-inspired lubricated suction joint",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "venue": "Nature Communications",
+      "reappearances": [],
+      "note": "Dec 6 publication; verified journal abstract only. Reported sample friction coefficient 0.0042, not verified durability."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "version": 1
 }
