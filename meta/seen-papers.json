@@ -3962,9 +3962,29 @@
       "venue": "Nature Communications",
       "reappearances": [],
       "note": "Dec 6 publication; verified journal abstract only. Reported sample friction coefficient 0.0042, not verified durability."
+    },
+    "2612.06585": {
+      "title": "Low-Cost Laser-Line Sensing for small-Obstacle Detection and metric Localization on mobile Robots",
+      "short": "Laser-line small-obstacle detection",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 7 first listing; image-level error on 83 images and detection vs metric localization are distinct."
+    },
+    "10.1038/s41378-026-01425-8": {
+      "title": "A tri-layer dual-mass MEMS gyroscope with fully movable mechanical differential architecture for enhanced environmental robustness",
+      "short": "Tri-layer dual-mass MEMS gyroscope",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "venue": "Microsystems & Nanoengineering",
+      "reappearances": [],
+      "note": "Dec. 7 publication; journal abstract reports 0.52 deg/sqrt(h) ARW at 6 Grms, not whole-system performance."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "version": 1
 }
