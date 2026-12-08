@@ -3982,9 +3982,19 @@
       "venue": "Microsystems & Nanoengineering",
       "reappearances": [],
       "note": "Dec. 7 publication; journal abstract reports 0.52 deg/sqrt(h) ARW at 6 Grms, not whole-system performance."
+    },
+    "2612.11705": {
+      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "short": "ContactForge",
+      "first_seen": "2026-12-09",
+      "digest": "2026-12-09",
+      "content_day": "2026-12-08",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 8 first listing; joint and incremental simulation results track demonstration object pose, not physical robot success."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "version": 1
 }
