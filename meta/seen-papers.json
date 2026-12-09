@@ -3992,9 +3992,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dec. 8 first listing; joint and incremental simulation results track demonstration object pose, not physical robot success."
+    },
+    "2612.13613": {
+      "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+      "short": "VLA-HIL",
+      "first_seen": "2026-12-10",
+      "digest": "2026-12-10",
+      "content_day": "2026-12-09",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 9 first listing. Physical compute hardware, simulated manipulation. Same model and evaluation seeds, 100 trials per task and platform; no physical robot outcome."
+    },
+    "2612.13690": {
+      "title": "Baxter’s formulas for planar critical FK-percolation with q>4 and the isotropic antiferroelectric 6-vertex model",
+      "short": "Baxter critical jumps",
+      "first_seen": "2026-12-10",
+      "digest": "2026-12-10",
+      "content_day": "2026-12-09",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 9 first listing. Probabilistic derivation via the six-vertex height marginal and BKW coupling, not newly proposed formulas."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "version": 1
 }
