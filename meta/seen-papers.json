@@ -4012,9 +4012,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dec. 9 first listing. Probabilistic derivation via the six-vertex height marginal and BKW coupling, not newly proposed formulas."
+    },
+    "2612.15479": {
+      "title": "RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+      "short": "RobotArena∞ 360",
+      "first_seen": "2026-12-11",
+      "digest": "2026-12-11",
+      "content_day": "2026-12-10",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 10 first listing. Agent-authored deterministic scores; 2,551-pair evaluation is preference agreement, not paired hardware validation."
+    },
+    "2612.15484": {
+      "title": "Strong edge coloring of bipartite graphs with restricted Ore-degree",
+      "short": "Bipartite strong edge coloring",
+      "first_seen": "2026-12-11",
+      "digest": "2026-12-11",
+      "content_day": "2026-12-10",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 10 first listing. Fractional and asymptotic bounds for general bipartite graphs, sharp exact bound for a forbidden-tree class."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "version": 1
 }
