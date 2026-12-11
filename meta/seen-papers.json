@@ -4032,9 +4032,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dec. 10 first listing. Fractional and asymptotic bounds for general bipartite graphs, sharp exact bound for a forbidden-tree class."
+    },
+    "2612.17272": {
+      "title": "FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong",
+      "short": "FACT",
+      "first_seen": "2026-12-12",
+      "digest": "2026-12-12",
+      "content_day": "2026-12-11",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 11 first listing. Trusted reference used to filter logs; all closed-loop tests are simulated."
+    },
+    "2612.17338": {
+      "title": "Gaussian limit profiles for cut-and-paste processes",
+      "short": "Gaussian cut-and-paste profiles",
+      "first_seen": "2026-12-12",
+      "digest": "2026-12-12",
+      "content_day": "2026-12-11",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 11 first listing. Gaussian total-variation profile under stated conditions, not a result about all mixing metrics."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "version": 1
 }

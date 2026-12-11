@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-12",
+      "content_day": "2026-12-11",
+      "content_start": "2026-12-11T00:00:00+08:00",
+      "content_end": "2026-12-11T23:59:59+08:00",
+      "path": "digests/2026-12-12.md",
+      "title": "科研日报 · 2026-12-12",
+      "subtitle": "用可信记录筛选训练日志"
+    },
+    {
       "date": "2026-12-11",
       "content_day": "2026-12-10",
       "content_start": "2026-12-10T00:00:00+08:00",
