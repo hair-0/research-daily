@@ -4052,9 +4052,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dec. 11 first listing. Gaussian total-variation profile under stated conditions, not a result about all mixing metrics."
+    },
+    "2612.17195": {
+      "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+      "short": "Hybrid Transitions",
+      "first_seen": "2026-12-13",
+      "digest": "2026-12-13",
+      "content_day": "2026-12-12",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 11 listing, backfill. Contact timing correction in backward pass only; both robot evaluations are simulated."
+    },
+    "2612.16946": {
+      "title": "Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding",
+      "short": "Online Spine Impedance",
+      "first_seen": "2026-12-13",
+      "digest": "2026-12-13",
+      "content_day": "2026-12-12",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 11 listing, backfill. Physical speed and energy efficiency trade off; delay replay only simulated."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "version": 1
 }
