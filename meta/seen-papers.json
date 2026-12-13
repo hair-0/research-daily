@@ -4072,9 +4072,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dec. 11 listing, backfill. Physical speed and energy efficiency trade off; delay replay only simulated."
+    },
+    "2612.17163": {
+      "title": "TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events",
+      "short": "TouchMeter",
+      "first_seen": "2026-12-14",
+      "digest": "2026-12-14",
+      "content_day": "2026-12-13",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 11 first listing, backfill. Event supervision and an observation-free baseline expose a shortcut in the original progress metric."
+    },
+    "2612.17329": {
+      "title": "Two-distance embeddings in R^d with fixed clique covering number",
+      "short": "Two-distance embeddings",
+      "first_seen": "2026-12-14",
+      "digest": "2026-12-14",
+      "content_day": "2026-12-13",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 11 first listing, backfill. A simplex-prism construction gives an upper bound for two equal cliques."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "version": 1
 }

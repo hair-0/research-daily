@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-14",
+      "content_day": "2026-12-13",
+      "content_start": "2026-12-13T00:00:00+08:00",
+      "content_end": "2026-12-13T23:59:59+08:00",
+      "path": "digests/2026-12-14.md",
+      "title": "科研日报 · 2026-12-14",
+      "subtitle": "不看图也能拿高分吗"
+    },
+    {
       "date": "2026-12-13",
       "content_day": "2026-12-12",
       "content_start": "2026-12-12T00:00:00+08:00",
