@@ -4092,9 +4092,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dec. 11 first listing, backfill. A simplex-prism construction gives an upper bound for two equal cliques."
+    },
+    "2612.17334": {
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+      "short": "GAS",
+      "first_seen": "2026-12-15",
+      "digest": "2026-12-15",
+      "content_day": "2026-12-14",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 11 announcement backfill. Offline visual and kinematic context labels hand-command residuals; seven real tasks with fixed arm commands improve replay success by 57.1 percentage points over copying hand state. Same-effort and same-episode comparisons use different protocols."
+    },
+    "2612.16904": {
+      "title": "Simulator-Based Machine Learning for Picking Up and Manipulating Tangled Wires",
+      "short": "Tangled Wires",
+      "first_seen": "2026-12-15",
+      "digest": "2026-12-15",
+      "content_day": "2026-12-14",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 11 announcement backfill, mechanical engineering. Separate wire and connector fingers; six-wire setup, 10/10 picked and 7/10 assembled, with two transfer failures and one hook failure."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "version": 1
 }
