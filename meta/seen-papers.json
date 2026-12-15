@@ -4112,9 +4112,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dec. 11 announcement backfill, mechanical engineering. Separate wire and connector fingers; six-wire setup, 10/10 picked and 7/10 assembled, with two transfer failures and one hook failure."
+    },
+    "2612.19034": {
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "short": "PLAMI",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-16",
+      "content_day": "2026-12-15",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 14 announcement backfill. Frozen action policy plus monitored agent intervention. In one UR5 setup five tasks yielded 47/50 versus 6/50 policy-only; direct motions required human approval, excluded from reported time."
+    },
+    "2612.18982": {
+      "title": "Why √2 has no Ford circle",
+      "short": "Ford circles",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-16",
+      "content_day": "2026-12-15",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Dec. 14 announcement backfill. Expository irrationality proof by intersecting a chain of Ford-circle tangencies with a hypothetical endpoint disc. Not a new irrationality result."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "version": 1
 }
