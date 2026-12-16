@@ -4132,9 +4132,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Dec. 14 announcement backfill. Expository irrationality proof by intersecting a chain of Ford-circle tangencies with a hypothetical endpoint disc. Not a new irrationality result."
+    },
+    "2612.25144": {
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "short": "PokeBot",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-17",
+      "content_day": "2026-12-16",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "首次公告 2026-12-16；实测力与视觉重放拟合、留出接触预测与自由滑动对照。"
+    },
+    "2612.24311": {
+      "title": "The Ayer–Strichartz Conjecture and Maximal Left Interval Densities of Linear Cantor Sets",
+      "short": "Cantor 集最大左区间密度",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-17",
+      "content_day": "2026-12-16",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "首次公告 2026-12-16；三相似映射情形下的至多两个端点候选。"
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "version": 1
 }

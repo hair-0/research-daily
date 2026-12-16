@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-17",
+      "content_day": "2026-12-16",
+      "content_start": "2026-12-16T00:00:00+08:00",
+      "content_end": "2026-12-16T23:59:59+08:00",
+      "path": "digests/2026-12-17.md",
+      "title": "科研日报 · 2026-12-17",
+      "subtitle": "从一次推动测出物理参数"
+    },
+    {
       "date": "2026-12-16",
       "content_day": "2026-12-15",
       "content_start": "2026-12-15T00:00:00+08:00",
