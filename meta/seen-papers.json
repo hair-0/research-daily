@@ -4152,9 +4152,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "首次公告 2026-12-16；三相似映射情形下的至多两个端点候选。"
+    },
+    "2612.26909": {
+      "title": "Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control",
+      "short": "Knowing Is Not Acting",
+      "first_seen": "2026-12-17",
+      "digest": "2026-12-18",
+      "content_day": "2026-12-17",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "留出示教位置读出与偏移起点闭环成功排序反转。"
+    },
+    "2612.26967": {
+      "title": "Efficient Graph-based Tactile Processing with Canonical Marker Coding",
+      "short": "Canonical Marker Coding",
+      "first_seen": "2026-12-17",
+      "digest": "2026-12-18",
+      "content_day": "2026-12-17",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "单帧局部几何编号与固定邻接图用于视觉触觉姿态估计。"
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "version": 1
 }
