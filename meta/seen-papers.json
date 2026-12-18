@@ -4172,9 +4172,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "单帧局部几何编号与固定邻接图用于视觉触觉姿态估计。"
+    },
+    "2612.29411": {
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "short": "FOCUS",
+      "first_seen": "2026-12-19",
+      "digest": "2026-12-19",
+      "content_day": "2026-12-18",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Auxiliary images for curation only; mean success over two simulated and four physical tasks 44.8% full data vs 65.3% retaining 60%. Section 5 and project page checked."
+    },
+    "2612.29402": {
+      "title": "Arbitrarily long geometric progressions in the shifted primes",
+      "short": "Shifted primes",
+      "first_seen": "2026-12-19",
+      "digest": "2026-12-19",
+      "content_day": "2026-12-18",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Theorem 1.1 gives arbitrary finite lengths with integer ratio in P minus one; checked paper and proof sketch, reported in mathematics."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "version": 1
 }
