@@ -4192,9 +4192,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Theorem 1.1 gives arbitrary finite lengths with integer ratio in P minus one; checked paper and proof sketch, reported in mathematics."
+    },
+    "2612.28126": {
+      "title": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
+      "short": "Acoustic Video",
+      "first_seen": "2026-12-20",
+      "digest": "2026-12-20",
+      "content_day": "2026-12-18",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Backfill, Dec 18 arXiv robotics listing; spatial sound for training-only attention or deployment history, 20 runs per task and condition."
+    },
+    "2612.28140": {
+      "title": "DAS-Sim2Real: A Decoupled Actuator–Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators",
+      "short": "DAS-Sim2Real",
+      "first_seen": "2026-12-20",
+      "digest": "2026-12-20",
+      "content_day": "2026-12-18",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Backfill, Dec 18 arXiv robotics listing; three 5-second rail-mounted hopping trials compared with ideal actuator ablation."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "version": 1
 }
