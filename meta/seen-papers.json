@@ -4212,9 +4212,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Backfill, Dec 18 arXiv robotics listing; three 5-second rail-mounted hopping trials compared with ideal actuator ablation."
+    },
+    "2612.28101": {
+      "title": "The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity",
+      "short": "The Bend Is in the Data",
+      "first_seen": "2026-12-21",
+      "digest": "2026-12-21",
+      "content_day": "2026-12-18",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "12 月 18 日公告补读；五算法与留出序列检验统一光束仰角修正，区分弯曲和位置误差。"
+    },
+    "2612.28134": {
+      "title": "ViViTac: A Gripper with Vision, Vibration, and Tactile Sensing for Operating Hinged Tools",
+      "short": "ViViTac",
+      "first_seen": "2026-12-21",
+      "digest": "2026-12-21",
+      "content_day": "2026-12-18",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "12 月 18 日公告补读；叉槽抓持、触觉几何和结构振动剪切反馈。"
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "version": 1
 }

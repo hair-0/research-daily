@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-21",
+      "content_day": "2026-12-20",
+      "content_start": "2026-12-20T00:00:00+08:00",
+      "content_end": "2026-12-20T23:59:59+08:00",
+      "path": "digests/2026-12-21.md",
+      "title": "科研日报 · 2026-12-21",
+      "subtitle": "点云为何让轨迹弯曲"
+    },
+    {
       "date": "2026-12-20",
       "content_day": "2026-12-19",
       "content_start": "2026-12-19T00:00:00+08:00",
