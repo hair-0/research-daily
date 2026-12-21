@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-22",
+      "content_day": "2026-12-21",
+      "content_start": "2026-12-21T00:00:00+08:00",
+      "content_end": "2026-12-21T23:59:59+08:00",
+      "path": "digests/2026-12-22.md",
+      "title": "科研日报 · 2026-12-22",
+      "subtitle": "少问模型不等于少跑路"
+    },
+    {
       "date": "2026-12-21",
       "content_day": "2026-12-20",
       "content_start": "2026-12-20T00:00:00+08:00",

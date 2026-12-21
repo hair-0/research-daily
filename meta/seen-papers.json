@@ -4232,9 +4232,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "12 月 18 日公告补读；叉槽抓持、触觉几何和结构振动剪切反馈。"
+    },
+    "2612.31068": {
+      "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+      "short": "Continual RUA",
+      "first_seen": "2026-12-22",
+      "digest": "2026-12-22",
+      "content_day": "2026-12-21",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "12月21日 arXiv 公告；事件协调与证据记忆分开对照，模型调用和距离不同。"
+    },
+    "2612.31283": {
+      "title": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
+      "short": "Bernstein Shape Maps",
+      "first_seen": "2026-12-22",
+      "digest": "2026-12-22",
+      "content_day": "2026-12-21",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "12月21日 arXiv 公告；连续检查预测几何的间隙，非真机保证。"
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "version": 1
 }
