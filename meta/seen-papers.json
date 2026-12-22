@@ -4252,9 +4252,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "12月21日 arXiv 公告；连续检查预测几何的间隙，非真机保证。"
+    },
+    "2612.35510": {
+      "title": "Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty",
+      "short": "Adaptability-Aware TAMP",
+      "first_seen": "2026-12-23",
+      "digest": "2026-12-23",
+      "content_day": "2026-12-22",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "12月22日提交与公告；蒙特卡洛估计固定反馈策略下的约束违反次数。初步仿真。"
+    },
+    "2612.35391": {
+      "title": "Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors",
+      "short": "Touch Has Memory",
+      "first_seen": "2026-12-23",
+      "digest": "2026-12-23",
+      "content_day": "2026-12-22",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "12月22日提交与公告；软触觉路径、松弛和滞回模型跨测点迁移；作者标注ICLR 2027未独立核实。"
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "version": 1
 }
