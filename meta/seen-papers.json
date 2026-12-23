@@ -4272,9 +4272,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "12月22日提交与公告；软触觉路径、松弛和滞回模型跨测点迁移；作者标注ICLR 2027未独立核实。"
+    },
+    "2612.37610": {
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "short": "Talk2Switch",
+      "first_seen": "2026-12-24",
+      "digest": "2026-12-24",
+      "content_day": "2026-12-23",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "12月23日 UTC+8 提交与公告；按时刻场景记忆、任务切换、文本实机对照。"
+    },
+    "2612.37569": {
+      "title": "Sensorless Bilateral Force Feedback for Low-Cost Scaled Teleoperation",
+      "short": "Sensorless Bilateral Force Feedback",
+      "first_seen": "2026-12-24",
+      "digest": "2026-12-24",
+      "content_day": "2026-12-23",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "12月23日 UTC+8 提交与公告；关节负载传递接触，重力引发误报。"
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "version": 1
 }
