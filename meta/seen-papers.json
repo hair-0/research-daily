@@ -4292,9 +4292,29 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "12月23日 UTC+8 提交与公告；关节负载传递接触，重力引发误报。"
+    },
+    "2612.39702": {
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "short": "ResearchTree",
+      "first_seen": "2026-12-25",
+      "digest": "2026-12-25",
+      "content_day": "2026-12-24",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "12月24日 UTC+8 首次提交与公告；40篇理论论文的问题树、多粒度评测，人工评分和限制。"
+    },
+    "2612.39576": {
+      "title": "PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning",
+      "short": "PrintTac",
+      "first_seen": "2026-12-25",
+      "digest": "2026-12-25",
+      "content_day": "2026-12-24",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "12月24日 UTC+8 首次提交与公告；打印柔顺机构、两指尖力估计迁移和实机视觉触觉对照。"
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "version": 1
 }
