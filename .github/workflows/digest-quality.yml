@@ -1,0 +1,33 @@
+name: Digest quality
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'digests/*.md'
+      - 'previews/*.md'
+      - 'meta/seen-papers.json'
+      - 'scripts/*.py'
+      - 'tests/*.py'
+      - '.github/workflows/digest-quality.yml'
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Run editorial tests
+        run: python3 -B -m unittest discover -s tests
+      - name: Check comparison draft
+        run: python3 scripts/check_digest.py previews/2026-12-25.md
+      - name: Check new and revised issues
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python3 scripts/check_digest.py --changed "$BASE_SHA"

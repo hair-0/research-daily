@@ -9,6 +9,12 @@ const BASE = (() => {
 
 const DOW = ['一', '二', '三', '四', '五', '六', '日'];
 const SECTION_IDS = readingSettings.sectionIds;
+// Only a known sample may replace the initial view. Never fetch a user-supplied path.
+const PREVIEW = {
+  date: '2026-12-25',
+  path: 'previews/2026-12-25.md',
+  subtitle: '找出最容易摔倒的动作',
+};
 const articleToc = document.getElementById('articleToc');
 
 let digests = [];
@@ -555,22 +561,30 @@ function wrapDigestSections(content) {
       toggle.addEventListener('click', () => setDigestSectionExpanded(section, body.hidden));
       row.appendChild(toggle);
       setDigestSectionExpanded(section, true);
+    } else if (SECTION_IDS.includes(heading.id)) {
+      section.remove();
     }
     return [heading, section];
   }));
 
-  // The five-section sorter remains gated to the current publishing format.
+  // Only sort an uninterrupted run of known, unique sections before the footer.
   const first = headings.findIndex(heading => SECTION_IDS.includes(heading.id));
-  const group = headings.slice(first, first + SECTION_IDS.length);
-  const footer = headings[first + SECTION_IDS.length];
-  if (first < 0 || !readingSettings.isSectionOrder(group.map(heading => heading.id))
-    || !footer || footer.textContent.trim() !== '覆盖说明'
-    || headings.filter(heading => SECTION_IDS.includes(heading.id)).length !== SECTION_IDS.length) return null;
-  return { sections: new Map(group.map(h => [h.id, wrapped.get(h)])), footer: wrapped.get(footer) };
+  const footer = headings[headings.length - 1];
+  if (first < 0 || footer.textContent.trim() !== '覆盖说明') return null;
+  const sections = new Map();
+  for (const heading of headings.slice(first, -1)) {
+    if (!SECTION_IDS.includes(heading.id) || sections.has(heading.id)) return null;
+    const section = wrapped.get(heading);
+    if (section.parentNode) sections.set(heading.id, section);
+  }
+  return { sections, footer: wrapped.get(footer) };
 }
 
 function arrangeDigestSections(groups, order) {
-  order.forEach(id => groups.footer.before(groups.sections.get(id)));
+  for (const id of order) {
+    const section = groups.sections.get(id);
+    if (section) groups.footer.before(section);
+  }
 }
 
 // Parse math before Marked handles Markdown escapes (including \\(, \\[ and
@@ -824,7 +838,13 @@ function renderDigest(content, entry, md) {
   }
   const meta = document.createElement('p');
   meta.className = 'eyebrow digest-meta';
-  meta.textContent = '日报归档';
+  meta.textContent = entry.preview ? '选题对照样稿' : '日报归档';
+  if (entry.preview) {
+    const original = document.createElement('a');
+    original.href = './#' + entry.date;
+    original.textContent = '查看当期原稿';
+    meta.append(' · ', original);
+  }
   if (!h1.textContent.includes(entry.date)) {
     const date = document.createElement('time');
     date.dateTime = entry.date;
@@ -847,6 +867,11 @@ function renderDigest(content, entry, md) {
 
 async function showDigest(entry) {
   const request = ++digestRequest;
+  if (!entry.preview && new URLSearchParams(location.search).has('preview')) {
+    const url = new URL(location.href);
+    url.searchParams.delete('preview');
+    history.replaceState(null, '', url);
+  }
   const requested = parseDigestHash(location.hash);
   const requestedAnchor = !requested.date || requested.date === entry.date ? requested.anchor : null;
   const content = document.getElementById('content');
@@ -907,7 +932,11 @@ document.addEventListener(readingSettings.orderEvent, ({ detail: order }) => {
     byDate = new Map(digests.map(d => [d.date, d]));
 
     const hash = parseDigestHash(location.hash);
-    const initial = digests.find(d => d.date === hash.date) || digests[0];
+    const preview = new URLSearchParams(location.search).get('preview') === PREVIEW.date
+      && (!hash.date || hash.date === PREVIEW.date) && byDate.has(PREVIEW.date);
+    const initial = preview
+      ? { ...byDate.get(PREVIEW.date), ...PREVIEW, preview: true }
+      : byDate.get(hash.date) || digests[0];
     const seed = initial ? parseYmd(initial.date) : new Date();
     viewYear = seed.getFullYear();
     viewMonth = seed.getMonth();
