@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>科研日报 · 莫比乌斯纸带</title>
+  <rect width="128" height="128" rx="28" fill="#000"/>
+  <g fill="#fff" transform="translate(1 -2) rotate(-21 64 64)">
+    <path d="M23 103 C1 103 4 61 21 33 C32 15 43 16 61 48 L50 58
+             C35 43 26 41 22 46 C19 60 20 76 31 76
+             C51 76 75 29 97 29 C125 29 121 98 91 98
+             Q82 98 73 90 C97 105 105 53 91 53 C77 53 46 103 23 103Z"/>
+    <path d="M67 79 L78 67 Q84 73 90 72 C88 89 82 93 67 79Z"/>
+  </g>
+</svg>
