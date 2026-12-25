@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-26",
+      "content_day": "2026-12-25",
+      "content_start": "2026-12-25T00:00:00+08:00",
+      "content_end": "2026-12-25T23:59:59+08:00",
+      "path": "digests/2026-12-26.md",
+      "title": "科研日报 · 2026-12-26",
+      "subtitle": "预测未来与适时忘记"
+    },
+    {
       "date": "2026-12-25",
       "content_day": "2026-12-24",
       "content_start": "2026-12-24T00:00:00+08:00",

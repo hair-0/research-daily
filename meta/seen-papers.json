@@ -4312,9 +4312,59 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "12月24日 UTC+8 首次提交与公告；打印柔顺机构、两指尖力估计迁移和实机视觉触觉对照。"
+    },
+    "2612.41454": {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "short": "WAM 对比 VLA",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Matched action-expert architecture; video co-training ablation; table 11 latency and table 6 real robot results; distinct pretrained backbones."
+    },
+    "2612.41181": {
+      "title": "When Should Robot-Use Agents Forget?",
+      "short": "机器人何时应该忘记",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Paired retain/clear by physical state; tables 1B and 10; simulation stepping pauses; code availability not verified."
+    },
+    "2612.41209": {
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+      "short": "AWKN-Mark",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Stage credit versus end-to-end success; 280 real-to-sim trials and eight task-policy aggregated scores; same ranking, different absolute rates."
+    },
+    "2612.41332": {
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "short": "CADFlow",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "130 assignments; programmatic and agent checks; gating by functionality; full-workflow versus clean intermediate-state subset."
+    },
+    "2612.41306": {
+      "title": "A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept",
+      "short": "主动带式双指采摘夹爪",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Belt direction changes reorientation versus conveying; 42 grip tests and 50 laboratory canopy attempts; no field generalization."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "version": 1
 }
