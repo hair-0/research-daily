@@ -4362,9 +4362,39 @@
       "venue": "arXiv",
       "reappearances": [],
       "note": "Belt direction changes reorientation versus conveying; 42 grip tests and 50 laboratory canopy attempts; no field generalization."
+    },
+    "2612.41437": {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "short": "RUA-R1",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Backfill, original date 2026-12-25 HKT; matched 65-update comparison 1-Sim vs 2-Sim; Table 4 and Fig 11; two-stage 7-Sim also changes tasks, steps and curriculum; CC BY Fig 3 cropped from PDF."
+    },
+    "10.3390/mi0004724722": {
+      "title": "Design and Neural-Network-Based Hysteresis Mapping Control of a Rotary Piezoelectric Micro-Positioning Stage",
+      "short": "压电旋转微定位台",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "venue": "Micromachines",
+      "reappearances": [],
+      "note": "Publisher page 18(1), 17; DOI shown registering at publication. ANSYS 30-um prescribed input vs real 100-V input, different conditions; 0.5 Hz NRMSE 0.0506 to 0.0077, 100Hz loop, limited trajectories; CC BY figure 10."
+    },
+    "10.3390/polym0004759002": {
+      "title": "Interfilament Voids and Anisotropic Mechanical Response in Material-Extruded Thermoplastics",
+      "short": "3D 打印内部间隙与材料方向性",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "venue": "Polymers",
+      "reappearances": [],
+      "note": "Publisher page 19(1), 47; DOI shown registering. 0/90-degree UTS contrast, separate calibrated curves, ideal ellipses not measured porosity, no systematic mesh convergence or fracture prediction; CC BY figure 1."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "version": 1
 }
