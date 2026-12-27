@@ -4392,9 +4392,29 @@
       "venue": "Polymers",
       "reappearances": [],
       "note": "Publisher page 19(1), 47; DOI shown registering. 0/90-degree UTS contrast, separate calibrated curves, ideal ellipses not measured porosity, no systematic mesh convergence or fracture prediction; CC BY figure 1."
+    },
+    "2612.41450": {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "short": "RSIBench",
+      "first_seen": "2026-12-28",
+      "digest": "2026-12-28",
+      "content_day": "2026-12-27",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Backfill, first submitted 2026-12-25 HKT; fixed model weights, one five-round search per model/domain, train gate and held-out comparison; Table 2 and section 4.2, no fixed proposer control."
+    },
+    "10.3390/mi0004782968": {
+      "title": "Experiment and Analysis of a Shear Test of a Gold-Stud Bump on a Si Interposer for Si IC Chip Hybrid Integration with Polymer Substrate",
+      "short": "金凸点的剪切失效",
+      "first_seen": "2026-12-28",
+      "digest": "2026-12-28",
+      "content_day": "2026-12-27",
+      "venue": "Micromachines",
+      "reappearances": [],
+      "note": "Publisher page 18(1), 19; DOI registering. Ten samples per surface treatment; calibrated CZM on one representative dry-etched curve, no multi-interface failure competition, mesh stress convergence reported. CC BY Fig 4."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "version": 1
 }

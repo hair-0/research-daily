@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-28",
+      "content_day": "2026-12-27",
+      "content_start": "2026-12-27T00:00:00+08:00",
+      "content_end": "2026-12-27T23:59:59+08:00",
+      "path": "digests/2026-12-28.md",
+      "title": "科研日报 · 2026-12-28",
+      "subtitle": "让试验与验收说话"
+    },
+    {
       "date": "2026-12-27",
       "content_day": "2026-12-26",
       "content_start": "2026-12-26T00:00:00+08:00",
