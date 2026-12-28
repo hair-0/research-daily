@@ -4412,9 +4412,39 @@
       "venue": "Micromachines",
       "reappearances": [],
       "note": "Publisher page 18(1), 19; DOI registering. Ten samples per surface treatment; calibrated CZM on one representative dry-etched curve, no multi-interface failure competition, mesh stress convergence reported. CC BY Fig 4."
+    },
+    "10.3390/electronics0004719610": {
+      "title": "AutoTSF: An LLM-Driven Multi-Round Collaborative Decision Framework for Automated Time Series Forecasting",
+      "short": "AutoTSF",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "venue": "Electronics",
+      "reappearances": [],
+      "note": "124 components; six-cycle equal-budget complete-model comparison 5/8 MAE wins, no universal gain; Table 8 compatibility ablation 51.39% cycle success; MIT code verified."
+    },
+    "10.3390/act0004706221": {
+      "title": "Multi-Sensor Signal Processing and State Reconstruction for a Wheeled Bipedal Robot",
+      "short": "Wheeled bipedal state reconstruction",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "venue": "Actuators",
+      "reappearances": [],
+      "note": "Equations 39–48 geometry-compensated velocity and two-state Kalman; Table 5 same noisy samples, leg adjustment RMSE 8.39 to 1.25 mm/s, position trade-offs; Table 6 proposed-only physical trials."
+    },
+    "10.3390/machines0004706054": {
+      "title": "Straight-Line Trajectory Tracking of a Four-Wheel Differential-Drive AGV with Dual Differential Units: Unified Modeling, Control, and Experimental Evaluation",
+      "short": "Dual differential AGV tracking",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "venue": "Machines",
+      "reappearances": [],
+      "note": "Unified comparison Table 8 and 12, each 5/5 no-load acceptance; MPC lowest mean final error but higher wheel demand, limited measurement resolution and single-speed condition."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "version": 1
 }
