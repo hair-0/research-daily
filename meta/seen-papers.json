@@ -4442,9 +4442,49 @@
       "venue": "Machines",
       "reappearances": [],
       "note": "Unified comparison Table 8 and 12, each 5/5 no-load acceptance; MPC lowest mean final error but higher wheel demand, limited measurement resolution and single-speed condition."
+    },
+    "2612.45318": {
+      "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
+      "short": "ABot-Sim 0",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Table 8 strict vs relaxed criteria, 60 trials/config/environment; independent matched outcomes not established. Source-submitted Dec 28 UTC 18:29:30."
+    },
+    "2612.45193": {
+      "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
+      "short": "ORA",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "New preprint following November v0.1, ablation of depth/calibration and distinct simulator vs decision budgets; hardware examples not measured aggregate. Submitted Dec 28 UTC 17:25:48."
+    },
+    "2612.45175": {
+      "title": "Real Work Takes Time: Durable Event-Driven Continuation for AI Agents",
+      "short": "TriggerDSL",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Single-host event-monitor and recovery tests; absence requires source completeness, no distributed or model trigger generation evaluation. Submitted Dec 28 UTC 17:16:37."
+    },
+    "10.3390/act0004791526": {
+      "title": "Bearing Fault Diagnosis of Induction Motors Based on Single-Phase Stator Current Band-Spectrum and Normal-Sample-Only Quantile Calibration Under Variable Loads",
+      "short": "Bearing normal-only quantile calibration",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "venue": "Actuators",
+      "reappearances": [],
+      "note": "Table 2–3 88/90 vs 85/90 no calibration, paired p=0.375; target normal feature mapping, steady loads single rig."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "version": 1
 }
