@@ -4482,9 +4482,49 @@
       "venue": "Actuators",
       "reappearances": [],
       "note": "Table 2–3 88/90 vs 85/90 no calibration, paired p=0.375; target normal feature mapping, steady loads single rig."
+    },
+    "2612.47170": {
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "short": "Selection Regret",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "ArmnetBench 2518 rollouts, seven policies; similar rank correlations can choose policies with 12.5 pp strict success difference. No matched initial-state trial joins; RoboArena regret exploratory. Submitted Dec29 18:53 UTC."
+    },
+    "2612.47164": {
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "short": "WoRV-0",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "26394 retained simulated demonstrations, adaptive keypose, causal supervision check; 745/800 RoboMME, 71.5 LIBERO-PRO. All three simulation domains represented in training; simulator pauses during inference. Submitted Dec29 18:51 UTC."
+    },
+    "2612.47006": {
+      "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+      "short": "MemResidue",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "18 models, 191 cases; Gen2 residue keep/remove +12.2 and +5.8 pp; execution behavior interval includes zero. Submitted Dec29 17:33 UTC."
+    },
+    "10.3390/app0004750185": {
+      "title": "Kinematic Analysis for Workspace Envelope Visualization and Singularity Proximity Warnings in XR-Supported Interactive Robot Programming",
+      "short": "ARma6 singularity visualization",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "venue": "Applied Sciences",
+      "reappearances": [],
+      "note": "Jacobian smallest singular value and directional joint speed utilization; numerical crossing maximum 0.094 for rv=1, geometry-specific warning thresholds, no physical validation."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "version": 1
 }

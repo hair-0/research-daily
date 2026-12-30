@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-31",
+      "content_day": "2026-12-30",
+      "content_start": "2026-12-30T00:00:00+08:00",
+      "content_end": "2026-12-30T23:59:59+08:00",
+      "path": "digests/2026-12-31.md",
+      "title": "科研日报 · 2026-12-31",
+      "subtitle": "选对策略与记住证据"
+    },
+    {
       "date": "2026-12-30",
       "content_day": "2026-12-29",
       "content_start": "2026-12-29T00:00:00+08:00",
