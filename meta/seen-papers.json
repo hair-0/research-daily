@@ -4522,9 +4522,49 @@
       "venue": "Applied Sciences",
       "reappearances": [],
       "note": "Jacobian smallest singular value and directional joint speed utilization; numerical crossing maximum 0.094 for rv=1, geometry-specific warning thresholds, no physical validation."
+    },
+    "2612.48887": {
+      "title": "What Must an Agent Remember to Undo Its Work?",
+      "short": "选择性撤销",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Same candidate menus and simulated replies: final agreement exact 19/32 vs unique operation 5/32; candidate coverage limits safety."
+    },
+    "2612.48879": {
+      "title": "HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning",
+      "short": "HE-FastSAC",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "56 simulation tasks, fixed default group, Table 5 ablation AUC .711 to .758 and final .837 to .887 versus strengthened single group."
+    },
+    "2612.48821": {
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "short": "SkyCUA",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "Frozen backbone fast structured action heads, teacher pre-action hidden state distillation and slow fallback; Table 4 27B WebArena-282 54.26 to 62.77, model time 134 to 32.8 s."
+    },
+    "10.3390/act0004726212": {
+      "title": "Effects of Sinkage Depth on Kinematic Slip in Helical Drive Propulsion of Amphibious and Benthic Rovers",
+      "short": "螺旋驱动轮沉陷与滑移",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "venue": "Actuators",
+      "reappearances": [],
+      "note": "Dry-sand controlled rig, Figure 20 effective weights 13/36/58 N at 20 RPM, low slip region normalized z -0.04 to -0.12; not underwater validation."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "version": 1
 }

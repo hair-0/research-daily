@@ -3,6 +3,15 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2027-01-01",
+      "content_day": "2026-12-31",
+      "content_start": "2026-12-31T00:00:00+08:00",
+      "content_end": "2026-12-31T23:59:59+08:00",
+      "path": "digests/2027-01-01.md",
+      "title": "科研日报 · 2027-01-01",
+      "subtitle": "保存可撤销意图与共享探索经验"
+    },
+    {
       "date": "2026-12-31",
       "content_day": "2026-12-30",
       "content_start": "2026-12-30T00:00:00+08:00",
