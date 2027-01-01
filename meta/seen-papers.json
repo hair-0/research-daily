@@ -4562,9 +4562,49 @@
       "venue": "Actuators",
       "reappearances": [],
       "note": "Visually saturated wet-sand rig in air with mechanical weight offloading, Figure 20 effective weights 13/36/58 N at 20 RPM, low slip region normalized z -0.04 to -0.12; not underwater validation."
+    },
+    "2612.51073": {
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "short": "PersonalOSWorld",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "102 tasks across 46 synthetic persistent personal worlds; Table 3 strict subtask 64.73%, full pass 24.5%, veto 12.7% for Astra; offline and simulator constraints; project page not accessible."
+    },
+    "2612.51095": {
+      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+      "short": "Generalization Under Imperfect Geometry",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "604 matched tasks; RGB-only retains proprioception/controller; largest 70–78 mm reported translation bias 33/36,31/36,18/36; simulation, movement shortening observational."
+    },
+    "2612.50941": {
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "short": "Verifier²",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "venue": "arXiv",
+      "reappearances": [],
+      "note": "450 common test tasks 548 known flaws, 70% vs 51% recall; SWE-bench Pro official V2 regrade 88/2021 outcomes changed; new audit findings not established ground truth."
+    },
+    "10.3390/machines0004755713": {
+      "title": "Force Observation Admittance Control of a 3-SPR Parallel Mechanism Based on Port Force Measurement",
+      "short": "3-SPR port force FOAC",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "venue": "Machines",
+      "reappearances": [],
+      "note": "Fixed-base 1:10 prototype, direct actuator-base port force minus nominal force, encoder-derived RMSE 0.487 mm at 100 mm/s; laser independently checks quasi-static pure Z only; constant payload 5 kg."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "version": 1
 }
