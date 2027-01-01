@@ -4561,7 +4561,7 @@
       "content_day": "2026-12-31",
       "venue": "Actuators",
       "reappearances": [],
-      "note": "Dry-sand controlled rig, Figure 20 effective weights 13/36/58 N at 20 RPM, low slip region normalized z -0.04 to -0.12; not underwater validation."
+      "note": "Visually saturated wet-sand rig in air with mechanical weight offloading, Figure 20 effective weights 13/36/58 N at 20 RPM, low slip region normalized z -0.04 to -0.12; not underwater validation."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
